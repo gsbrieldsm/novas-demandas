@@ -32,6 +32,7 @@ export const NAV_GROUPS: { title: string; links: NavLink[] }[] = [
     title: 'Marketing',
     links: [
       { label: 'Social media', href: '/admin/social', icon: 'social' },
+      { label: 'Posts agendados', href: '/admin/social/agendamentos', icon: 'agenda' },
       { label: 'Tráfego pago', href: '/admin/trafego', icon: 'trafego' },
       { label: 'Agentes', href: '/admin/agentes', icon: 'agentes' },
     ],
