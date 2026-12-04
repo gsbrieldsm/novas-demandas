@@ -36,8 +36,22 @@ export class MetaErro extends Error {
  * da Ever4u (META_ACCESS_TOKEN), segue valendo para o que só ela enxerga.
  */
 function tokensMeta() {
-  return [process.env.META_ACCESS_TOKEN_GMECO, process.env.META_ACCESS_TOKEN].filter((t): t is string => !!t)
+  // META_ACCESS_TOKEN_EVERFIT: usuário do sistema do app do próprio cliente (Instagram @everfit.oficial).
+  return [process.env.META_ACCESS_TOKEN_GMECO, process.env.META_ACCESS_TOKEN, process.env.META_ACCESS_TOKEN_EVERFIT].filter(
+    (t): t is string => !!t
+  )
 }
+
+/** A chave que enxerga `alvo` (ID do Instagram ou act_…), para chamadas de escrita fora do `graph`. */
+export async function tokenPara(alvo: string): Promise<string | null> {
+  let achado: string | null = null
+  await comTokenDe(alvo, async () => {
+    achado = tokenAtual.getStore() ?? tokensMeta()[0] ?? null
+  })
+  return achado
+}
+
+export const META_BASE = BASE
 
 export function metaConfigurado() {
   return tokensMeta().length > 0
