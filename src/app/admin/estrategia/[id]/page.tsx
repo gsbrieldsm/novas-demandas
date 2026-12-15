@@ -252,7 +252,7 @@ export default function EstrategiaEditor() {
   if (!estrategia) {
     return (
       <div className="min-h-screen bg-[#0d0c0b] flex items-center justify-center">
-        <p className="text-white/40 text-sm">Carregando estratégia...</p>
+        <p className="text-white/60 text-sm">Carregando estratégia...</p>
       </div>
     )
   }
@@ -270,7 +270,7 @@ export default function EstrategiaEditor() {
                 router.push('/admin/clientes')
               }
             }}
-            className="text-white/40 hover:text-white/80 transition-colors text-sm"
+            className="text-white/60 hover:text-white/80 transition-colors text-sm"
           >
             ‹ Voltar
           </button>
@@ -312,7 +312,7 @@ export default function EstrategiaEditor() {
             onClick={() => save()}
             disabled={saving}
             className="text-xs px-4 py-1.5 rounded-lg text-white hover:opacity-90 transition-opacity disabled:opacity-50"
-            style={{ background: '#139FC4' }}
+            style={{ background: '#0E7FA3' }}
           >
             {saving ? 'Salvando...' : saved ? '✓ Salvo' : 'Salvar'}
           </button>
@@ -352,7 +352,7 @@ export default function EstrategiaEditor() {
           connectionMode={ConnectionMode.Loose}
           deleteKeyCode={['Backspace', 'Delete']}
         >
-          <Background color="#2a2520" gap={24} size={1} />
+          <Background color="#1B2A34" gap={24} size={1} />
           <Controls style={{ background: '#070C10', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }} />
           <MiniMap
             style={{ background: '#070C10', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}

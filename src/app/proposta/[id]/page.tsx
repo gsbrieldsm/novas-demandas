@@ -231,9 +231,9 @@ export default function PublicPropostaPage() {
                   <GmtecSymbol size={28} title="GM tec" />
                   <div>
                     <p className="text-[11px] font-bold tracking-[0.22em] text-white uppercase leading-none">
-                      Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
+                      Gabriel Moraes <span style={{ color: '#2EE6FF' }}>Tecnologia</span>
                     </p>
-                    <p className="text-[9px] tracking-[0.18em] text-white/40 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
+                    <p className="text-[9px] tracking-[0.18em] text-white/60 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
                   </div>
                 </div>
 
@@ -245,7 +245,7 @@ export default function PublicPropostaPage() {
 
                 <h1 className="text-3xl md:text-4xl font-bold leading-tight mb-2 tracking-tight">{proposta.titulo}</h1>
                 <p className="text-base md:text-lg text-white/60">
-                  para <em style={{ color: '#139FC4', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
+                  para <em style={{ color: '#2EE6FF', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
                   {proposta.cliente_empresa ? ` · ${proposta.cliente_empresa}` : ''}
                 </p>
 
@@ -280,8 +280,8 @@ export default function PublicPropostaPage() {
                     {proposta.apresentacao}
                   </div>
                   <div className="flex items-center gap-2 mt-6">
-                    <div className="h-px w-8" style={{ background: '#139FC4' }} />
-                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#139FC4' }}>
+                    <div className="h-px w-8" style={{ background: '#0E7FA3' }} />
+                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#00708A' }}>
                       Gabriel Moraes Tecnologia
                     </p>
                   </div>
@@ -304,7 +304,7 @@ export default function PublicPropostaPage() {
               <section>
                 <SectionHeader number="02" label="Investimento" />
                 <div className="border-2 rounded-2xl p-6 md:p-8 text-center" style={{ borderColor: '#139FC4' }}>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#139FC4' }}>
+                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#00708A' }}>
                     {proposta.modalidade === 'mensal' ? 'Investimento Mensal' : 'Investimento Total do Projeto'}
                   </p>
                   <p className="text-4xl md:text-5xl font-bold tracking-tight tabular-nums" style={{ color: '#070C10' }}>
@@ -350,7 +350,7 @@ export default function PublicPropostaPage() {
                           onClick={() => setShowAceite(true)}
                           className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-white font-bold text-base shadow-lg transition-transform hover:scale-105 print:hidden"
                           style={{
-                            background: 'linear-gradient(135deg, #139FC4 0%, #0E7FA3 100%)',
+                            background: 'linear-gradient(135deg, #0E7FA3 0%, #0A4D63 100%)',
                             boxShadow: '0 8px 24px rgba(19, 159, 196,0.4)',
                           }}
                         >
@@ -394,7 +394,7 @@ export default function PublicPropostaPage() {
                               onClick={confirmarAceite}
                               disabled={aceitando || !aceiteForm.nome.trim()}
                               className="flex-1 text-sm py-2 rounded-lg text-white disabled:opacity-50 font-bold"
-                              style={{ background: 'linear-gradient(135deg, #139FC4 0%, #0E7FA3 100%)' }}
+                              style={{ background: 'linear-gradient(135deg, #0E7FA3 0%, #0A4D63 100%)' }}
                             >
                               {aceitando ? 'Confirmando...' : 'Confirmar aceite'}
                             </button>
@@ -409,7 +409,7 @@ export default function PublicPropostaPage() {
                 ) : aceita ? (
                   <div className="text-center py-6">
                     <div className="inline-flex items-center justify-center w-16 h-16 rounded-full mb-4" style={{ background: 'rgba(19, 159, 196,0.15)' }}>
-                      <span className="text-3xl" style={{ color: '#139FC4' }}>✓</span>
+                      <span className="text-3xl" style={{ color: '#00708A' }}>✓</span>
                     </div>
                     <p className="text-base font-semibold" style={{ color: '#070C10' }}>
                       Proposta aceita
@@ -483,7 +483,7 @@ export default function PublicPropostaPage() {
                           onClick={() => enviarDadosFiscais('preenchido')}
                           disabled={enviandoFiscal || !fiscalForm.cnpj.trim() || !fiscalForm.razao_social.trim()}
                           className="w-full text-sm py-2 rounded-lg text-white disabled:opacity-50 font-bold"
-                          style={{ background: 'linear-gradient(135deg, #139FC4 0%, #0E7FA3 100%)' }}
+                          style={{ background: 'linear-gradient(135deg, #0E7FA3 0%, #0A4D63 100%)' }}
                         >
                           {enviandoFiscal ? 'Enviando...' : 'Enviar dados'}
                         </button>
@@ -507,12 +507,12 @@ export default function PublicPropostaPage() {
               style={{ borderColor: '#eef0f3', background: '#fafbfc' }}
             >
               <div className="flex items-center justify-center gap-2 mb-3">
-                <div className="h-px w-12" style={{ background: '#139FC4' }} />
+                <div className="h-px w-12" style={{ background: '#0E7FA3' }} />
                 <GmtecSymbol size={16} tone="light" title="GM tec" />
-                <div className="h-px w-12" style={{ background: '#139FC4' }} />
+                <div className="h-px w-12" style={{ background: '#0E7FA3' }} />
               </div>
               <p className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#070C10' }}>
-                Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
+                Gabriel Moraes <span style={{ color: '#00708A' }}>Tecnologia</span>
               </p>
               <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">
                 gmeco.com.br · Proposta gerada em {format(new Date(proposta.created_at), "d 'de' MMM yyyy", { locale: ptBR })}
@@ -546,7 +546,7 @@ export default function PublicPropostaPage() {
 function HeaderStat({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <p className="text-[9px] font-bold tracking-[0.22em] uppercase text-white/40 mb-1.5">{label}</p>
+      <p className="text-[9px] font-bold tracking-[0.22em] uppercase text-white/60 mb-1.5">{label}</p>
       <p className="text-xl md:text-2xl font-bold text-white leading-none tabular-nums">{value}</p>
     </div>
   )
@@ -555,7 +555,7 @@ function HeaderStat({ label, value }: { label: string; value: string }) {
 function SectionHeader({ number, label }: { number: string; label: string }) {
   return (
     <div className="flex items-baseline gap-3 mb-6">
-      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#139FC4' }}>
+      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#00708A' }}>
         {number}
       </span>
       <div className="h-px flex-1" style={{ background: '#e8ebf0' }} />

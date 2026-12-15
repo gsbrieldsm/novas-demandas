@@ -446,10 +446,10 @@ export default function FinanceiroPage() {
                     key={`${p.mes}-${p.ano}`}
                     className={clsx(
                       'rounded-xl p-3 min-w-[140px] border',
-                      isAtual ? 'bg-slate-800 border-slate-800' : 'bg-white border-slate-200'
+                      isAtual ? 'bg-gm-surface border-gm-surface' : 'bg-white border-slate-200'
                     )}
                   >
-                    <p className={clsx('text-[10px] uppercase tracking-wider font-bold mb-2', isAtual ? 'text-white/60' : 'text-slate-400')}>
+                    <p className={clsx('text-[10px] uppercase tracking-wider font-bold mb-2', isAtual ? 'text-white/70' : 'text-slate-400')}>
                       {format(dataMes, 'MMM yyyy', { locale: ptBR })}
                     </p>
                     <div className="space-y-1">
@@ -463,7 +463,7 @@ export default function FinanceiroPage() {
                       </div>
                       <div className={clsx('flex items-center justify-between gap-2 pt-1 border-t', isAtual ? 'border-white/10' : 'border-slate-100')}>
                         <span className={clsx('text-[10px] font-bold', isAtual ? 'text-white/70' : 'text-slate-500')}>Saldo</span>
-                        <span className={clsx('text-xs font-bold', p.saldo >= 0 ? (isAtual ? 'text-white' : 'text-slate-800') : 'text-red-500')}>
+                        <span className={clsx('text-xs font-bold', p.saldo >= 0 ? (isAtual ? 'text-white' : 'text-slate-800') : (isAtual ? 'text-red-300' : 'text-red-500'))}>
                           {p.saldo >= 0 ? '+' : ''}{fmtBRL(p.saldo)}
                         </span>
                       </div>
@@ -784,7 +784,7 @@ export default function FinanceiroPage() {
                 </thead>
                 <tbody className="divide-y divide-slate-50">
                   {receitasAvulsas.map(ra => (
-                    <tr key={ra.id} className={clsx('hover:bg-slate-50 transition-colors', ra.recebido && 'opacity-70')}>
+                    <tr key={ra.id} className={clsx('hover:bg-slate-50 transition-colors', ra.recebido && 'bg-slate-50/70')}>
                       <td className="px-6 py-3">
                         <p className={clsx('text-sm', ra.recebido ? 'text-slate-500' : 'text-slate-800')}>{ra.descricao}</p>
                         <p className="text-xs text-slate-400">lançado {format(new Date(ra.created_at), "d 'de' MMM", { locale: ptBR })}</p>
@@ -847,7 +847,7 @@ export default function FinanceiroPage() {
                     onClick={() => toggleReceitaAvulsa(ra)}
                     className={clsx(
                       'w-full text-left px-4 py-3 flex items-center gap-3 active:bg-slate-50 transition-colors',
-                      ra.recebido && 'opacity-60'
+                      ra.recebido && 'bg-slate-50/70'
                     )}
                   >
                     <span className={clsx('w-1 self-stretch rounded-full flex-shrink-0', ra.recebido ? 'bg-green-400' : 'bg-amber-400')} />
@@ -1053,7 +1053,7 @@ export default function FinanceiroPage() {
                     const venc = d.vencimento ? new Date(d.vencimento + 'T12:00:00') : null
                     const atrasado = venc && !d.pago && venc < new Date()
                     return (
-                      <tr key={d.id} className={clsx('hover:bg-slate-50 transition-colors', d.pago && 'opacity-70')}>
+                      <tr key={d.id} className={clsx('hover:bg-slate-50 transition-colors', d.pago && 'bg-slate-50/70')}>
                         <td className="px-6 py-3">
                           <span className={clsx(
                             'inline-flex items-center text-xs font-medium px-2.5 py-1 rounded-full',
@@ -1147,7 +1147,7 @@ export default function FinanceiroPage() {
                       onClick={() => togglePago(d)}
                       className={clsx(
                         'w-full text-left px-4 py-3 flex items-center gap-3 active:bg-slate-50 transition-colors',
-                        d.pago && 'opacity-60'
+                        d.pago && 'bg-slate-50/70'
                       )}
                     >
                       {/* Marcador colorido lateral por tipo */}

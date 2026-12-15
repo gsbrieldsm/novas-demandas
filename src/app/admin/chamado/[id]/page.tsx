@@ -301,7 +301,7 @@ export default function TicketDetailPage() {
           <a
             href={`/acompanhar/${ticket.id}`}
             target="_blank"
-            className="text-xs md:text-sm text-indigo-600 hover:text-indigo-800 whitespace-nowrap"
+            className="text-xs md:text-sm text-[#00708A] hover:text-[#0A4D63] whitespace-nowrap"
           >
             Ver como cliente →
           </a>
@@ -326,9 +326,9 @@ export default function TicketDetailPage() {
           <Section title="Briefing Estratégico">
             <div className="space-y-4">
               {ticket.purpose && (
-                <div className="bg-indigo-50 rounded-xl p-4 border-l-4 border-indigo-500">
-                  <p className="text-xs font-semibold text-indigo-600 mb-1">Por quê — Propósito</p>
-                  <p className="text-sm text-indigo-900">{ticket.purpose}</p>
+                <div className="bg-gm-glow/10 rounded-xl p-4 border-l-4 border-gm-accent">
+                  <p className="text-xs font-semibold text-[#00708A] mb-1">Por quê — Propósito</p>
+                  <p className="text-sm text-[#0A3A4A]">{ticket.purpose}</p>
                 </div>
               )}
               {ticket.expected_result && (
@@ -480,7 +480,7 @@ export default function TicketDetailPage() {
             {ticket.client_email && (
               <a
                 href={`mailto:${ticket.client_email}`}
-                className="inline-block mt-2 text-xs text-indigo-600 hover:text-indigo-800 font-medium"
+                className="inline-block mt-2 text-xs text-[#00708A] hover:text-[#0A4D63] font-medium"
               >
                 Enviar e-mail →
               </a>
@@ -494,7 +494,7 @@ export default function TicketDetailPage() {
                   onClick={() => updateField('is_fixed_client', 'false')}
                   className={clsx(
                     'flex-1 py-2 font-medium transition-colors',
-                    !ticket.is_fixed_client ? 'bg-indigo-600 text-white' : 'bg-white text-slate-500 hover:bg-slate-50'
+                    !ticket.is_fixed_client ? 'bg-slate-800 text-white' : 'bg-white text-slate-500 hover:bg-slate-50'
                   )}
                 >
                   Avulso
@@ -503,7 +503,7 @@ export default function TicketDetailPage() {
                   onClick={() => updateField('is_fixed_client', 'true')}
                   className={clsx(
                     'flex-1 py-2 font-medium transition-colors',
-                    ticket.is_fixed_client ? 'bg-amber-500 text-white' : 'bg-white text-slate-500 hover:bg-slate-50'
+                    ticket.is_fixed_client ? 'bg-slate-800 text-white' : 'bg-white text-slate-500 hover:bg-slate-50'
                   )}
                 >
                   Cliente Fixo
@@ -542,14 +542,14 @@ export default function TicketDetailPage() {
                       ))}
                     </select>
                   </div>
-                  <div className="bg-amber-50 rounded-xl px-4 py-3 text-center">
-                    <p className="text-xs text-amber-600 font-semibold">Incluso no pacote mensal</p>
+                  <div className="bg-gm-glow/10 rounded-xl px-4 py-3 text-center">
+                    <p className="text-xs text-gm-glow font-semibold">Incluso no pacote mensal</p>
                   </div>
                 </div>
               ) : !fin ? null : (
                 <div>
                   <p className="text-xs text-slate-400 mb-1">Valor do serviço</p>
-                  <div className="flex items-center border border-slate-200 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-indigo-500">
+                  <div className="flex items-center border border-slate-200 rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-gm-accent">
                     <span className="px-3 text-sm text-slate-400 bg-slate-50 border-r border-slate-200 py-2">R$</span>
                     <input
                       type="number"
@@ -579,7 +579,7 @@ export default function TicketDetailPage() {
                 <select
                   value={ticket.status}
                   onChange={(e) => updateField('status', e.target.value)}
-                  className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gm-accent"
                 >
                   {Object.entries(STATUS_LABELS).map(([k, v]) => (
                     <option key={k} value={k}>{v}</option>
@@ -591,7 +591,7 @@ export default function TicketDetailPage() {
                 <select
                   value={ticket.priority}
                   onChange={(e) => updateField('priority', e.target.value)}
-                  className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gm-accent"
                 >
                   {Object.entries(PRIORITY_LABELS).map(([k, v]) => (
                     <option key={k} value={k}>{v}</option>

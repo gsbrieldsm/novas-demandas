@@ -282,7 +282,7 @@ export default function GestaoPage() {
               recebido={recebidoFixo}
               meta={Number(meta.meta_fixo)}
               pct={pctFixo}
-              color="#7C6CFF"
+              color="#0E7FA3"
               editing={editingMeta === 'fixo'}
               metaInput={metaInput}
               setMetaInput={setMetaInput}
@@ -298,7 +298,7 @@ export default function GestaoPage() {
               recebido={recebidoAvulso}
               meta={Number(meta.meta_avulso)}
               pct={pctAvulso}
-              color="#22c55e"
+              color="#15803D"
               editing={editingMeta === 'avulso'}
               metaInput={metaInput}
               setMetaInput={setMetaInput}

@@ -282,7 +282,7 @@ export default function PortalPage() {
           <GmtecSymbol size={24} title="GM tec" />
           <div className="min-w-0">
             <p className="text-white text-sm font-bold truncate">{data.cliente.nome}</p>
-            <p className="text-white/40 text-[10px] uppercase tracking-wider">Portal do Cliente · GM tec</p>
+            <p className="text-white/60 text-[10px] uppercase tracking-wider">Portal do Cliente · GM tec</p>
           </div>
         </div>
         <button onClick={handleLogout} className="text-white/60 hover:text-white text-xs flex-shrink-0">Sair</button>
@@ -338,7 +338,7 @@ export default function PortalPage() {
               </div>
             </div>
           ) : (
-            <p className="text-sm text-white/40 mb-5">Métricas ainda não registradas este mês.</p>
+            <p className="text-sm text-white/60 mb-5">Métricas ainda não registradas este mês.</p>
           )}
 
           {data.cliente.escopo_mensal && (
@@ -376,7 +376,7 @@ export default function PortalPage() {
           <button
             onClick={abrirNovaDemanda}
             className="text-xs font-bold px-3.5 py-2 rounded-lg text-white mb-2 flex-shrink-0"
-            style={{ background: 'linear-gradient(135deg, #139FC4 0%, #0E7FA3 100%)' }}
+            style={{ background: 'linear-gradient(135deg, #0E7FA3 0%, #0A4D63 100%)' }}
           >
             + Nova Demanda
           </button>
@@ -461,7 +461,7 @@ export default function PortalPage() {
                   {doc.blocos.map((bloco, i) => (
                     <section key={bloco.id}>
                       <div className="flex items-baseline gap-3 mb-4">
-                        <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#139FC4' }}>
+                        <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#00708A' }}>
                           {String(i + 1).padStart(2, '0')}
                         </span>
                         <div className="h-px flex-1" style={{ background: '#e8ebf0' }} />
@@ -489,7 +489,7 @@ export default function PortalPage() {
               <p className="text-white font-semibold text-sm">{estrategiaSelecionada.titulo}</p>
               {estrategiaSelecionada.descricao && <p className="text-white/50 text-xs mt-0.5">{estrategiaSelecionada.descricao}</p>}
             </div>
-            <button onClick={() => setEstrategiaSelecionada(null)} className="text-white/40 hover:text-white/80 text-2xl leading-none transition-colors">×</button>
+            <button onClick={() => setEstrategiaSelecionada(null)} className="text-white/60 hover:text-white/80 text-2xl leading-none transition-colors">×</button>
           </div>
           <div className="flex-1" onClick={e => e.stopPropagation()}>
             <ReactFlow
@@ -505,7 +505,7 @@ export default function PortalPage() {
               zoomOnScroll
               style={{ background: '#070C10' }}
             >
-              <Background color="#2a2520" gap={24} size={1} />
+              <Background color="#1B2A34" gap={24} size={1} />
               <Controls showInteractive={false} style={{ background: '#070C10', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }} />
               <MiniMap
                 style={{ background: '#070C10', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
@@ -591,7 +591,7 @@ export default function PortalPage() {
                     onClick={salvarNota}
                     disabled={salvandoNota}
                     className="text-sm px-4 py-2 rounded-lg text-white font-medium disabled:opacity-50 ml-auto"
-                    style={{ background: '#139FC4' }}
+                    style={{ background: '#0E7FA3' }}
                   >
                     {salvandoNota ? 'Salvando...' : notaSalva ? '✓ Salvo!' : 'Salvar nota'}
                   </button>
@@ -609,9 +609,9 @@ export default function PortalPage() {
             <div className="flex items-center justify-between px-5 py-4 border-b border-white/10 flex-shrink-0">
               <div>
                 <p className="text-white text-sm font-bold">Nova Demanda</p>
-                <p className="text-white/40 text-[11px]">Conte o que você precisa — a equipe registra pra você</p>
+                <p className="text-white/60 text-[11px]">Conte o que você precisa — a equipe registra pra você</p>
               </div>
-              <button onClick={fecharNovaDemanda} className="text-white/40 hover:text-white text-lg leading-none">×</button>
+              <button onClick={fecharNovaDemanda} className="text-white/60 hover:text-white text-lg leading-none">×</button>
             </div>
 
             <div className="flex-1 overflow-y-auto px-5 py-5 space-y-3">
@@ -664,7 +664,7 @@ export default function PortalPage() {
                   onClick={enviarMensagemChat}
                   disabled={chatLoading || !chatInput.trim()}
                   className="w-10 h-10 rounded-xl flex items-center justify-center text-[#070C10] disabled:opacity-30 flex-shrink-0"
-                  style={{ background: '#139FC4' }}
+                  style={{ background: '#0E7FA3' }}
                 >
                   <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" /></svg>
                 </button>
@@ -672,7 +672,7 @@ export default function PortalPage() {
             )}
             {novoTicketId && (
               <div className="px-4 py-3 border-t border-white/10 flex-shrink-0">
-                <button onClick={fecharNovaDemanda} className="w-full text-sm py-2.5 rounded-xl text-[#070C10] font-bold" style={{ background: '#139FC4' }}>
+                <button onClick={fecharNovaDemanda} className="w-full text-sm py-2.5 rounded-xl text-[#070C10] font-bold" style={{ background: '#0E7FA3' }}>
                   Fechar
                 </button>
               </div>

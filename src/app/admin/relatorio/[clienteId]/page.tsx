@@ -262,7 +262,7 @@ export default function RelatorioPage() {
             <button
               onClick={() => window.print()}
               className="text-xs px-3 py-1.5 rounded-lg text-white hover:opacity-90 font-medium"
-              style={{ background: '#139FC4' }}
+              style={{ background: '#0E7FA3' }}
             >
               🖨 Imprimir / PDF
             </button>
@@ -295,7 +295,7 @@ export default function RelatorioPage() {
               <button
                 onClick={salvarEscopo}
                 className="mt-3 text-sm px-4 py-2 rounded-lg text-white"
-                style={{ background: '#139FC4' }}
+                style={{ background: '#0E7FA3' }}
               >
                 Salvar escopo + observações
               </button>
@@ -370,9 +370,9 @@ export default function RelatorioPage() {
                   <GmtecSymbol size={28} title="GM tec" />
                   <div>
                     <p className="text-[11px] font-bold tracking-[0.22em] text-white uppercase leading-none">
-                      Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
+                      Gabriel Moraes <span style={{ color: '#2EE6FF' }}>Tecnologia</span>
                     </p>
-                    <p className="text-[9px] tracking-[0.18em] text-white/40 uppercase mt-1">
+                    <p className="text-[9px] tracking-[0.18em] text-white/60 uppercase mt-1">
                       Site · ERP · Automação · Vídeo
                     </p>
                   </div>
@@ -388,7 +388,7 @@ export default function RelatorioPage() {
                   {cliente.nome}
                 </h1>
                 <p className="text-lg md:text-xl print:text-base text-white/60 capitalize">
-                  <em style={{ color: '#139FC4', fontStyle: 'italic' }}>
+                  <em style={{ color: '#2EE6FF', fontStyle: 'italic' }}>
                     {format(mes, "MMMM", { locale: ptBR })}
                   </em> de {format(mes, 'yyyy')}
                 </p>
@@ -464,7 +464,7 @@ export default function RelatorioPage() {
                         >
                           <span
                             className="text-[10px] font-bold tracking-[0.15em] uppercase w-12 flex-shrink-0 tabular-nums"
-                            style={{ color: '#139FC4' }}
+                            style={{ color: '#00708A' }}
                           >
                             {format(new Date(t.created_at), "d 'mai'", { locale: ptBR }).replace(/mai$/, format(new Date(t.created_at), 'MMM', { locale: ptBR }))}
                           </span>
@@ -499,12 +499,12 @@ export default function RelatorioPage() {
               style={{ borderColor: '#eef0f3', background: '#fafbfc' }}
             >
               <div className="flex items-center justify-center gap-2 mb-3 print:mb-1.5">
-                <div className="h-px w-12" style={{ background: '#139FC4' }} />
+                <div className="h-px w-12" style={{ background: '#0E7FA3' }} />
                 <GmtecSymbol size={16} tone="light" title="GM tec" />
-                <div className="h-px w-12" style={{ background: '#139FC4' }} />
+                <div className="h-px w-12" style={{ background: '#0E7FA3' }} />
               </div>
               <p className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#070C10' }}>
-                Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
+                Gabriel Moraes <span style={{ color: '#00708A' }}>Tecnologia</span>
               </p>
               <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">
                 Próximo relatório · {format(addMonths(mes, 1), 'MM/yyyy')}
@@ -554,10 +554,10 @@ function MetricaInput({ label, value, onChange, type }: { label: string; value: 
 function HeaderStat({ label, value, sub }: { label: string; value: string; sub?: string }) {
   return (
     <div>
-      <p className="text-[9px] font-bold tracking-[0.22em] uppercase text-white/40 mb-1.5">{label}</p>
+      <p className="text-[9px] font-bold tracking-[0.22em] uppercase text-white/60 mb-1.5">{label}</p>
       <div className="flex items-baseline gap-1.5">
         <p className="text-xl md:text-2xl font-bold text-white leading-none tabular-nums">{value}</p>
-        {sub && <p className="text-[10px] tracking-wider text-white/40">{sub}</p>}
+        {sub && <p className="text-[10px] tracking-wider text-white/60">{sub}</p>}
       </div>
     </div>
   )
@@ -568,7 +568,7 @@ function SectionHeader({ number, label }: { number: string; label: string }) {
     <div className="flex items-baseline gap-3 mb-6">
       <span
         className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums"
-        style={{ color: '#139FC4' }}
+        style={{ color: '#00708A' }}
       >
         {number}
       </span>
@@ -601,7 +601,7 @@ function MetricaCard({
         {fmt(curr)}
       </p>
       <div className="flex items-center justify-between gap-2 mt-1.5">
-        <p className="text-[9px] tracking-wide text-slate-300 capitalize truncate">
+        <p className="text-[9px] tracking-wide text-slate-500 capitalize truncate">
           vs {mesAnteriorLabel}: <span className="tabular-nums">{fmt(prev)}</span>
         </p>
         {g ? (
@@ -614,7 +614,7 @@ function MetricaCard({
             {g.arrow} {Math.abs(g.pct).toFixed(0)}%
           </span>
         ) : (
-          <span className="text-[10px] text-slate-300 flex-shrink-0">—</span>
+          <span className="text-[10px] text-slate-500 flex-shrink-0">—</span>
         )}
       </div>
     </div>

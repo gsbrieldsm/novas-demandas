@@ -34,10 +34,10 @@ export default async function AcompanharPage({
 
   if (!ticket) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-indigo-950 to-slate-900 flex items-center justify-center p-4">
+      <div className="gm-login flex items-center justify-center p-4">
         <div className="text-center">
           <p className="text-white text-xl font-semibold">Chamado não encontrado</p>
-          <a href="/chat" className="text-indigo-300 text-sm mt-2 inline-block hover:text-white">
+          <a href="/chat" className="text-gm-glow text-sm mt-2 inline-block hover:text-white">
             Abrir novo chamado →
           </a>
         </div>
@@ -49,26 +49,26 @@ export default async function AcompanharPage({
   const isCanceled = ticket.status === 'cancelado'
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-950 via-slate-900 to-indigo-900 py-12 px-4">
+    <div className="gm-login py-12 px-4">
       <div className="max-w-lg mx-auto">
         <div className="text-center mb-8">
-          <p className="text-indigo-300 text-sm mb-1">Acompanhamento do chamado</p>
-          <p className="text-white/40 font-mono text-xs">#{ticket.id.slice(0, 8).toUpperCase()}</p>
+          <p className="text-gm-glow text-sm mb-1">Acompanhamento do chamado</p>
+          <p className="text-gm-muted font-mono text-xs">#{ticket.id.slice(0, 8).toUpperCase()}</p>
         </div>
 
         <div className="bg-white rounded-3xl overflow-hidden shadow-2xl">
           {/* Header */}
-          <div className="bg-indigo-600 px-6 py-5">
+          <div className="bg-gm-surface px-6 py-5 border-b-2 border-gm-glow">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-indigo-200 text-xs font-medium uppercase tracking-wider">
+              <span className="text-gm-muted text-xs font-medium uppercase tracking-wider">
                 {REQUEST_TYPE_LABELS[ticket.request_type]}
               </span>
-              <span className="text-indigo-200 text-xs">
+              <span className="text-gm-muted text-xs">
                 {format(new Date(ticket.created_at), "d 'de' MMM", { locale: ptBR })}
               </span>
             </div>
             <h1 className="text-white font-bold text-lg leading-snug">{ticket.title}</h1>
-            <p className="text-indigo-200 text-sm mt-1">{ticket.client_name}</p>
+            <p className="text-gm-muted text-sm mt-1">{ticket.client_name}</p>
           </div>
 
           {/* Status tracker */}
@@ -81,7 +81,7 @@ export default async function AcompanharPage({
               <div className="relative">
                 <div className="absolute top-4 left-4 right-4 h-0.5 bg-slate-200">
                   <div
-                    className="h-full bg-indigo-600 transition-all duration-500"
+                    className="h-full bg-[#0E7FA3] transition-all duration-500"
                     style={{ width: `${(currentStep / (STEPS.length - 1)) * 100}%` }}
                   />
                 </div>
@@ -94,10 +94,10 @@ export default async function AcompanharPage({
                         <div
                           className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold border-2 transition-all ${
                             isCompleted
-                              ? 'bg-indigo-600 border-indigo-600 text-white'
+                              ? 'bg-[#0E7FA3] border-[#0E7FA3] text-white'
                               : isCurrent
-                              ? 'bg-white border-indigo-600 text-indigo-600'
-                              : 'bg-white border-slate-200 text-slate-300'
+                              ? 'bg-white border-[#0E7FA3] text-[#00708A]'
+                              : 'bg-white border-slate-200 text-[#687885]'
                           }`}
                         >
                           {isCompleted ? (
@@ -110,7 +110,7 @@ export default async function AcompanharPage({
                         </div>
                         <span
                           className={`text-xs text-center leading-tight ${
-                            isCurrent ? 'text-indigo-700 font-semibold' : isCompleted ? 'text-slate-500' : 'text-slate-300'
+                            isCurrent ? 'text-[#00708A] font-semibold' : isCompleted ? 'text-[#4A5864]' : 'text-[#687885]'
                           }`}
                         >
                           {step.label}
@@ -126,20 +126,20 @@ export default async function AcompanharPage({
           {/* Briefing summary */}
           <div className="px-6 pb-6 space-y-3">
             {ticket.purpose && (
-              <div className="bg-indigo-50 rounded-xl p-4">
-                <p className="text-xs font-semibold text-indigo-600 mb-1">Propósito do pedido</p>
-                <p className="text-sm text-indigo-900">{ticket.purpose}</p>
+              <div className="bg-[#E6F6FA] rounded-xl p-4">
+                <p className="text-xs font-semibold text-[#00708A] mb-1">Propósito do pedido</p>
+                <p className="text-sm text-[#0A3A4A]">{ticket.purpose}</p>
               </div>
             )}
             {ticket.where_used && (
               <div className="flex justify-between text-sm">
-                <span className="text-slate-400">Onde vai ser usado</span>
+                <span className="text-[#4A5864]">Onde vai ser usado</span>
                 <span className="text-slate-700 font-medium">{ticket.where_used}</span>
               </div>
             )}
             {ticket.deadline && (
               <div className="flex justify-between text-sm">
-                <span className="text-slate-400">Prazo</span>
+                <span className="text-[#4A5864]">Prazo</span>
                 <span className="text-slate-700 font-medium">
                   {format(new Date(ticket.deadline), "d 'de' MMMM", { locale: ptBR })}
                 </span>
@@ -150,7 +150,7 @@ export default async function AcompanharPage({
           <div className="px-6 pb-6">
             <a
               href="/chat"
-              className="block text-center text-sm text-indigo-600 hover:text-indigo-800 font-medium py-3 border border-indigo-200 rounded-xl hover:bg-indigo-50 transition-colors"
+              className="block text-center text-sm text-[#00708A] hover:text-[#0A4D63] font-medium py-3 border border-[#B5E3EE] rounded-xl hover:bg-[#E6F6FA] transition-colors"
             >
               Abrir novo chamado
             </a>

@@ -212,13 +212,13 @@ export default function ChatPage() {
   }
 
   return (
-    <div className="flex flex-col h-screen" style={{ background: 'radial-gradient(ellipse 75% 75% at 92% -10%, #139FC4 0%, #0E7FA3 45%, transparent 70%), radial-gradient(ellipse 65% 85% at 115% 70%, #B8946A 0%, #7A5530 45%, transparent 68%), radial-gradient(ellipse 90% 55% at 20% 90%, #3D2A14 0%, transparent 55%), #070C10' }}>
+    <div className="flex flex-col h-screen" style={{ background: 'radial-gradient(ellipse 75% 75% at 92% -10%, #139FC4 0%, #0E7FA3 45%, transparent 70%), radial-gradient(ellipse 65% 85% at 115% 70%, #0E6683 0%, #0A4D63 45%, transparent 68%), radial-gradient(ellipse 90% 55% at 20% 90%, #06303F 0%, transparent 55%), #070C10' }}>
       {/* Header */}
       <div className="flex items-center gap-3 px-4 py-4 bg-black/30 backdrop-blur-sm border-b border-white/5">
         <Avatar size={10} />
         <div>
           <p className="text-white font-semibold text-sm">{COMPANY_NAME}</p>
-          <p className="text-xs" style={{ color: `${GOLD}99` }}>Assistente Estratégica</p>
+          <p className="text-xs" style={{ color: "#8696A3" }}>Assistente Estratégica</p>
         </div>
       </div>
 
@@ -233,7 +233,7 @@ export default function ChatPage() {
               <h1 className="text-white text-4xl sm:text-5xl font-bold leading-tight tracking-tight mb-4">
                 Nada do que fazemos existe por acaso.
               </h1>
-              <p className="text-sm sm:text-base max-w-sm mx-auto leading-relaxed" style={{ color: `${GOLD}99` }}>
+              <p className="text-sm sm:text-base max-w-sm mx-auto leading-relaxed" style={{ color: "rgb(234 242 248 / 0.8)" }}>
                 Vou entender sua demanda de forma estratégica. Leva só alguns segundos!
               </p>
             </div>

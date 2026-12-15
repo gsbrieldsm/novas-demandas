@@ -195,7 +195,7 @@ export default function PropostaPage() {
             <button
               onClick={() => window.print()}
               className="text-xs px-3 py-1.5 rounded-lg text-white hover:opacity-90 font-medium"
-              style={{ background: '#139FC4' }}
+              style={{ background: '#0E7FA3' }}
             >
               🖨 Imprimir / PDF
             </button>
@@ -233,7 +233,7 @@ export default function PropostaPage() {
                 setTimeout(() => setLinkCopiado(false), 2000)
               }}
               className="text-xs px-3 py-2 rounded-lg text-white font-medium whitespace-nowrap"
-              style={{ background: '#139FC4' }}
+              style={{ background: '#0E7FA3' }}
             >
               {linkCopiado ? '✓ Copiado!' : '📋 Copiar link'}
             </button>
@@ -301,7 +301,7 @@ export default function PropostaPage() {
                       window.open(`/admin/recibo?${params.toString()}`, '_blank')
                     }}
                     className="text-xs px-3 py-2 rounded-lg text-white font-medium mt-1"
-                    style={{ background: '#139FC4' }}
+                    style={{ background: '#0E7FA3' }}
                   >
                     🧾 Gerar recibo
                   </button>
@@ -383,7 +383,7 @@ export default function PropostaPage() {
                 />
               </Field>
               <div className="flex gap-2">
-                <button onClick={salvar} disabled={saving} className="text-sm px-4 py-2 rounded-lg text-white" style={{ background: '#139FC4' }}>
+                <button onClick={salvar} disabled={saving} className="text-sm px-4 py-2 rounded-lg text-white" style={{ background: '#0E7FA3' }}>
                   {saving ? 'Salvando...' : 'Salvar alterações'}
                 </button>
                 <button onClick={excluir} className="text-xs text-slate-400 hover:text-red-500 ml-auto">Excluir proposta</button>
@@ -424,9 +424,9 @@ export default function PropostaPage() {
                   <GmtecSymbol size={28} title="GM tec" />
                   <div>
                     <p className="text-[11px] font-bold tracking-[0.22em] text-white uppercase leading-none">
-                      Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
+                      Gabriel Moraes <span style={{ color: '#2EE6FF' }}>Tecnologia</span>
                     </p>
-                    <p className="text-[9px] tracking-[0.18em] text-white/40 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
+                    <p className="text-[9px] tracking-[0.18em] text-white/60 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
                   </div>
                 </div>
 
@@ -440,7 +440,7 @@ export default function PropostaPage() {
                   {proposta.titulo}
                 </h1>
                 <p className="text-base md:text-lg text-white/60">
-                  para <em style={{ color: '#139FC4', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
+                  para <em style={{ color: '#2EE6FF', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
                   {proposta.cliente_empresa ? ` · ${proposta.cliente_empresa}` : ''}
                 </p>
 
@@ -479,8 +479,8 @@ export default function PropostaPage() {
                     {proposta.apresentacao}
                   </div>
                   <div className="flex items-center gap-2 mt-6">
-                    <div className="h-px w-8" style={{ background: '#139FC4' }} />
-                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#139FC4' }}>
+                    <div className="h-px w-8" style={{ background: '#0E7FA3' }} />
+                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#00708A' }}>
                       Gabriel Moraes Tecnologia
                     </p>
                   </div>
@@ -506,7 +506,7 @@ export default function PropostaPage() {
                   className="border-2 rounded-2xl p-6 md:p-8 text-center"
                   style={{ borderColor: '#139FC4' }}
                 >
-                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#139FC4' }}>
+                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#00708A' }}>
                     {proposta.modalidade === 'mensal' ? 'Investimento Mensal' : 'Investimento Total do Projeto'}
                   </p>
                   <p className="text-4xl md:text-5xl font-bold tracking-tight tabular-nums" style={{ color: '#070C10' }}>
@@ -567,12 +567,12 @@ export default function PropostaPage() {
               style={{ borderColor: '#eef0f3', background: '#fafbfc' }}
             >
               <div className="flex items-center justify-center gap-2 mb-3">
-                <div className="h-px w-12" style={{ background: '#139FC4' }} />
+                <div className="h-px w-12" style={{ background: '#0E7FA3' }} />
                 <GmtecSymbol size={16} tone="light" title="GM tec" />
-                <div className="h-px w-12" style={{ background: '#139FC4' }} />
+                <div className="h-px w-12" style={{ background: '#0E7FA3' }} />
               </div>
               <p className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#070C10' }}>
-                Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
+                Gabriel Moraes <span style={{ color: '#00708A' }}>Tecnologia</span>
               </p>
               <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">
                 Proposta gerada em {format(new Date(proposta.created_at), "d 'de' MMM yyyy", { locale: ptBR })}
@@ -637,7 +637,7 @@ function Field({ label, children }: { label: string; children: React.ReactNode }
 function HeaderStat({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <p className="text-[9px] font-bold tracking-[0.22em] uppercase text-white/40 mb-1.5">{label}</p>
+      <p className="text-[9px] font-bold tracking-[0.22em] uppercase text-white/60 mb-1.5">{label}</p>
       <p className="text-xl md:text-2xl font-bold text-white leading-none tabular-nums">{value}</p>
     </div>
   )
@@ -646,7 +646,7 @@ function HeaderStat({ label, value }: { label: string; value: string }) {
 function SectionHeader({ number, label }: { number: string; label: string }) {
   return (
     <div className="flex items-baseline gap-3 mb-6">
-      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#139FC4' }}>
+      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#00708A' }}>
         {number}
       </span>
       <div className="h-px flex-1" style={{ background: '#e8ebf0' }} />

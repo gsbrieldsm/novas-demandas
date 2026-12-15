@@ -20,15 +20,15 @@ const CARD = 'bg-white rounded-2xl border border-slate-100 shadow-sm'
 const ROTULO = 'text-[10px] md:text-xs font-semibold uppercase tracking-wider text-slate-400'
 
 const COR: Record<AgenteId, { bolha: string; avatar: string; nome: string }> = {
-  trafego: { bolha: 'bg-white border-slate-200', avatar: 'from-[#0E7FA3] to-[#139FC4]', nome: 'text-gm-accent' },
-  social: { bolha: 'bg-cyan-50/70 border-cyan-100', avatar: 'from-gm-glow to-sky-500', nome: 'text-cyan-700' },
+  trafego: { bolha: 'bg-white border-slate-200', avatar: 'from-[#0E7FA3] to-[#0A4D63] text-white', nome: 'text-gm-accent' },
+  social: { bolha: 'bg-cyan-50/70 border-cyan-100', avatar: 'from-gm-glow to-[#1BBFE3] text-gm-bg', nome: 'text-cyan-700' },
 }
 
 function Avatar({ agente, ativo }: { agente: AgenteId; ativo?: boolean }) {
   return (
     <span
       className={clsx(
-        'relative flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br text-xs font-bold text-white',
+        'relative flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br text-xs font-bold',
         COR[agente].avatar,
         ativo && 'shadow-[0_0_20px_-2px_rgb(var(--gm-glow)/0.9)]'
       )}

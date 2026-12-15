@@ -72,7 +72,7 @@ function ReciboContent() {
             onClick={() => window.print()}
             disabled={!form.nome.trim() || !valorNum}
             className="text-sm px-4 py-2 rounded-lg text-white disabled:opacity-50 font-medium"
-            style={{ background: '#139FC4' }}
+            style={{ background: '#0E7FA3' }}
           >
             🖨 Imprimir / Salvar PDF
           </button>
@@ -84,14 +84,14 @@ function ReciboContent() {
             <GmtecSymbol size={32} tone="light" title="GM tec" />
             <div>
               <p className="text-[12px] font-bold tracking-[0.2em] uppercase leading-none" style={{ color: '#070C10' }}>
-                Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
+                Gabriel Moraes <span style={{ color: '#00708A' }}>Tecnologia</span>
               </p>
               <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
             </div>
           </div>
 
           <h1 className="text-2xl font-bold text-center mb-1 tracking-tight" style={{ color: '#070C10' }}>RECIBO</h1>
-          <p className="text-center text-sm font-bold mb-10 tabular-nums" style={{ color: '#139FC4' }}>
+          <p className="text-center text-sm font-bold mb-10 tabular-nums" style={{ color: '#00708A' }}>
             {valorNum ? formatBRL(valorNum) : 'R$ —'}
           </p>
 

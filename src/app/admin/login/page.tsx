@@ -105,7 +105,7 @@ export default function LoginPage() {
           </button>
         </form>
 
-        <p className="gm-mono mt-8 text-center text-[10px] uppercase tracking-[0.2em] text-gm-muted/60">
+        <p className="gm-mono mt-8 text-center text-[10px] uppercase tracking-[0.2em] text-gm-muted">
           Gabriel Moraes Tecnologia
         </p>
       </div>

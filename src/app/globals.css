@@ -23,9 +23,9 @@ body {
   --slate-100: 244 247 250;
   --slate-200: 221 229 235;
   --slate-300: 196 208 217;
-  --slate-400: 134 150 163;
-  --slate-500: 104 120 133;
-  --slate-600: 75 90 102;
+  --slate-400: 95 110 122;
+  --slate-500: 80 94 106;
+  --slate-600: 60 73 84;
   --slate-700: 49 62 73;
   --slate-800: 29 39 48;
   --slate-900: 7 12 16;
@@ -43,10 +43,10 @@ body {
   --gm-accent: 14 127 163;      /* petróleo: bordas, foco, destaques */
   --gm-bronze: 27 191 227;     /* azul-ciano sobre fundo escuro */
   --gm-glow: 46 230 255;        /* ciano elétrico: só tecnologia e ação */
-  --gm-glow-deep: 0 137 168;    /* ciano profundo: ciano sobre fundo claro */
+  --gm-glow-deep: 0 112 138;    /* ciano profundo #00708A: ciano sobre fundo claro (5,3:1 no gelo) */
   --gm-action-ink: 7 12 16;
   --gm-hero:
-    radial-gradient(ellipse 80% 150% at 95% 50%, rgb(var(--gm-accent) / 0.6) 0%, rgb(var(--gm-glow) / 0.14) 45%, transparent 75%),
+    radial-gradient(ellipse 80% 150% at 95% 50%, rgb(var(--gm-accent) / 0.42) 0%, rgb(var(--gm-glow) / 0.1) 45%, transparent 75%),
     rgb(var(--gm-raised));
 }
 
@@ -152,11 +152,18 @@ body {
 }
 
 /* Botões escuros do tema antigo viram o botão primário. */
-.gm-light .bg-slate-700,
-.gm-light .bg-slate-800,
-.gm-light .bg-slate-900 {
+/* Só em controles: cartões e painéis escuros continuam escuros. */
+.gm-light :is(button, a, [role='button'], [role='tab']):is(.bg-slate-700, .bg-slate-800, .bg-slate-900) {
   background-color: rgb(var(--gm-glow));
   color: rgb(var(--gm-action-ink));
+}
+
+/* Texto claro dentro de um controle que virou ciano passa a ser tinta. */
+.gm-light :is(button, a, [role='button'], [role='tab']):is(.bg-slate-700, .bg-slate-800, .bg-slate-900) :is(.text-white, [class*='text-green-'], [class*='text-red-'], [class*='text-amber-']) {
+  color: rgb(var(--gm-action-ink));
+}
+.gm-light :is(button, a, [role='button'], [role='tab']):is(.bg-slate-700, .bg-slate-800, .bg-slate-900) [class*='text-white/'] {
+  color: rgb(var(--gm-action-ink) / 0.72);
 }
 
 .gm-light .hover\:bg-slate-700:hover,
@@ -311,8 +318,8 @@ body {
   background-image: linear-gradient(90deg, #fff 45%, rgb(var(--gm-bronze)));
 }
 
-.gm-light .uppercase.text-slate-400[class*='tracking-wide'] {
-  color: rgb(var(--gm-accent) / 0.85);
+.gm-light .uppercase.text-slate-400[class*='tracking-wide']:not(.gm-hero *, .gm-chrome *) {
+  color: rgb(var(--gm-glow-deep));
 }
 
 .gm-light tbody tr,
@@ -340,6 +347,55 @@ body {
   100% { transform: translateY(0); opacity: 1; filter: blur(0); }
 }
 
+
+
+/* ─── Legibilidade (WCAG AA) ─────────────────────────────────────────────────
+   Na área clara, os cinzas e as cores de status de 400–600 do Tailwind ficam
+   abaixo de 4,5:1. Aqui eles escurecem só como cor de texto (bordas e fundos
+   continuam iguais). Painéis escuros (.gm-hero, .gm-chrome) ficam de fora. */
+.gm-light .text-slate-300:not(.gm-hero *, .gm-chrome *) { color: #5F6E7A; }
+.gm-light .text-slate-400:not(.gm-hero *, .gm-chrome *) { color: #56656F; }
+.gm-light .text-slate-500:not(.gm-hero *, .gm-chrome *) { color: #4A5864; }
+.gm-light .text-slate-600:not(.gm-hero *, .gm-chrome *) { color: #3A4752; }
+.gm-light :is(input, textarea)::placeholder { color: #6B7A86; opacity: 1; }
+.gm-light .text-gm-accent:not(.gm-hero *, .gm-chrome *) { color: rgb(var(--gm-glow-deep)); }
+
+.gm-light :is(.text-amber-400, .text-amber-500, .text-amber-600):not(.gm-hero *, .gm-chrome *) { color: #B45309; }
+.gm-light :is(.text-yellow-500, .text-yellow-600):not(.gm-hero *, .gm-chrome *) { color: #A16207; }
+.gm-light :is(.text-orange-400, .text-orange-500, .text-orange-600):not(.gm-hero *, .gm-chrome *) { color: #C2410C; }
+.gm-light :is(.text-green-400, .text-green-500, .text-green-600):not(.gm-hero *, .gm-chrome *) { color: #15803D; }
+.gm-light :is(.text-emerald-400, .text-emerald-500, .text-emerald-600):not(.gm-hero *, .gm-chrome *) { color: #047857; }
+.gm-light :is(.text-red-400, .text-red-500):not(.gm-hero *, .gm-chrome *) { color: #B91C1C; }
+.gm-light :is(.text-rose-400, .text-rose-500, .text-rose-600):not(.gm-hero *, .gm-chrome *) { color: #BE123C; }
+.gm-light :is(.text-blue-400, .text-blue-500, .text-blue-700):not(.gm-hero *, .gm-chrome *) { color: #1D4ED8; }
+.gm-light :is(.text-sky-500, .text-sky-600):not(.gm-hero *, .gm-chrome *) { color: #0369A1; }
+.gm-light :is(.text-purple-500, .text-purple-600):not(.gm-hero *, .gm-chrome *) { color: #7E22CE; }
+.gm-light :is(.text-indigo-500, .text-indigo-600):not(.gm-hero *, .gm-chrome *) { color: #4338CA; }
+.gm-light :is(.text-teal-500, .text-teal-600):not(.gm-hero *, .gm-chrome *) { color: #0F766E; }
+
+/* Botões sólidos de status com texto branco: tom 700 (5:1). */
+.gm-light .bg-green-500.text-white, .gm-light .bg-green-600.text-white { background-color: #15803D; }
+.gm-light .bg-emerald-500.text-white { background-color: #047857; }
+.gm-light .bg-amber-500.text-white { background-color: #B45309; }
+.gm-light .bg-red-500.text-white { background-color: #B91C1C; }
+.gm-light .hover\:bg-green-700:hover.text-white { background-color: #166534; }
+
+/* Botão principal desativado: cinza legível em vez de ciano apagado. */
+.gm-light button.bg-gm-accent:disabled,
+.gm-light button[style*='--gm-accent']:disabled {
+  background-color: #E4EBF0 !important;
+  color: #4A5864 !important;
+  box-shadow: none;
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+/* Textos esmaecidos sobre os painéis escuros: piso de 4,5:1. */
+.gm-hero .text-white\/40 { color: rgb(255 255 255 / 0.72); }
+.gm-hero .text-white\/50 { color: rgb(255 255 255 / 0.76); }
+.gm-hero .text-white\/60 { color: rgb(255 255 255 / 0.8); }
+.gm-hero .text-white\/70 { color: rgb(255 255 255 / 0.86); }
+.gm-hero .text-gm-glow\/80 { color: rgb(var(--gm-glow)); }
 
 /* ─── Tela de login ─── */
 .gm-login {
