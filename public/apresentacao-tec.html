@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GM tec · Manual de Marca</title>
+<meta name="description" content="Manual de marca da GM tec: essência, identidade visual e aplicações. Tecnologia que trabalha por você.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gmeco.com.br/apresentacao-tec">
+<meta property="og:title" content="GM tec · Manual de Marca">
+<meta property="og:description" content="Essência, identidade visual e aplicações. Tecnologia que trabalha por você.">
+<meta property="og:image" content="https://www.gmeco.com.br/apresentacao-assets/og-tec.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/gmtec/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070C10;--gr:#0C141A;--gr2:#111A21;--paper:#F4F7FA;--paper2:#E4EBF0;--line:rgba(46,230,255,.16);--lineL:rgba(13,17,20,.1);--mut:#8696A3;--mutL:#5A6672;
+--b1:#9AF6FF;--b2:#2EE6FF;--b3:#1BBFE3;--b4:#0E7FA3;--b5:#0A4D63;--bt:#00708A;
+--metal:linear-gradient(100deg,#0A4D63 0%,#0E7FA3 20%,#1BBFE3 36%,#9AF6FF 44%,#2EE6FF 52%,#0E7FA3 70%,#1BBFE3 86%,#0A4D63 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:64px}
+body{background:var(--ink);color:var(--paper);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.sora{font-family:Sora,sans-serif}.mono{font-family:'JetBrains Mono',monospace}
+.wrap{width:min(1240px,100% - 48px);margin:0 auto}
+svg{display:block;overflow:visible}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;height:60px;display:flex;align-items:center;gap:22px;padding:0 24px;background:rgba(13,17,20,.78);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+nav .lg{display:flex;align-items:center;gap:10px;flex:none}
+nav .parts{display:flex;gap:4px;margin:0 auto}
+nav .parts a{font:500 13px Inter;color:var(--mut);padding:8px 14px;border-radius:99px;white-space:nowrap;transition:.25s}
+nav .parts a.on,nav .parts a:hover{color:var(--ink);background:var(--b2)}
+nav .v{font:500 11px 'JetBrains Mono';letter-spacing:.18em;color:var(--mut);text-transform:uppercase;white-space:nowrap}
+#prog{position:fixed;top:60px;left:0;height:2px;background:var(--metal);background-size:200% 100%;z-index:51;width:0}
+#toc{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:7px;transition:.3s}
+#toc a{display:flex;align-items:center;gap:10px;font:500 10.5px 'JetBrains Mono';letter-spacing:.12em;color:transparent;text-transform:uppercase;white-space:nowrap}
+#toc a i{width:14px;height:2px;background:#2A3742;border-radius:2px;transition:.3s;flex:none}
+#toc a.on i{width:26px;background:var(--b3)}
+#toc:hover a{color:var(--mut)}#toc:hover{background:rgba(13,17,20,.92);padding:12px 14px 12px 0;border-radius:0 14px 14px 0}
+#toc:hover a.on{color:var(--b2)}
+@media (max-width:1100px){#toc{display:none}}
+.wm{font-family:Sora;font-weight:600;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.wm i{font-style:normal;font-weight:300;background:linear-gradient(100deg,#2EE6FF 0%,#2EE6FF 38%,#C8FBFF 46%,#2EE6FF 54%,#2EE6FF 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.light .wm i,.wm.dk i{background:linear-gradient(100deg,#06303F,#0E7FA3 40%,#0089A8 55%,#06303F);background-size:260% 100%;-webkit-background-clip:text;background-clip:text}
+@keyframes flow{to{background-position:-260% 0}}
+.lk{display:inline-flex;align-items:center}
+.sy{display:block;aspect-ratio:172/144}
+section{position:relative;padding:120px 0;border-bottom:1px solid var(--line)}
+.light{background:var(--paper);color:var(--ink);border-color:var(--lineL)}
+.ey{font:500 12px 'JetBrains Mono';letter-spacing:.24em;text-transform:uppercase;color:var(--b2);display:flex;align-items:center;gap:14px}
+.ey:before{content:'';width:34px;height:1px;background:var(--b3)}
+.light .ey{color:var(--b4)}
+h2{font:300 clamp(40px,5.6vw,78px)/1.02 Sora;letter-spacing:-.045em;margin-top:22px}
+h2 b{font-weight:600}
+h2 em,.em{font-style:normal;background:var(--metal);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.light h2 em,.light .em{background:linear-gradient(100deg,#06303F,#0E7FA3 40%,#0089A8 55%,#06303F);background-size:260% 100%;-webkit-background-clip:text;background-clip:text}
+h3{font:600 24px/1.2 Sora;letter-spacing:-.02em}
+.lead{font-size:clamp(17px,1.35vw,19px);line-height:1.65;color:#CBD6DE;max-width:600px;margin-top:24px}
+.light .lead{color:var(--mutL)}
+.sm{font-size:14.5px;line-height:1.6;color:var(--mut)}.light .sm{color:var(--mutL)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mt{margin-top:56px}.mt2{margin-top:28px}
+.box{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--gr)}
+.light .box{border-color:var(--lineL);background:#fff}
+.tag{display:inline-block;font:500 11px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b2)}
+.light .tag{color:var(--b4)}
+.num{font:200 64px/1 Sora;letter-spacing:-.05em;color:var(--b3)}
+.part{min-height:92vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(800px 500px at 80% 50%,rgba(14,127,163,.14),transparent 70%),var(--ink)}
+.part .pn{font:200 clamp(140px,22vw,320px)/.8 Sora;letter-spacing:-.06em;background:var(--metal);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite;display:inline-block}
+.part h2{font-size:clamp(54px,8vw,120px)}
+.part>.sy{position:absolute;right:-8vw;top:50%;width:46vw;transform:translateY(-50%);opacity:.16}
+.part ol{list-style:none;columns:2;gap:40px;margin-top:40px;max-width:640px;font:400 15px/2 Inter;color:var(--mut)}
+.part ol span{font:500 12px 'JetBrains Mono';color:var(--b3);margin-right:10px}
+#topo{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;overflow:hidden;background:radial-gradient(900px 600px at 78% 45%,rgba(14,127,163,.16),transparent 70%),var(--ink)}
+#topo .big{position:absolute;right:-6vw;top:50%;width:min(62vw,860px);transform:translateY(-50%)}
+#topo h1{font:200 clamp(56px,9vw,140px)/.92 Sora;letter-spacing:-.055em;position:relative}
+#topo h1 b{font-weight:600}
+#topo .meta{display:flex;gap:40px;margin-top:60px;font:500 12px 'JetBrains Mono';letter-spacing:.18em;color:var(--mut);text-transform:uppercase;flex-wrap:wrap}
+#topo .meta b{display:block;color:var(--paper);font:400 15px Inter;letter-spacing:0;text-transform:none;margin-top:6px}
+.scroll{position:absolute;left:50%;bottom:26px;font:500 11px 'JetBrains Mono';letter-spacing:.3em;color:var(--mut);transform:translateX(-50%)}
+#manifesto p.mf{font:300 clamp(26px,3vw,40px)/1.35 Sora;letter-spacing:-.025em;max-width:980px;color:#3E4B55;margin-top:40px}
+#manifesto p.mf span{transition:color .4s}
+#manifesto p.mf span.lit{color:var(--paper)}
+#manifesto p.mf b{font-weight:600}
+.pmv>div{min-height:340px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.pmv p{font:300 26px/1.3 Sora;letter-spacing:-.02em}
+.val{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.val>div{border-radius:20px;padding:26px 22px;border:1px solid var(--lineL);background:#fff;min-height:330px;display:flex;flex-direction:column;gap:14px}
+.val h3{font-size:21px}
+.val .nb{font:500 12px 'JetBrains Mono';color:var(--b4)}
+.val .do{margin-top:auto;font:500 12.5px/1.5 Inter;color:var(--ink);padding-top:14px;border-top:1px solid var(--lineL)}
+.stmt{font:300 clamp(26px,2.7vw,38px)/1.4 Sora;letter-spacing:-.025em;max-width:1050px;margin-top:40px}
+.stmt u{text-decoration:none;border-bottom:2px solid var(--b4);padding-bottom:2px;font-weight:400}
+.stmt small{display:inline-block;font:500 10px 'JetBrains Mono';letter-spacing:.16em;color:var(--b3);vertical-align:super;margin-right:6px;text-transform:uppercase}
+.vs{display:grid;grid-template-columns:1fr 1fr;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.vs>div{padding:34px}
+.vs li{list-style:none;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;gap:12px}
+.vs li:last-child{border:0}
+.per{border-radius:24px;overflow:hidden;background:var(--gr);border:1px solid var(--line);display:flex;flex-direction:column}
+.per .hd{padding:28px;background:linear-gradient(150deg,#1B2A34,#0C141A);display:flex;gap:18px;align-items:center}
+.per .av{width:62px;height:62px;border-radius:50%;background:var(--metal);background-size:200% 200%;display:flex;align-items:center;justify-content:center;font:600 22px Sora;color:var(--ink);flex:none}
+.per .bd{padding:26px 28px;display:flex;flex-direction:column;gap:16px;font-size:14.5px;line-height:1.55;color:#CBD6DE}
+.per .bd b{display:block;font:500 11px 'JetBrains Mono';letter-spacing:.14em;color:var(--b2);text-transform:uppercase;margin-bottom:4px}
+.per q{font:300 19px/1.4 Sora;color:var(--paper);quotes:none}
+.arc{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+.arc .main{background:linear-gradient(150deg,#111A21,#070C10);border-radius:24px;padding:40px;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.arc .main h3{font:300 64px/1 Sora;letter-spacing:-.04em}
+.bar{height:8px;border-radius:9px;background:#1B2A34;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--metal);background-size:200% 100%}
+.pers li{list-style:none;display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--lineL)}
+.pers li span{padding:18px 4px;font:400 19px Sora;letter-spacing:-.01em}
+.pers li span+span{color:#97A6B2;text-decoration:line-through;text-decoration-color:rgba(14,127,163,.5)}
+.slider{margin:22px 0}.slider .lb{display:flex;justify-content:space-between;font:500 12px 'JetBrains Mono';letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.slider .tr{position:relative;height:2px;background:#1F2C36;margin-top:14px}
+.slider .tr i{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--b2);transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(46,230,255,.15)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ba>div{border-radius:18px;padding:22px;font-size:15.5px;line-height:1.55}
+.ba .no{background:#0E161C;color:#8696A3;border:1px dashed #2A3742}
+.ba .yes{background:var(--gr2);border:1px solid var(--line)}
+.ba .k{display:block;font:500 11px 'JetBrains Mono';letter-spacing:.14em;margin-bottom:8px;text-transform:uppercase}
+.ba .no .k{color:#6E7D89}.ba .yes .k{color:var(--b2)}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.words span{padding:8px 14px;border-radius:99px;font-size:14px;border:1px solid var(--lineL);background:#fff}
+.words.x span{background:transparent;color:#97A6B2;text-decoration:line-through}
+.phr{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.phr>div{border-radius:22px;padding:34px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;border:1px solid var(--line);background:var(--gr)}
+.phr h4{font:300 30px/1.15 Sora;letter-spacing:-.03em}.phr h4 b{font-weight:600}
+.rec{display:inline-flex;align-items:center;gap:8px;font:500 12px 'JetBrains Mono';letter-spacing:.14em;color:#ff5a4f}
+.rec:before{content:'';width:9px;height:9px;border-radius:50%;background:#ff3b30;animation:blink 1.1s infinite}
+@keyframes blink{50%{opacity:.2}}
+.pitch>div{border-left:2px solid var(--b3);padding:6px 0 6px 26px}
+.pitch p{font:300 22px/1.45 Sora;letter-spacing:-.015em;margin-top:10px}
+.pil{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pil>div{border-radius:22px;border:1px solid var(--line);background:var(--gr);padding:28px;min-height:380px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.pil .ic{width:54px;height:54px}
+.pil ul{list-style:none;font-size:14px;line-height:1.9;color:#CBD6DE;margin-top:auto}
+.pil ul li:before{content:'› ';color:var(--b3)}
+.pil .ar{position:absolute;right:-30px;top:18px;width:120px;opacity:.12}
+.met{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:56px}
+.met>div{padding:28px 24px 0 0;border-right:1px solid var(--line);margin-right:24px}
+.met>div:last-child{border:0}
+.cons{background:#0b0e11;border-radius:24px;border:1px solid var(--line);aspect-ratio:1.25;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.cons svg.grid{position:absolute;inset:0;width:100%;height:100%}
+.spec li{list-style:none;display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec li b{font:500 13px 'JetBrains Mono';color:var(--b2);text-align:right}
+.prot{background:var(--paper2);border-radius:22px;display:flex;align-items:center;justify-content:center;padding:60px}
+.prot .zone{position:relative;padding:48px;outline:1.5px dashed #4FA9C4}
+.prot .x{position:absolute;font:600 14px Sora;color:#0E7FA3}
+.mins{display:flex;align-items:flex-end;gap:46px;flex-wrap:wrap}
+.mins div{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.wrong{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.wrong>div{border-radius:18px;background:#fff;border:1px solid var(--lineL);aspect-ratio:1.15;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.wrong>div:after{content:'';position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1px),#E5484D calc(50% - 1px),#E5484D calc(50% + 1px),transparent calc(50% + 1px));opacity:.55}
+.wrong p{position:absolute;left:14px;bottom:12px;right:14px;font:500 12px Inter;color:var(--ink);z-index:2}
+.bgs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bgs>div{aspect-ratio:1.3;border-radius:18px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.bgs p{position:absolute;left:14px;bottom:12px;font:500 11px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase}
+.ok{color:#5fa776}.nok{color:#E5484D}
+.sig{display:grid;grid-template-columns:320px 1fr;gap:40px}
+.sig ul{list-style:none;border-top:1px solid var(--line)}
+.sig li{padding:20px 4px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;gap:16px;align-items:baseline;color:var(--mut);transition:.25s}
+.sig li b{font:400 21px Sora;letter-spacing:-.02em}
+.sig li small{display:block;font-size:13px;margin-top:4px}
+.sig li.on{color:var(--paper)}.sig li.on .n{color:var(--b2)}
+.sig .n{font:500 12px 'JetBrains Mono'}
+.stage{border-radius:28px;position:relative;overflow:hidden;transition:background .5s;min-height:540px}
+.stage>div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(.96);transition:.5s}
+.stage>div.on{opacity:1;transform:none}
+.stage .cap{position:absolute;left:24px;bottom:20px;font:500 11px 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase;opacity:.6}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sw>div{height:340px;border-radius:22px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink);background-size:200% 200%;animation:shine 7s ease-in-out infinite alternate;cursor:pointer}
+@keyframes shine{to{background-position:100% 100%}}
+.sw h4{font:600 22px Sora;letter-spacing:-.02em}
+.sw p{font:500 11.5px/1.75 'JetBrains Mono'}
+.base{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.base>div{height:190px;border-radius:20px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);cursor:pointer}
+.base h4{font:600 17px Sora}.base p{font:500 11px/1.7 'JetBrains Mono';opacity:.8}
+.rule{display:flex;height:70px;border-radius:16px;overflow:hidden}
+.ctr{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ctr>div{border-radius:16px;padding:22px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}
+.ctr b{font:600 26px Sora}.ctr p{font:500 11px 'JetBrains Mono';letter-spacing:.08em}
+#copied{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);background:var(--b2);color:var(--ink);padding:10px 18px;border-radius:99px;font:600 13px Inter;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+#copied.on{opacity:1;transform:translate(-50%,0)}
+.ty{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px}
+.ty>div{border-radius:24px;padding:34px;border:1px solid var(--lineL);background:#fff;min-height:400px;display:flex;flex-direction:column}
+.ty .aa{font-size:140px;line-height:1;letter-spacing:-.05em;margin:20px 0}
+.ty h4{font:600 26px Sora}.ty p{font-size:15px;color:var(--mutL);margin-top:8px;line-height:1.5}
+.hier li{list-style:none;display:grid;grid-template-columns:150px 1fr 190px;align-items:baseline;gap:24px;padding:20px 0;border-bottom:1px solid var(--lineL)}
+.hier .k{font:500 11px 'JetBrains Mono';letter-spacing:.14em;color:var(--b4);text-transform:uppercase}
+.hier .s{font:500 11.5px/1.6 'JetBrains Mono';color:var(--mutL)}
+#grafismo{overflow:hidden}
+.giant{position:absolute;left:-14vw;top:100px;width:70vw;opacity:.95}
+.gtxt{position:relative;display:flex;justify-content:flex-end}
+.gtxt>div{max-width:440px;background:rgba(13,17,20,.65);backdrop-filter:blur(8px);padding:30px;border-radius:24px;border:1px solid var(--line)}
+.gr4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative;margin-top:300px}
+.gr4>div{aspect-ratio:1;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.gr4 p{position:absolute;left:16px;bottom:14px;font:500 11px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--paper);z-index:3}
+.icons{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}
+.icons>div{aspect-ratio:1;border-radius:18px;background:var(--gr);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font:500 11px Inter;color:var(--mut)}
+.icons svg{width:40px;height:40px}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ph>div{border-radius:22px;overflow:hidden;aspect-ratio:.85;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:22px}
+.ph h4{font:600 19px Sora;position:relative;z-index:2}.ph p{font-size:13.5px;line-height:1.5;color:#d6cfc4;position:relative;z-index:2;margin-top:6px}
+.ph>div:before{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,17,20,.92),transparent 60%);z-index:1}
+.mo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mo>div{border-radius:22px;background:var(--gr);border:1px solid var(--line);overflow:hidden}
+.mo .st{height:240px;display:flex;align-items:center;justify-content:center;position:relative;background:#0b0e11;overflow:hidden}
+.mo .tx{padding:22px}
+.mo .tx p{font-size:14px;color:var(--mut);margin-top:6px;line-height:1.55}
+.mo .tx code{font:500 11.5px 'JetBrains Mono';color:var(--b2);display:block;margin-top:10px}
+@keyframes enter{0%,12%{transform:translateX(-140px);opacity:0}30%,100%{transform:none;opacity:1}}
+.a1 path{animation:enter 3.2s cubic-bezier(.2,.8,.2,1) infinite}
+.a1 path:nth-child(2){animation-delay:.12s}.a1 path:nth-child(3){animation-delay:.24s}.a1 path:nth-child(4){animation-delay:.36s}
+.clap{width:150px}
+@keyframes clap{0%,40%{transform:rotate(-24deg)}48%,100%{transform:rotate(0)}}
+.clap .top{transform-origin:6px 40px;animation:clap 2.4s cubic-bezier(.6,0,.4,1) infinite}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.feed>div{aspect-ratio:4/5;display:flex;align-items:flex-end;font:300 12px/1.15 Sora;letter-spacing:-.02em;padding:9px}
+.feed b{font-weight:600}
+.phone{width:300px;aspect-ratio:9/19.5;border-radius:44px;background:#000;padding:12px;box-shadow:0 50px 90px -30px rgba(0,0,0,.8),0 0 0 1px #2a2f36;flex:none}
+.phone .scr{width:100%;height:100%;border-radius:34px;overflow:hidden;position:relative;background:var(--ink);padding:44px 16px 0}
+.apps{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:250px;gap:16px}
+.app{border-radius:24px;overflow:hidden;position:relative}
+.cap2{position:absolute;left:22px;bottom:18px;font:500 11px 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase;opacity:.55;z-index:3}
+.bc{position:absolute;width:400px;height:228px;border-radius:14px;box-shadow:0 40px 70px -20px rgba(13,17,20,.55)}
+.ad{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:26px}
+.slide{aspect-ratio:16/9;border-radius:16px;overflow:hidden;position:relative;padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.chk li{list-style:none;padding:16px 0 16px 40px;border-bottom:1px solid var(--lineL);position:relative;font-size:16px;cursor:pointer;user-select:none}
+.chk li:before{content:'';position:absolute;left:0;top:15px;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--b4)}
+.chk li.on:before{background:var(--b2);border-color:var(--b2)}
+.chk li.on:after{content:'✓';position:absolute;left:5px;top:15px;color:var(--ink);font:700 14px Inter}
+.chk li.on{color:var(--mutL)}
+#fim{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center;border:0}
+#fim p{font:300 28px Sora;color:#CBD6DE}#fim p b{font-weight:600;color:var(--b2)}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:900px){nav .parts,nav .v{display:none}.split,.g2,.g3,.sig,.ty,.arc,.vs,.ba,.phr,.pmv{grid-template-columns:1fr}.g4,.sw,.pil,.wrong,.bgs,.ctr,.ph,.mo,.gr4,.met,.val,.base{grid-template-columns:1fr 1fr}.icons{grid-template-columns:repeat(4,1fr)}.apps{grid-template-columns:1fr 1fr}.apps>div{grid-column:span 2!important}.hier li{grid-template-columns:1fr}.bc{width:260px;height:150px}#topo .big{opacity:.3;width:110vw;right:-30vw}section{padding:84px 0}.part ol{columns:1}.phone{margin:auto}.prot{padding:22px}.prot .zone{padding:30px 26px}.prot .zone .wm{font-size:40px!important}.prot .zone .sy{width:46px!important}#fim .wm{font-size:80px!important}#fim .sy{width:140px!important}.stage .wm{font-size:64px!important}.stage .sy{width:72px!important}.stage{min-height:340px}#redes .split{grid-template-columns:1fr!important;gap:36px!important}}
+
+/* ===== abertura animada ===== */
+html.intro-on,html.intro-on body{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(900px 560px at 50% 50%,rgba(14,127,163,.13),transparent 70%),#070C10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3vw,34px);padding:0 20px}
+#intro .il{display:flex;align-items:center;font:600 clamp(20px,6.6vw,112px)/1 Sora,sans-serif;letter-spacing:-.045em;white-space:nowrap;color:#F4F7FA}
+#intro .isy{width:0;overflow:hidden;flex:none;display:flex;align-items:center}
+#intro .isy>span{display:block;width:.9em;aspect-ratio:172/144;margin-right:.2em;flex:none}
+#intro .ch{display:inline-block;overflow:hidden;line-height:1.32;vertical-align:bottom;white-space:pre}
+#intro .w3 .ch{font-weight:300;color:#27D6F7}
+#intro .mm{position:relative}
+#intro .mm .b{position:absolute;left:0;top:0;opacity:0}
+#intro .tg{font:300 clamp(18px,2.4vw,34px)/1.2 Sora,sans-serif;letter-spacing:-.025em;color:#CBD6DE;opacity:0}
+#intro .tg b{font-weight:600;background:var(--metal);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+#intro .skip{position:absolute;right:24px;bottom:22px;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.24em;color:#5A6672;background:none;border:0;cursor:pointer;text-transform:uppercase}
+#intro .skip:hover{color:#2EE6FF}
+
+@media (max-width:600px){.g4,.sw,.pil,.ph,.mo,.met,.val,.phr{grid-template-columns:1fr!important}.bgs,.wrong,.ctr,.gr4,.base{grid-template-columns:repeat(2,minmax(0,1fr))!important}.box{padding:22px}.met>div{margin-right:0;border-right:0;padding-right:0}.sw>div{height:220px}.apps{grid-auto-rows:220px}.hier li span{font-size:min(100%,8vw)}.stmt{font-size:22px}}
+
+.pil .ic{display:block;width:54px;height:54px}.pil .ic svg{width:100%;height:100%}
+.pulse path{animation:pulse 1.6s ease-in-out infinite}.pulse path:nth-child(2){animation-delay:.18s}.pulse path:nth-child(3){animation-delay:.36s}.pulse path:nth-child(4){animation-delay:.54s}
+@keyframes pulse{0%,100%{opacity:.25}35%{opacity:1}}
+.ln{opacity:0;animation:ln 3.2s var(--d) infinite}@keyframes ln{0%,8%{opacity:0;transform:translateX(-10px)}18%,85%{opacity:1;transform:none}100%{opacity:0}}
+@media (max-width:900px){#interface .g2{grid-template-columns:minmax(0,1fr)!important}#interface .g2>*{min-width:0}#interface .g2>div:first-child{padding:20px}#interface .g2>div:first-child>div:nth-child(2) div[style*='font:300 30px']{font-size:22px!important}}
+#intro .tg b{background:none!important;-webkit-text-fill-color:#2EE6FF;color:#2EE6FF;animation:none}
+</style></head><body>
+<div id="intro" aria-hidden="true"><div class="il" id="il"><span class="isy" id="isy"><span id="isym"></span></span></div><div class="tg" id="itg">Tecnologia que trabalha <b>por você.</b></div><button class="skip" id="iskip">Pular ›</button></div>
+<nav><a href="#topo" class="lg"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:21px">GM<i>tec</i></span></a>
+<div class="parts" id="parts"><a href="#p1" data-p="1">I · Essência</a><a href="#p2" data-p="2">II · Identidade visual</a><a href="#p3" data-p="3">III · Aplicações</a></div>
+<span class="v">Manual de marca · v4</span></nav>
+<div id="prog"></div><div id="toc"></div><div id="copied">Copiado</div>
+
+<header id="topo" data-t="Capa"><div class="big sy" data-sym="hero"></div>
+<div class="wrap"><div class="ey">GM tec · Manual de marca</div>
+<h1 style="margin-top:28px">Tecnologia<br>que <b>trabalha<br>por você.</b></h1>
+<p class="lead" style="max-width:520px">Tudo o que a GM tec é, como ela pensa, como fala e como aparece. Um guia para quem cria, vende e representa a marca.</p>
+<div class="meta"><span>Marca<b>GM tec</b></span><span>Grupo<b>Gabriel Moraes</b></span><span>Versão<b>4.0 · Dezembro 2026</b></span><span>Uso<b>Equipe e parceiros</b></span></div></div>
+<div class="scroll">ROLE ↓</div></header>
+
+<!-- ============ PARTE I ============ -->
+<section class="part" id="p1" data-t="Parte I"><span class="sy" data-sym="hero"></span><div class="wrap">
+<div class="pn">01</div><h2 style="margin-top:10px"><b>Essência.</b></h2>
+<p class="lead">Antes da cor e da fonte: por que a marca existe, em que acredita e como soa.</p>
+<ol><li><span>01</span>Manifesto</li><li><span>02</span>Propósito, missão e visão</li><li><span>03</span>Valores</li><li><span>04</span>Posicionamento</li><li><span>05</span>Público</li><li><span>06</span>Arquétipo e personalidade</li><li><span>07</span>Tom de voz</li><li><span>08</span>Frases e discurso</li><li><span>09</span>Pilares e método</li></ol></div></section>
+
+<section id="manifesto" data-t="Manifesto"><div class="wrap">
+<div class="ey">01 · Manifesto</div>
+<p class="mf" id="mf">Planilha não escala. Processo que depende de alguém lembrar, falha. A gente acredita em tecnologia que trabalha por você: sistema que organiza, site que vende, automação que faz sozinha o que antes tomava a tarde inteira. Não vendemos software de prateleira. Construímos sob medida, do jeito que a sua empresa já trabalha. Entregamos por etapas, colocamos no ar cedo e medimos o tempo que devolvemos para a sua equipe. A tecnologia muda toda semana, e a gente muda junto. Sempre um passo à frente. <b>1.. 2.. 3... no ar.</b></p>
+</div></section>
+
+<section id="proposito" class="light" data-t="Propósito"><div class="wrap">
+<div class="rv"><div class="ey">02 · Propósito, missão e visão</div><h2>Por que a gente<br><b>escreve código.</b></h2></div>
+<div class="g3 mt pmv rv">
+<div class="box"><span class="tag">Propósito · o porquê</span><p>Devolver <b>tempo e controle</b> a quem empreende, colocando a tecnologia para trabalhar no lugar das pessoas.</p><span class="sm">Cada tela, integração ou automação existe para tirar trabalho repetitivo de alguém.</span></div>
+<div class="box"><span class="tag">Missão · o que fazemos</span><p>Criar <b>sistemas, sites e automações sob medida</b> para pequenas e médias empresas, integrados ao que elas já usam e entregues em semanas.</p><span class="sm">Do jeito da empresa, não do jeito da ferramenta.</span></div>
+<div class="box" style="background:var(--ink);color:var(--paper);border:0"><span class="tag" style="color:var(--b2)">Visão · aonde vamos</span><p>Ser, até 2030, a <span class="em" style="font-weight:600">parceira de tecnologia</span> que o empresário do Sul do Brasil chama antes de comprar qualquer software.</p><span class="sm">Meta: 200 empresas rodando com sistemas GM tec.</span></div>
+</div></div></section>
+
+<section id="valores" class="light" data-t="Valores" style="padding-top:0"><div class="wrap">
+<div class="rv"><div class="ey">03 · Valores</div><h2>Cinco coisas que<br><b>não negociamos.</b></h2></div>
+<div class="val mt rv">
+<div><span class="nb">01</span><h3>Simples por fora</h3><p class="sm">A complexidade é problema nosso. Para quem usa, tem que ser óbvio.</p><p class="do">Na prática: se precisa de manual, a tela ainda não está pronta.</p></div>
+<div><span class="nb">02</span><h3>Sob medida</h3><p class="sm">O sistema se adapta à empresa, nunca o contrário. Ouvimos quem usa antes de desenhar.</p><p class="do">Na prática: todo projeto começa acompanhando o dia a dia da equipe.</p></div>
+<div><span class="nb">03</span><h3>Entrega que se vê</h3><p class="sm">Nada de meses no escuro. Toda semana tem algo novo para clicar e testar.</p><p class="do">Na prática: link de teste desde a primeira semana.</p></div>
+<div><span class="nb">04</span><h3>Dado é do cliente</h3><p class="sm">Segurança, backup e acesso por perfil. Os dados são da empresa e saem com ela quando quiser.</p><p class="do">Na prática: exportação completa a qualquer momento.</p></div>
+<div><span class="nb">05</span><h3>Sempre à frente</h3><p class="sm">Testamos o novo antes de oferecer. IA, integrações e automações que já funcionam aqui dentro.</p><p class="do">Na prática: usamos no nosso próprio ERP o que vendemos.</p></div>
+</div></div></section>
+
+<section id="posicionamento" data-t="Posicionamento"><div class="wrap">
+<div class="rv"><div class="ey">04 · Posicionamento</div><h2>Onde a gente <em>se coloca.</em></h2></div>
+<p class="stmt rv"><small>Para</small><u>donos e gestores de pequenas e médias empresas</u> presos em planilhas, sistemas engessados ou plataformas que não conversam, <small>a GM tec é</small><u>o time de tecnologia sob medida</u> que constrói sistemas, sites e automações com IA em semanas. <small>Diferente de</small>softwares de prateleira e fábricas de software lentas, <small>nós</small><u>partimos do seu processo</u>, entregamos por etapas e integramos com o marketing.</p>
+<div class="vs mt rv">
+<div style="background:#0A1116"><span class="tag" style="color:#6E7D89">Software de prateleira</span><ul class="mt2">
+<li><span class="nok">✕</span>A empresa se adapta à ferramenta</li><li><span class="nok">✕</span>Meses até ver alguma coisa funcionando</li><li><span class="nok">✕</span>Licença por usuário que nunca acaba</li><li><span class="nok">✕</span>Suporte por ticket, sem rosto</li><li><span class="nok">✕</span>Dados presos dentro da plataforma</li></ul></div>
+<div style="background:var(--gr2)"><span class="tag">GM tec</span><ul class="mt2">
+<li><span style="color:var(--b2)">›</span>Sistema desenhado para o seu processo</li><li><span style="color:var(--b2)">›</span>Primeira entrega no ar em dias</li><li><span style="color:var(--b2)">›</span>Projeto e manutenção com valor previsível</li><li><span style="color:var(--b2)">›</span>Fala direto com quem construiu</li><li><span style="color:var(--b2)">›</span>Dados seus, exportáveis a qualquer hora</li></ul></div></div>
+<div class="g4 mt rv">
+<div class="box"><span class="num">01</span><h3 class="mt2">Sob medida</h3><p class="sm" style="margin-top:8px">Telas, campos e regras do jeito que a sua equipe trabalha.</p></div>
+<div class="box"><span class="num">02</span><h3 class="mt2">Rápido</h3><p class="sm" style="margin-top:8px">Protótipo clicável em dias, primeira versão no ar em semanas.</p></div>
+<div class="box"><span class="num">03</span><h3 class="mt2">Integrado</h3><p class="sm" style="margin-top:8px">Meta Ads, Instagram, WhatsApp, Nuvemshop, planilhas e IA conversando entre si.</p></div>
+<div class="box"><span class="num">04</span><h3 class="mt2">Com o marketing junto</h3><p class="sm" style="margin-top:8px">A GM mkt traz o cliente; a GM tec organiza a venda. O mesmo time, os mesmos números.</p></div>
+</div></div></section>
+
+<section id="publico" data-t="Público"><div class="wrap">
+<div class="rv"><div class="ey">05 · Público</div><h2>Para quem <b>a gente fala.</b></h2>
+<p class="lead">Empresas de 5 a 150 pessoas que cresceram mais rápido que os seus processos. Quem decide é o dono ou o gestor de operações, que sente no dia a dia o custo do retrabalho.</p></div>
+<div class="g3 mt rv">
+<div class="per"><div class="hd"><div class="av">J</div><div><h3>Juliana, 41</h3><span class="sm">Sócia de e-commerce de moda</span></div></div>
+<div class="bd"><q>"Tenho seis anos de clientes numa plataforma que vai acabar. Não posso perder nada."</q>
+<div><b>Quer</b>Trocar de plataforma sem perder pedidos, clientes nem posição no Google.</div>
+<div><b>Dor</b>Medo de migrar e ficar dias com a loja fora do ar.</div>
+<div><b>Onde está</b>Instagram, grupos de lojistas, eventos de e-commerce.</div>
+<div><b>A GM tec entrega</b>Migração conferida linha a linha, CRM próprio e loja no ar sem pausa.</div></div></div>
+<div class="per"><div class="hd"><div class="av">E</div><div><h3>Eduardo, 47</h3><span class="sm">Dono de distribuidora · 30 pessoas</span></div></div>
+<div class="bd"><q>"Meu estoque está em três planilhas e nenhuma bate com a outra."</q>
+<div><b>Quer</b>Um sistema único: pedido, estoque, financeiro e equipe no mesmo lugar.</div>
+<div><b>Dor</b>Erro de pedido, retrabalho e decisões no escuro.</div>
+<div><b>Onde está</b>LinkedIn, associações comerciais, indicação de contador.</div>
+<div><b>A GM tec entrega</b>ERP sob medida com acesso por equipe e painel em tempo real.</div></div></div>
+<div class="per"><div class="hd"><div class="av">P</div><div><h3>Patrícia, 35</h3><span class="sm">Gestora de clínica · 3 unidades</span></div></div>
+<div class="bd"><q>"Minha equipe passa a manhã respondendo as mesmas perguntas no WhatsApp."</q>
+<div><b>Quer</b>Atendimento que responde, agenda e confirma sozinho.</div>
+<div><b>Dor</b>Equipe sobrecarregada e cliente esperando resposta.</div>
+<div><b>Onde está</b>Instagram, WhatsApp, cursos de gestão.</div>
+<div><b>A GM tec entrega</b>Automação com IA no WhatsApp integrada à agenda e ao sistema.</div></div></div>
+</div>
+<p class="sm mt2 rv">Personas de referência, inspiradas em projetos reais do grupo. Revisar a cada 6 meses.</p>
+</div></section>
+
+<section id="arquetipo" class="light" data-t="Arquétipo"><div class="wrap">
+<div class="rv"><div class="ey">06 · Arquétipo e personalidade</div><h2>Mago com<br><b>alma de Governante.</b></h2></div>
+<div class="arc mt rv">
+<div class="main" style="color:var(--paper)"><span class="tag" style="color:var(--b2)">Arquétipo principal</span><div><h3>O Mago</h3><p class="lead" style="color:#CBD6DE">Faz acontecer sozinho o que antes precisava de alguém: o pedido que vira nota, a mensagem que vira agendamento. Para o cliente parece mágica; por trás, é engenharia.</p></div>
+<div class="slider" style="margin:0"><div class="lb"><span>Mago</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div></div>
+<div style="display:flex;flex-direction:column;gap:18px">
+<div class="box" style="flex:1"><span class="tag">Arquétipo de apoio</span><h3 class="mt2" style="font:300 40px Sora;letter-spacing:-.03em">O Governante</h3><p class="sm" style="margin-top:10px">Traz ordem, controle e previsibilidade. É ele que garante que cada dado tem dono e cada processo tem regra.</p><div class="slider"><div class="lb" style="color:var(--mutL)"><span>Governante</span><span>30%</span></div><div class="bar" style="background:#E4EBF0"><i style="width:30%"></i></div></div></div>
+<div class="box" style="background:var(--paper2);border:0"><span class="tag">O que evitar</span><p class="sm" style="margin-top:10px">O <b>Rebelde</b> hacker que "quebra tudo" e o <b>Sábio</b> distante que só fala em termos técnicos.</p></div>
+</div></div>
+<div class="mt rv"><span class="tag">Personalidade · a GM tec é, mas não é</span>
+<ul class="pers mt2"><li><span>Inteligente</span><span>Arrogante</span></li><li><span>Precisa</span><span>Burocrática</span></li><li><span>Inovadora</span><span>Experimental demais</span></li><li><span>Simples</span><span>Simplória</span></li><li><span>Confiável</span><span>Engessada</span></li><li><span>Rápida</span><span>Apressada</span></li><li><span>Acessível</span><span>Técnica demais</span></li></ul></div>
+</div></section>
+
+<section id="voz" data-t="Tom de voz"><div class="wrap">
+<div class="split rv" style="align-items:start"><div><div class="ey">07 · Tom de voz</div><h2>Engenheiro que<br><b>fala como amigo.</b></h2>
+<p class="lead">A GM tec explica tecnologia como quem explica o caminho para um amigo: claro, calmo e sem palavras difíceis. Fala de tempo, de dinheiro e de controle, nunca de código.</p></div>
+<div style="padding-top:40px">
+<div class="slider"><div class="lb"><span>Formal</span><span>Descontraído</span></div><div class="tr"><i style="left:50%"></i></div></div>
+<div class="slider"><div class="lb"><span>Sério</span><span>Bem-humorado</span></div><div class="tr"><i style="left:30%"></i></div></div>
+<div class="slider"><div class="lb"><span>Técnico</span><span>Simples</span></div><div class="tr"><i style="left:82%"></i></div></div>
+<div class="slider"><div class="lb"><span>Contido</span><span>Entusiasmado</span></div><div class="tr"><i style="left:45%"></i></div></div>
+<div class="slider"><div class="lb"><span>Genérico</span><span>Autoral</span></div><div class="tr"><i style="left:75%"></i></div></div>
+</div></div>
+<div class="g4 mt rv">
+<div class="box"><span class="tag">Princípio 01</span><h3 class="mt2">Sem jargão</h3><p class="sm" style="margin-top:8px">Se a palavra precisa de tradução, troque pela tradução.</p></div>
+<div class="box"><span class="tag">Princípio 02</span><h3 class="mt2">Tempo é a métrica</h3><p class="sm" style="margin-top:8px">"37 horas por mês de volta" vale mais que "otimização de processos".</p></div>
+<div class="box"><span class="tag">Princípio 03</span><h3 class="mt2">Promete o que entrega</h3><p class="sm" style="margin-top:8px">Prazo realista, escopo claro, nada de "é só um botão".</p></div>
+<div class="box"><span class="tag">Princípio 04</span><h3 class="mt2">Calma no problema</h3><p class="sm" style="margin-top:8px">Quando algo falha: o que houve, o que fizemos, como evitamos.</p></div>
+</div>
+<div class="mt rv"><span class="tag">Antes e depois</span>
+<div class="ba mt2"><div class="no"><span class="k">Evitar</span>"Desenvolvemos soluções escaláveis em cloud com stack moderna e arquitetura de microsserviços."</div><div class="yes"><span class="k">Assim</span>"O pedido sai do site, entra no estoque e chega no financeiro. Sozinho."</div></div>
+<div class="ba" style="margin-top:14px"><div class="no"><span class="k">Evitar</span>"O deploy foi realizado com sucesso no ambiente de produção."</div><div class="yes"><span class="k">Assim</span>"Está no ar. Pode testar pelo link."</div></div>
+<div class="ba" style="margin-top:14px"><div class="no"><span class="k">Evitar</span>"Houve uma instabilidade pontual no servidor."</div><div class="yes"><span class="k">Assim</span>"O sistema ficou fora por 12 minutos às 14h. Já corrigimos e explicamos o motivo."</div></div></div>
+</div></section>
+
+<section id="vocab" class="light" data-t="Vocabulário" style="padding:90px 0"><div class="wrap split" style="align-items:start">
+<div class="rv"><span class="tag">Palavras que usamos</span><div class="words"><span>no ar</span><span>sob medida</span><span>sozinho</span><span>automático</span><span>integrado</span><span>painel</span><span>seu processo</span><span>tempo</span><span>simples</span><span>seguro</span><span>etapa</span><span>entrega</span><span>a gente</span></div></div>
+<div class="rv"><span class="tag">Palavras que evitamos</span><div class="words x"><span>stack</span><span>deploy</span><span>microsserviços</span><span>solução robusta</span><span>disruptivo</span><span>transformação digital</span><span>revolucionário</span><span>"é só um botão"</span><span>sinergia</span></div>
+<p class="sm mt2">Termo técnico só quando o cliente usar primeiro. Prazo sempre em dias úteis. Nunca prometer "100% automático" sem ter testado.</p></div>
+</div></section>
+
+<section id="frases" data-t="Frases"><div class="wrap">
+<div class="rv"><div class="ey">08 · Frases e discurso</div><h2>O que a gente<br><b>repete</b> <em>de propósito.</em></h2></div>
+<div class="phr mt rv">
+<div><span class="tag">Assinatura</span><h4>Tecnologia que trabalha <b>por você.</b></h4><p class="sm">Tagline oficial. Fecha vídeos, propostas e o rodapé do site.</p></div>
+<div><span class="tag">Conceito</span><h4>Sempre um passo <b>à frente.</b></h4><p class="sm">A ideia por trás do símbolo de setas. Para apresentações e o manifesto.</p></div>
+<div><span class="tag">Provocação</span><h4>Planilha não <b>escala.</b></h4><p class="sm">Abertura de anúncios e conversas. Toca na dor de quem cresceu e se perdeu.</p></div>
+<div><span class="rec" style="color:#2EE6FF">ONLINE</span><h4>1.. 2.. 3... <b>no ar!</b></h4><p class="sm">A versão tec da frase do Gabriel. Momento de lançamento: sistema publicado, site no ar, automação ligada.</p></div>
+<div><span class="tag">Princípio</span><h4>Se repete, <b>a gente automatiza.</b></h4><p class="sm">Para posts de método e para o diagnóstico de processos.</p></div>
+<div><span class="tag">CTA</span><h4>Vamos tirar isso <b>da planilha?</b></h4><p class="sm">Chamada padrão para conversa. Variações: "Quero meu sistema", "Falar com o Gabriel".</p></div>
+</div>
+<div class="g3 mt pitch rv">
+<div><span class="tag">Pitch · 10 segundos</span><p>A GM tec cria sistemas, sites e automações sob medida para a sua empresa rodar sozinha, entregues em semanas.</p></div>
+<div><span class="tag">Pitch · 30 segundos</span><p>Toda empresa que cresce acaba presa em planilha, WhatsApp e sistema que não conversa. A gente desenha um sistema do jeito que a sua equipe trabalha, integra com o que você já usa e coloca no ar por etapas, com a primeira entrega em dias.</p></div>
+<div><span class="tag">Bio do Instagram</span><p style="font-size:19px">Tecnologia que trabalha por você ›<br>Sistemas · Sites · Automações · IA<br>Planilha não escala.<br>1.. 2.. 3... no ar ↓</p></div>
+</div></div></section>
+
+<section id="pilares" data-t="Pilares"><div class="wrap">
+<div class="rv"><div class="ey">09 · Pilares e método</div><h2>Quatro setas,<br><b>quatro entregas.</b></h2>
+<p class="lead">Cada seta acende um pouco mais que a anterior, do petróleo ao ciano: a base, o processo, a velocidade e a faísca.</p></div>
+<div class="pil mt rv">
+<div><span class="ar sy" data-sym></span><span class="ic" data-ic="site"></span><span class="tag">Seta 1 · a base</span><h3>Sites</h3><p class="sm">Sites e landing pages rápidos, bonitos e feitos para converter.</p><ul><li>Site institucional</li><li>Landing pages</li><li>Lojas e catálogos</li></ul></div>
+<div><span class="ar sy" data-sym></span><span class="ic" data-ic="erp"></span><span class="tag">Seta 2 · o processo</span><h3>Sistemas e ERP</h3><p class="sm">A operação inteira em um só lugar: pedidos, estoque, agenda, financeiro, equipe.</p><ul><li>ERP sob medida</li><li>Portal do cliente</li><li>Painéis em tempo real</li></ul></div>
+<div><span class="ar sy" data-sym></span><span class="ic" data-ic="auto"></span><span class="tag">Seta 3 · a velocidade</span><h3>Automação e IA</h3><p class="sm">O que é repetitivo passa a acontecer sozinho, com IA onde faz sentido.</p><ul><li>Atendimento no WhatsApp</li><li>Agentes de IA</li><li>Rotinas automáticas</li></ul></div>
+<div><span class="ar sy" data-sym></span><span class="ic" data-ic="mig"></span><span class="tag">Seta 4 · a faísca</span><h3>Soluções sob medida</h3><p class="sm">O que não existe pronto: migrações, integrações e ideias novas.</p><ul><li>Migração de plataforma</li><li>Integrações e APIs</li><li>Projetos de inovação</li></ul></div>
+</div>
+<div class="met rv">
+<div><span class="num">01</span><h3 class="mt2">Mapear</h3><p class="sm" style="margin-top:8px">Acompanhar quem usa. Entender o processo antes de desenhar a tela.</p></div>
+<div><span class="num">02</span><h3 class="mt2">Desenhar</h3><p class="sm" style="margin-top:8px">Protótipo clicável em dias. O cliente aprova vendo, não imaginando.</p></div>
+<div><span class="num">03</span><h3 class="mt2">Construir</h3><p class="sm" style="margin-top:8px">Entregas semanais, no ar desde cedo, testadas por quem vai usar.</p></div>
+<div><span class="num">04</span><h3 class="mt2">Evoluir</h3><p class="sm" style="margin-top:8px">Suporte próximo, métricas de uso e novas funções conforme a empresa cresce.</p></div>
+</div></div></section>
+
+<!-- ============ PARTE II ============ -->
+<section class="part" id="p2" data-t="Parte II"><span class="sy" data-sym="hero"></span><div class="wrap">
+<div class="pn">02</div><h2 style="margin-top:10px"><b>Identidade</b> visual.</h2>
+<p class="lead">As regras que mantêm a marca reconhecível em qualquer tela, papel ou parede.</p>
+<ol><li><span>10</span>Logotipo e símbolo</li><li><span>11</span>Construção</li><li><span>12</span>Área de proteção e redução</li><li><span>13</span>Assinaturas</li><li><span>14</span>Fundos e usos incorretos</li><li><span>15</span>Cores</li><li><span>16</span>Tipografia</li><li><span>17</span>Grafismo e ícones</li><li><span>18</span>Imagem</li><li><span>19</span>Interface digital</li><li><span>20</span>Movimento</li></ol></div></section>
+
+<section id="logo" class="light" data-t="Logotipo"><div class="wrap split">
+<div class="rv" style="background:var(--paper2);border-radius:28px;aspect-ratio:1.1;display:flex;align-items:center;justify-content:center"><span class="sy" data-sym="light" style="width:60%"></span></div>
+<div class="rv"><div class="ey">10 · Logotipo e símbolo</div><h2>Quatro setas,<br><b>uma direção.</b></h2>
+<p class="lead">O símbolo "Avanço" é compartilhado por todo o grupo Gabriel Moraes. São quatro setas idênticas, sobrepostas e sempre apontando para a direita: progresso contínuo, passo a passo.</p>
+<p class="lead" style="font-size:16px">Na GM tec, as setas <b>acendem em sequência</b>: do petróleo profundo ao ciano elétrico, como um sistema ligando. As três primeiras são a base sólida; a quarta, em ciano, é a faísca da tecnologia.</p>
+<p class="lead" style="font-size:16px"><b>"GM"</b> em Sora Semibold é a assinatura de Gabriel Moraes. <b>"tec"</b> em Sora Light acende em ciano: no escuro, ciano elétrico; no claro, ciano profundo.</p></div>
+</div></section>
+
+<section id="construcao" data-t="Construção"><div class="wrap">
+<div class="rv"><div class="ey">11 · Construção</div><h2>Desenhado <b>na grade.</b></h2></div>
+<div class="split mt rv" style="align-items:start">
+<div class="cons"><svg class="grid" viewBox="0 0 500 400" preserveAspectRatio="none"><g stroke="rgba(46,230,255,.07)" stroke-width="1"><path d="M0 50H500M0 100H500M0 150H500M0 200H500M0 250H500M0 300H500M0 350H500M50 0V400M100 0V400M150 0V400M200 0V400M250 0V400M300 0V400M350 0V400M400 0V400M450 0V400"/></g></svg>
+<svg viewBox="-100 -92 204 184" style="width:78%;position:relative"><g id="consSym"></g>
+<g fill="none" stroke="#2EE6FF" stroke-width=".6" stroke-dasharray="2 2" opacity=".7"><path d="M-90 -62H96M-90 62H96M-90 0H96"/><path d="M-72 -78V78M-42 -78V78M-12 -78V78M18 -78V78M70 -78V78"/></g>
+<g font-family="JetBrains Mono" font-size="5.5" fill="#2EE6FF"><text x="-72" y="-82" text-anchor="middle">0</text><text x="-42" y="-82" text-anchor="middle">30</text><text x="-12" y="-82" text-anchor="middle">60</text><text x="18" y="-82" text-anchor="middle">90</text><text x="70" y="-82" text-anchor="middle">142</text><text x="-99" y="-60">−62</text><text x="-99" y="2">0</text><text x="-99" y="64">62</text></g>
+<path d="M-72 84 L-42 84" stroke="#2EE6FF" stroke-width=".8"/><text x="-57" y="91" font-family="JetBrains Mono" font-size="5" fill="#2EE6FF" text-anchor="middle">passo 30</text></svg></div>
+<ul class="spec">
+<li><span>Seta</span><b>traço 26 · ponta em ângulo reto</b></li>
+<li><span>Passo entre setas</span><b>30 unidades (constante)</b></li>
+<li><span>Altura da seta</span><b>124 + espessura do traço</b></li>
+<li><span>Caixa do símbolo</span><b>172 × 144 (1,19 : 1)</b></li>
+<li><span>Sobreposição</span><b>modo tela no escuro · multiplicar no claro</b></li>
+<li><span>Ordem das cores</span><b>petróleo profundo → ciano (esq. → dir.)</b></li>
+<li><span>Símbolo × nome</span><b>símbolo ≈ 1,1 × altura do "GM"</b></li>
+<li><span>"GM"</span><b>Sora 600 · espaçamento −4,5%</b></li>
+<li><span>"tec"</span><b>Sora 300 · #2EE6FF / #0089A8</b></li>
+</ul></div></div></section>
+
+<section id="protecao" class="light" data-t="Proteção"><div class="wrap">
+<div class="rv"><div class="ey">12 · Área de proteção e redução</div><h2>Espaço para <b>respirar.</b></h2>
+<p class="lead">Nada entra na área de proteção: texto, borda ou outro logo. A medida é <b>x = altura do "G"</b> de GM, em todos os lados.</p></div>
+<div class="split mt rv">
+<div class="prot"><div class="zone"><div class="lk" style="gap:18px"><span class="sy" data-sym="light" style="width:86px"></span><span class="wm dk" style="font-size:74px">GM<i>tec</i></span></div>
+<span class="x" style="left:16px;top:50%;transform:translateY(-50%)">x</span><span class="x" style="right:16px;top:50%;transform:translateY(-50%)">x</span><span class="x" style="top:12px;left:50%">x</span><span class="x" style="bottom:12px;left:50%">x</span></div></div>
+<div><span class="tag">Tamanho mínimo</span>
+<div class="mins mt2">
+<div><div class="lk" style="gap:10px"><span class="sy" data-sym="light" style="width:46px"></span><span class="wm dk" style="font-size:38px">GM<i>tec</i></span></div><span class="sm mono" style="font-size:11px">Ideal: 160 px · 40 mm</span></div>
+<div><div class="lk" style="gap:6px"><span class="sy" data-sym="light" style="width:24px"></span><span class="wm dk" style="font-size:20px">GM<i>tec</i></span></div><span class="sm mono" style="font-size:11px">Mínimo: 80 px · 20 mm</span></div>
+<div><span class="sy" data-sym="light" style="width:24px"></span><span class="sm mono" style="font-size:11px">Símbolo: 16 px · 6 mm</span></div></div>
+<p class="sm mt2">Abaixo do mínimo, use só o símbolo. Em favicon e ícone de app, use o símbolo sobre o Preto tec com cantos arredondados.</p></div>
+</div></div></section>
+
+<section id="assinaturas" data-t="Assinaturas"><div class="wrap">
+<div class="rv"><div class="ey">13 · Assinaturas</div><h2>Um nome,<br><b>seis formas</b> de assinar.</h2></div>
+<div class="sig mt rv"><ul id="sigl">
+<li class="on" data-i="0"><span class="n">01</span><div><b>Principal</b><small>Horizontal, sobre o Preto tec</small></div></li>
+<li data-i="1"><span class="n">02</span><div><b>Fundo claro</b><small>Sobre o Gelo, "tec" em ciano profundo</small></div></li>
+<li data-i="2"><span class="n">03</span><div><b>Vertical</b><small>Capas, perfis e espaços quadrados</small></div></li>
+<li data-i="3"><span class="n">04</span><div><b>Ícone de app</b><small>Favicon, avatar e atalho</small></div></li>
+<li data-i="4"><span class="n">05</span><div><b>Uma cor</b><small>Gravação, carimbo, adesivo</small></div></li>
+<li data-i="5"><span class="n">06</span><div><b>Com o grupo</b><small>Endosso "por Gabriel Moraes"</small></div></li></ul>
+<div class="stage" id="stage" style="background:var(--gr)">
+<div class="on" data-bg="#0C141A"><div class="lk" style="gap:30px"><span class="sy" data-sym style="width:150px"></span><span class="wm" style="font-size:132px">GM<i>tec</i></span></div><span class="cap">Principal · horizontal</span></div>
+<div data-bg="#F4F7FA" style="color:var(--ink)"><div class="lk" style="gap:30px"><span class="sy" data-sym="light" style="width:150px"></span><span class="wm dk" style="font-size:132px">GM<i>tec</i></span></div><span class="cap">Fundo claro</span></div>
+<div data-bg="#070C10" style="flex-direction:column;gap:26px"><span class="sy" data-sym style="width:170px"></span><span class="wm" style="font-size:96px">GM<i>tec</i></span><span class="cap">Vertical</span></div>
+<div data-bg="#111A21"><div style="width:240px;height:240px;border-radius:60px;background:#070C10;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px rgba(46,230,255,.25),0 40px 80px -20px #000"><span class="sy" data-sym style="width:140px"></span></div><span class="cap">Ícone de app</span></div>
+<div data-bg="#2EE6FF" style="color:#070C10"><div class="lk" style="gap:30px"><span class="sy" data-sym="mono" style="width:150px"></span><span class="wm" style="font-size:132px;color:#070C10">GM<span style="font-weight:300">tec</span></span></div><span class="cap">Uma cor · preto</span></div>
+<div data-bg="#070C10" style="flex-direction:column;gap:24px"><div class="lk" style="gap:26px"><span class="sy" data-sym style="width:120px"></span><span class="wm" style="font-size:104px">GM<i>tec</i></span></div><div style="display:flex;align-items:center;gap:14px;font:500 13px 'JetBrains Mono';letter-spacing:.3em;color:#8696A3"><span style="width:40px;height:1px;background:#0E6683"></span>POR GABRIEL MORAES<span style="width:40px;height:1px;background:#0E6683"></span></div><span class="cap">Endosso do grupo</span></div>
+</div></div></div></section>
+
+<section id="fundos" class="light" data-t="Fundos"><div class="wrap">
+<div class="rv"><div class="ey">14 · Fundos e usos incorretos</div><h2>Onde ela <b>acende.</b><br>E o que <em>não pode.</em></h2></div>
+<div class="bgs mt rv">
+<div style="background:#070C10"><span class="sy" data-sym style="width:42%"></span><p class="ok">✓ Preto tec</p></div>
+<div style="background:#F4F7FA;border:1px solid var(--lineL)"><span class="sy" data-sym="light" style="width:42%"></span><p class="ok">✓ Gelo</p></div>
+<div style="background:linear-gradient(160deg,#0E3A4A,#070C10 70%)"><span class="sy" data-sym style="width:42%"></span><p class="ok">✓ Interface ou foto escura</p></div>
+<div style="background:#2EE6FF"><span class="sy" data-sym="mono" style="width:42%"></span><p class="ok" style="color:#070C10">✓ Ciano · versão preta</p></div>
+</div>
+<div class="wrong mt rv">
+<div><span class="sy" data-sym="light" style="width:44%;transform:scaleX(1.5)"></span><p>Distorcer ou achatar</p></div>
+<div><span class="sy" data-sym="light" style="width:44%;transform:rotate(180deg)"></span><p>Girar ou inverter a direção</p></div>
+<div><span class="sy" data-sym="mkt" style="width:44%"></span><p>Usar o bronze da GM mkt</p></div>
+<div><span class="sy" data-sym="rev" style="width:44%"></span><p>Inverter a ordem das cores</p></div>
+<div><span class="sy" data-sym="light" style="width:44%;filter:drop-shadow(0 0 10px #2EE6FF) drop-shadow(0 0 20px #2EE6FF)"></span><p>Neon, brilho ou sombra extra</p></div>
+<div><div class="lk" style="gap:10px"><span class="sy" data-sym="light" style="width:50px"></span><span style="font:700 40px 'Courier New',monospace;color:#070C10">GMtec</span></div><p>Trocar a fonte</p></div>
+<div style="background:linear-gradient(120deg,#7B4DFF,#2F6BFF,#D94DFF)"><span class="sy" data-sym style="width:44%"></span><p style="color:#fff">Degradê roxo "tech" genérico</p></div>
+<div style="background:#1BBFE3"><span class="sy" data-sym style="width:44%"></span><p>Ciano sobre ciano</p></div>
+</div></div></section>
+
+<section id="cores" data-t="Cores"><div class="wrap">
+<div class="rv"><div class="ey">15 · Cores</div><h2><b>Elétrico</b> <em>puro.</em></h2>
+<p class="lead">Do petróleo profundo ao ciano elétrico: quatro tons que acendem em sequência. O petróleo é a base; o ciano é a faísca. Clique em qualquer cor para copiar o código.</p></div>
+<div class="sw mt rv">
+<div data-c="#0A4D63" style="background:linear-gradient(135deg,#0E6683,#0A4D63 60%,#06303F);color:#F4F7FA"><h4>Petróleo profundo</h4><p>HEX #0A4D63 → #0E6683<br>RGB 10 77 99<br>CMYK 90 45 35 35<br>Pantone 7476 C*<br>Seta 1 · base</p></div>
+<div data-c="#0E7FA3" style="background:linear-gradient(135deg,#139FC4,#0E7FA3 60%,#0A5F7C);color:#F4F7FA"><h4>Petróleo</h4><p>HEX #0E7FA3 → #139FC4<br>RGB 14 127 163<br>CMYK 85 35 20 5<br>Pantone 7461 C*<br>Seta 2 · processo</p></div>
+<div data-c="#1BBFE3" style="background:linear-gradient(135deg,#27D6F7,#1BBFE3 60%,#1399BA)"><h4>Azul-ciano</h4><p>HEX #1BBFE3 → #27D6F7<br>RGB 27 191 227<br>CMYK 70 0 8 0<br>Pantone 306 C*<br>Seta 3 · velocidade</p></div>
+<div data-c="#2EE6FF" style="background:linear-gradient(135deg,#9AF6FF,#2EE6FF 55%,#1BBFE3)"><h4>Ciano elétrico</h4><p>HEX #2EE6FF → #9AF6FF<br>RGB 46 230 255<br>CMYK 60 0 5 0<br>Pantone 311 C*<br>Seta 4 · a faísca</p></div></div>
+<div class="base mt2 rv">
+<div data-c="#070C10" style="background:#070C10"><h4>Preto tec</h4><p>#070C10 · RGB 7 12 16<br>CMYK 80 65 55 90<br>Fundos</p></div>
+<div data-c="#111A21" style="background:#111A21"><h4>Grafite</h4><p>#111A21 · RGB 17 26 33<br>CMYK 80 62 50 70<br>Cartões e camadas</p></div>
+<div data-c="#8696A3" style="background:#8696A3;color:#070C10"><h4>Cinza frio</h4><p>#8696A3 · RGB 134 150 163<br>CMYK 45 28 22 4<br>Texto secundário</p></div>
+<div data-c="#F4F7FA" style="background:#F4F7FA;color:#070C10"><h4>Gelo</h4><p>#F4F7FA · RGB 244 247 250<br>CMYK 3 1 0 0<br>Fundos claros</p></div>
+<div data-c="#0089A8" style="background:#0089A8;color:#F4F7FA"><h4>Ciano profundo</h4><p>#0089A8 · RGB 0 137 168<br>CMYK 90 25 20 0<br>"tec" e links no claro</p></div></div>
+<p class="sm mt2 rv">* Pantone aproximado: confirmar em prova de cor com a gráfica.</p>
+<div class="mt rv"><span class="tag">Proporção</span><div class="rule mt2"><div style="flex:60;background:#070C10;border:1px solid var(--line)"></div><div style="flex:30;background:linear-gradient(90deg,#0A4D63,#0E7FA3)"></div><div style="flex:10;background:var(--metal);background-size:200% 100%;animation:flow 6s linear infinite"></div></div>
+<div style="display:flex;font:500 12px 'JetBrains Mono';color:var(--mut);margin-top:12px;letter-spacing:.1em"><span style="flex:60">60% PRETO TEC / GELO</span><span style="flex:30">30% PETRÓLEO</span><span style="flex:10">10% CIANO</span></div>
+<p class="sm mt2">O ciano é a faísca: botões, links, números importantes e a última seta. Se tudo é ciano, nada é. O bronze é exclusivo da GM mkt e não entra na GM tec.</p></div>
+<div class="mt rv"><span class="tag">Contraste e acessibilidade</span>
+<div class="ctr mt2">
+<div style="background:#070C10;border:1px solid var(--line)"><b style="color:#2EE6FF">Aa</b><p style="color:#2EE6FF">CIANO / PRETO · 12,8:1 · AAA</p></div>
+<div style="background:#070C10;border:1px solid var(--line)"><b style="color:#F4F7FA">Aa</b><p style="color:#F4F7FA">GELO / PRETO · 18:1 · AAA</p></div>
+<div style="background:#F4F7FA"><b style="color:#00708A">Aa</b><p style="color:#00708A">#00708A / GELO · 5,3:1 · AA</p></div>
+<div style="background:#F4F7FA"><b style="color:#2EE6FF">Aa</b><p style="color:#0089A8">CIANO / GELO · 1,4:1 · NUNCA</p></div>
+</div></div>
+</div></section>
+
+<section id="tipografia" class="light" data-t="Tipografia"><div class="wrap">
+<div class="rv"><div class="ey">16 · Tipografia</div><h2>A mesma voz<br><b>do grupo.</b></h2>
+<p class="lead">Sora para a marca e os títulos. Inter para ler e para as telas dos sistemas. JetBrains Mono para números, códigos e etiquetas. Todas gratuitas no Google Fonts.</p></div>
+<div class="ty mt rv">
+<div><span class="mono" style="font-size:12px;letter-spacing:.2em;color:#0E7FA3">MARCA E TÍTULOS</span><div class="aa sora" style="font-weight:300">A<b style="font-weight:600">a</b></div><h4>Sora</h4><p>Light 300 e Semibold 600. O contraste entre os dois pesos na mesma frase é a assinatura visual do grupo.</p></div>
+<div><span class="mono" style="font-size:12px;letter-spacing:.2em;color:#0E7FA3">TEXTO E INTERFACE</span><div class="aa" style="font-family:Inter;font-weight:500">Aa</div><h4>Inter</h4><p>Regular 400, Medium 500 e Semibold 600. Telas, botões, tabelas e documentos.</p></div>
+<div style="background:#070C10;color:#F4F7FA;border:0"><span class="mono" style="font-size:12px;letter-spacing:.2em;color:#2EE6FF">DADOS</span><div class="aa mono" style="font-weight:500">Aa</div><h4 style="color:#fff">JetBrains Mono</h4><p style="color:#8696A3">ERP · 14 telas · no ar em 21 dias</p></div></div>
+<ul class="hier mt rv">
+<li><span class="k">Display</span><span class="sora" style="font-size:60px;font-weight:300;letter-spacing:-.05em;line-height:1">Planilha não <b style="font-weight:600">escala.</b></span><span class="s">Sora 300 + 600<br>64–140 px · −5%</span></li>
+<li><span class="k">Título</span><span class="sora" style="font-size:38px;font-weight:600;letter-spacing:-.035em">Tecnologia que trabalha por você</span><span class="s">Sora 600<br>32–48 px · −3,5%</span></li>
+<li><span class="k">Subtítulo</span><span class="sora" style="font-size:24px;font-weight:400;letter-spacing:-.02em">Sistemas, sites, automações e IA</span><span class="s">Sora 400<br>20–28 px · −2%</span></li>
+<li><span class="k">Texto / UI</span><span style="font-size:17px;line-height:1.6;color:#2E3A44">O pedido sai do site, entra no estoque e chega no financeiro. Sozinho, sem ninguém copiar nada de uma planilha para outra.</span><span class="s">Inter 400<br>14–18 px · entrelinha 1,6</span></li>
+<li><span class="k">Etiqueta</span><span class="mono" style="font-size:12px;letter-spacing:.24em;color:#0E7FA3">02 · SISTEMAS E ERP</span><span class="s">JetBrains Mono 500<br>11–13 px · +24% · caixa alta</span></li>
+</ul>
+<p class="sm mt2 rv">Títulos em caixa normal, nunca tudo em maiúsculas. Destaque com peso (300 → 600). Dentro dos sistemas, Inter em todos os tamanhos. Fonte de reserva: Helvetica ou Arial.</p>
+</div></section>
+
+<section id="grafismo" data-t="Grafismo"><span class="giant sy" data-sym="hero"></span><div class="wrap">
+<div class="gtxt rv"><div><div class="ey">17 · Grafismo e ícones</div><h2 style="font-size:52px"><b>Setas</b> que acendem.</h2>
+<p class="lead" style="font-size:16px">Ampliado e cortado pela borda, o símbolo vira grafismo: atravessa telas, divide seções e aponta para o que importa. Em versão de linha fina, lembra um circuito ligando.</p></div></div>
+<div class="gr4 rv">
+<div style="background:#070C10"><span class="sy" data-sym style="position:absolute;width:170%;left:-60%;top:6%"></span><p>Corte lateral</p></div>
+<div style="background:linear-gradient(160deg,#0E3A4A,#070C10)"><div style="position:absolute;left:14%;top:16%;right:-10%;bottom:-10%;border-radius:12px;background:#0C141A;box-shadow:0 0 0 1px rgba(46,230,255,.18);padding:14px"><i style="display:block;height:8px;width:40%;border-radius:4px;background:#1B2A34"></i><i style="display:block;height:44px;margin-top:12px;border-radius:8px;background:#111A21"></i><i style="display:block;height:44px;margin-top:8px;border-radius:8px;background:#111A21"></i></div><span class="sy" data-sym style="position:absolute;width:50%;right:-10%;bottom:-4%"></span><p>Sobre interface</p></div>
+<div style="background:#F4F7FA"><div id="patL" style="position:absolute;inset:18px 18px 46px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-content:center"></div><p style="color:#070C10">Padrão · papelaria</p></div>
+<div style="background:#070C10"><svg viewBox="0 0 200 200" style="position:absolute;inset:0;width:100%;height:100%"><g fill="none" stroke-width="1.2"><path d="M-20 30 L40 100 L-20 170" stroke="#0A4D63"/><path d="M20 30 L80 100 L20 170" stroke="#0E7FA3"/><path d="M60 30 L120 100 L60 170" stroke="#1BBFE3"/><path d="M100 30 L160 100 L100 170" stroke="#2EE6FF" stroke-width="2"/></g><g fill="#2EE6FF"><circle cx="160" cy="100" r="3"/><circle cx="120" cy="100" r="2" fill="#1BBFE3"/></g><path d="M160 100 H200" stroke="#2EE6FF" stroke-dasharray="3 4"/></svg><p>Linha · circuito</p></div>
+</div>
+<div class="mt rv"><span class="tag">Ícones · traço 2 px, pontas arredondadas, ciano</span>
+<div class="icons mt2" id="icons"></div></div>
+</div></section>
+
+<section id="imagem" data-t="Imagem"><div class="wrap">
+<div class="rv"><div class="ey">18 · Imagem</div><h2>Tela real,<br><b>luz</b> <em>fria.</em></h2>
+<p class="lead">A melhor imagem da GM tec é o próprio produto funcionando: telas reais em mockups, pessoas usando o sistema, bastidor de desenvolvimento. Luz fria com um ponto de ciano.</p></div>
+<div class="ph mt rv">
+<div style="background:radial-gradient(circle at 70% 30%,#1BBFE3 0,#0A4D63 28%,#070C10 70%)"><h4>Luz fria com faísca</h4><p>Ambiente escuro, reflexo ciano na tela ou no rosto. Temperatura de 5000 a 6500 K.</p></div>
+<div style="background:linear-gradient(200deg,#0E2A35,#070C10 60%)"><svg viewBox="0 0 100 70" style="position:absolute;left:18%;top:16%;width:64%;opacity:.7"><rect x="2" y="2" width="96" height="58" rx="4" fill="#0C141A" stroke="#2EE6FF" stroke-width=".8"/><rect x="8" y="10" width="26" height="44" rx="2" fill="#111A21"/><rect x="38" y="10" width="54" height="14" rx="2" fill="#111A21"/><path d="M40 48 L52 40 L62 44 L76 32 L90 30" fill="none" stroke="#2EE6FF" stroke-width="1.2"/></svg><h4>Produto em mockup</h4><p>Notebook ou celular com a tela real do cliente. Nada de tela inventada.</p></div>
+<div style="background:radial-gradient(circle at 40% 40%,#0E7FA3 0,#0A3A4A 35%,#070C10 75%)"><h4>Pessoas usando</h4><p>A equipe do cliente trabalhando com o sistema. Mostra o resultado, não o código.</p></div>
+</div>
+<div class="g2 mt rv">
+<div class="box"><span class="tag">Fazer</span><ul class="sm" style="list-style:none;margin-top:12px;line-height:2.1"><li>✓ Telas reais em mockups limpos</li><li>✓ Interface escura com destaques em ciano</li><li>✓ Pessoas reais no ambiente de trabalho</li><li>✓ Antes e depois: planilha → sistema</li><li>✓ Vertical 9:16 com gravação de tela</li></ul></div>
+<div class="box"><span class="tag" style="color:#E5484D">Evitar</span><ul class="sm" style="list-style:none;margin-top:12px;line-height:2.1"><li>✕ "Código Matrix" verde caindo na tela</li><li>✕ Robôs, cérebros azuis e hologramas</li><li>✕ Banco de imagem de "homem de terno no notebook"</li><li>✕ Degradês roxo e rosa genéricos de tecnologia</li><li>✕ Telas borradas ou com dados reais de clientes</li></ul></div>
+</div></div></section>
+
+<section id="interface" class="light" data-t="Interface"><div class="wrap">
+<div class="rv"><div class="ey">19 · Interface digital</div><h2>A marca<br><b>dentro do sistema.</b></h2>
+<p class="lead">Os sistemas da GM tec seguem a mesma identidade: painel escuro, cartões em grafite, ciano só para a ação principal. A interface do ERP do grupo é a referência viva.</p></div>
+<div class="g2 mt rv" style="align-items:stretch">
+<div style="background:#070C10;border-radius:22px;padding:30px;color:#EAF2F8;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="lk" style="gap:8px"><span class="sy" data-sym style="width:24px"></span><span class="wm" style="font-size:17px">GM<i>tec</i></span></div><span class="mono" style="font-size:10px;letter-spacing:.16em;color:#8696A3">PAINEL · HOJE</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+<div style="background:#111A21;border:1px solid #1B2A34;border-radius:14px;padding:14px"><span class="mono" style="font-size:9.5px;color:#8696A3;letter-spacing:.1em">PEDIDOS</span><div style="font:300 30px Sora;margin-top:6px">1.240</div><span style="font:500 11px Inter;color:#2EE6FF">+18%</span></div>
+<div style="background:#111A21;border:1px solid #1B2A34;border-radius:14px;padding:14px"><span class="mono" style="font-size:9.5px;color:#8696A3;letter-spacing:.1em">HORAS SALVAS</span><div style="font:300 30px Sora;margin-top:6px">37 h</div><span style="font:500 11px Inter;color:#2EE6FF">no mês</span></div>
+<div style="background:#111A21;border:1px solid #1B2A34;border-radius:14px;padding:14px"><span class="mono" style="font-size:9.5px;color:#8696A3;letter-spacing:.1em">NO AR</span><div style="font:300 30px Sora;margin-top:6px">99,9%</div><span style="font:500 11px Inter;color:#8696A3">30 dias</span></div></div>
+<div style="background:#111A21;border:1px solid #1B2A34;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;font:500 13px Inter"><span>Pedido #4821 · Loja</span><span style="font:600 10.5px Inter;padding:3px 9px;border-radius:99px;background:rgba(46,230,255,.12);color:#2EE6FF">Faturado</span></div>
+<div style="display:flex;justify-content:space-between;font:500 13px Inter"><span>Pedido #4820 · WhatsApp</span><span style="font:600 10.5px Inter;padding:3px 9px;border-radius:99px;background:rgba(14,127,163,.2);color:#27D6F7">Separando</span></div>
+<div style="display:flex;justify-content:space-between;font:500 13px Inter"><span>Pedido #4819 · Site</span><span style="font:600 10.5px Inter;padding:3px 9px;border-radius:99px;background:#1B2A34;color:#A8B6C1">Aguardando</span></div></div>
+<p class="mono" style="font-size:10px;color:#5A6672">Dados ilustrativos</p></div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div class="box"><span class="tag">Botões</span><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px"><span style="background:#2EE6FF;color:#070C10;padding:12px 20px;border-radius:99px;font:600 14px Inter">Ação principal</span><span style="background:#070C10;color:#F4F7FA;padding:12px 20px;border-radius:99px;font:600 14px Inter">Secundária</span><span style="border:1.5px solid #0E7FA3;color:#00708A;padding:10.5px 19px;border-radius:99px;font:600 14px Inter">Contorno</span></div><p class="sm" style="margin-top:12px">Ciano só para a ação mais importante da tela. Uma por tela.</p></div>
+<div class="box"><span class="tag">Campos e estados</span><div style="display:grid;gap:10px;margin-top:14px"><div style="border:1.5px solid #0089A8;border-radius:12px;padding:11px 14px;font:400 14px Inter;color:#070C10;box-shadow:0 0 0 4px rgba(0,137,168,.12)">contato@suaempresa.com.br</div><div style="display:flex;gap:8px;flex-wrap:wrap"><span style="font:600 11px Inter;padding:5px 11px;border-radius:99px;background:#E1F7EC;color:#1E7A4C">Concluído</span><span style="font:600 11px Inter;padding:5px 11px;border-radius:99px;background:#E0F4F8;color:#00708A">Em andamento</span><span style="font:600 11px Inter;padding:5px 11px;border-radius:99px;background:#FDEBD8;color:#9A5B13">Atenção</span><span style="font:600 11px Inter;padding:5px 11px;border-radius:99px;background:#FCE4E4;color:#B4232A">Erro</span></div></div></div>
+<div class="box"><span class="tag">Regras</span><p class="sm" style="margin-top:8px">Cantos de 12 a 20 px. Espaçamento em múltiplos de 4. Cores de status (verde, âmbar, vermelho) só para estados, nunca como decoração.</p></div>
+</div></div></div></section>
+
+<section id="movimento" data-t="Movimento"><div class="wrap">
+<div class="rv"><div class="ey">20 · Movimento</div><h2>A marca <b>liga</b><br>sempre para <em>frente.</em></h2>
+<p class="lead">Todo movimento da GM tec vai da esquerda para a direita, rápido e preciso, como um sistema iniciando. Nada de quicar ou balançar.</p></div>
+<div class="mo mt rv">
+<div><div class="st"><svg viewBox="-84 -72 172 144" class="a1" style="width:46%" id="moSym"></svg></div><div class="tx"><h3>Entrada em sequência</h3><p>As setas entram uma a uma, pela esquerda, com 120 ms de intervalo.</p><code>cubic-bezier(.2,.8,.2,1) · 700 ms</code></div></div>
+<div><div class="st"><svg viewBox="-84 -72 172 144" class="pulse" style="width:46%" id="moPulse"></svg></div><div class="tx"><h3>Pulso elétrico</h3><p>As setas acendem em sequência, do petróleo ao ciano, como um sistema ligando. Para carregamentos e vinhetas.</p><code>loop 1,6 s · 180 ms por seta</code></div></div>
+<div><div class="st"><div style="font:500 13px 'JetBrains Mono';color:#2EE6FF;display:flex;flex-direction:column;gap:8px;align-items:flex-start"><span class="ln" style="--d:0s">› 1.. 2.. 3...</span><span class="ln" style="--d:.6s">› conectando</span><span class="ln" style="--d:1.2s;color:#F4F7FA;font:600 22px Sora">no ar<span style="color:#2EE6FF">.</span></span></div></div><div class="tx"><h3>"1.. 2.. 3... no ar"</h3><p>Fechamento de vídeos de lançamento e telas de sucesso: contagem, linha de terminal e o símbolo acendendo.</p><code>contagem → status → logo · 2 s</code></div></div>
+</div></div></section>
+
+<!-- ============ PARTE III ============ -->
+<section class="part" id="p3" data-t="Parte III"><span class="sy" data-sym="hero"></span><div class="wrap">
+<div class="pn">03</div><h2 style="margin-top:10px"><b>Aplicações.</b></h2>
+<p class="lead">A marca no dia a dia: redes, anúncios, documentos, papelaria e equipe.</p>
+<ol><li><span>21</span>Redes sociais</li><li><span>22</span>Anúncios</li><li><span>23</span>Documentos e apresentações</li><li><span>24</span>Papelaria</li><li><span>25</span>Equipe e brindes</li><li><span>26</span>Checklist</li></ol></div></section>
+
+<section id="redes" data-t="Redes sociais"><div class="wrap">
+<div class="rv"><div class="ey">21 · Redes sociais</div><h2>O feed como<br><b>demonstração</b> <em>ao vivo.</em></h2></div>
+<div class="split mt rv" style="align-items:start;grid-template-columns:auto 1fr;gap:50px">
+<div class="phone"><div class="scr">
+<div style="display:flex;align-items:center;gap:14px"><div style="width:66px;height:66px;border-radius:50%;background:#070C10;box-shadow:0 0 0 2px #2EE6FF;display:flex;align-items:center;justify-content:center;flex:none"><span class="sy" data-sym style="width:38px"></span></div>
+<div style="display:flex;gap:14px;font:600 13px Inter;text-align:center"><span>212<br><small style="font-weight:400;color:#8696A3">posts</small></span><span>4,8 mil<br><small style="font-weight:400;color:#8696A3">seguidores</small></span><span>180<br><small style="font-weight:400;color:#8696A3">seguindo</small></span></div></div>
+<p style="font:600 13px Inter;margin-top:12px">GM tec</p><p style="font:400 12px/1.45 Inter;color:#CBD6DE;margin-top:2px">Tecnologia que trabalha por você ›<br>Sistemas · Sites · Automações · IA<br>Planilha não escala.</p>
+<div style="display:flex;gap:12px;margin:14px 0" id="hl"></div>
+<div class="feed" id="feedS" style="margin:0 -16px"></div></div></div>
+<div><span class="tag">Pilares de conteúdo</span>
+<div class="g2 mt2">
+<div class="box"><h3>Caso · 30%</h3><p class="sm" style="margin-top:6px">Antes e depois de um processo: planilha → sistema, horas economizadas, migração concluída.</p></div>
+<div class="box"><h3>Demonstração · 25%</h3><p class="sm" style="margin-top:6px">Gravação de tela: a automação rodando, o painel atualizando, o WhatsApp respondendo.</p></div>
+<div class="box"><h3>Dica · 25%</h3><p class="sm" style="margin-top:6px">"Se repete, automatiza": ferramentas e atalhos que qualquer empresa pode usar hoje.</p></div>
+<div class="box"><h3>Oferta · 20%</h3><p class="sm" style="margin-top:6px">Diagnóstico de processos, vagas do mês e lançamentos. Sempre com CTA claro.</p></div></div>
+<div class="g2 mt2">
+<div class="box"><span class="tag">Grade do feed</span><p class="sm" style="margin-top:8px">Escuro dominante, com um post gelo a cada três. O ciano aparece em um detalhe por post. Formato 4:5 (1080 × 1350).</p></div>
+<div class="box"><span class="tag">Legendas</span><p class="sm" style="margin-top:8px">Problema na primeira linha, solução em três passos, resultado em número. Até 5 hashtags, no fim.</p></div></div>
+</div></div>
+<div class="g3 mt rv" style="align-items:start">
+<div><span class="tag">Post · frase</span><div class="ad mt2" style="background:linear-gradient(150deg,#111A21,#070C10);aspect-ratio:4/5"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#2EE6FF">PROCESSO · 01</span><h4 style="font:300 38px/1.05 Sora;letter-spacing:-.04em">Planilha não <b style="font-weight:600">escala.</b><br><span class="em">Sistema escala.</span></h4><div class="lk" style="gap:8px"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:22px">GM<i>tec</i></span></div></div></div>
+<div><span class="tag">Carrossel · caso</span><div class="ad mt2" style="background:#F4F7FA;color:#070C10;aspect-ratio:4/5"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#0E7FA3">CASO · DISTRIBUIDORA · 60 DIAS</span><div><div style="font:200 96px/1 Sora;letter-spacing:-.06em">37<span style="font-size:48px">h</span></div><p style="font:400 16px Inter;color:#5A6672;margin-top:8px">por mês devolvidas à equipe com pedidos automáticos.</p></div><div style="display:flex;justify-content:space-between;align-items:center"><span class="sy" data-sym="light" style="width:30px"></span><span class="mono" style="font-size:11px;color:#0E7FA3">ARRASTE ›</span></div></div></div>
+<div><span class="tag">Stories · lançamento</span><div class="ad mt2" style="background:radial-gradient(circle at 50% 30%,#0E3A4A,#070C10 70%);aspect-ratio:9/16;max-height:560px;margin-left:auto;margin-right:auto;text-align:center;align-items:center"><span class="rec" style="color:#2EE6FF">ONLINE</span><div><span class="sy" data-sym style="width:90px;margin:0 auto 24px"></span><h4 style="font:300 34px/1.1 Sora;letter-spacing:-.03em">1.. 2.. 3...<br><b style="font-weight:600">no ar!</b></h4><p style="font-size:14px;color:#CBD6DE;margin-top:12px">Novo portal do cliente<br>lançado hoje.</p></div><div style="background:#2EE6FF;color:#070C10;padding:12px 22px;border-radius:99px;font:600 14px Inter">Quero um assim</div></div></div>
+</div></div></section>
+
+<section id="anuncios" class="light" data-t="Anúncios"><div class="wrap">
+<div class="rv"><div class="ey">22 · Anúncios</div><h2>Mostrar a dor,<br><b>entregar o alívio.</b></h2>
+<p class="lead">Anúncio da GM tec: começa no problema que o dono reconhece, mostra a tela resolvendo e fecha com um CTA direto. Logo pequeno no canto.</p></div>
+<div class="g3 mt rv">
+<div class="ad" style="background:#070C10;color:#F4F7FA"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#2EE6FF">GANCHO</span><h4 style="font:300 32px/1.1 Sora;letter-spacing:-.035em">Sua equipe ainda copia dado de uma planilha <b style="font-weight:600">para outra?</b></h4><div style="display:flex;justify-content:space-between;align-items:center"><span style="background:#2EE6FF;color:#070C10;padding:10px 18px;border-radius:99px;font:600 13px Inter">Falar com o Gabriel</span><span class="sy" data-sym style="width:30px"></span></div></div>
+<div class="ad" style="background:linear-gradient(150deg,#0A4D63,#0E7FA3 55%,#1BBFE3);color:#F4F7FA"><span class="mono" style="font-size:10px;letter-spacing:.2em">PROVA</span><div><div style="font:200 110px/1 Sora;letter-spacing:-.06em">0<span style="font-size:54px"> pedidos</span></div><p style="font:500 16px Inter;margin-top:6px">perdidos na migração de 6 anos de loja virtual.</p></div><div style="display:flex;justify-content:space-between;align-items:center"><span class="wm" style="font-size:22px">GM<span style="font-weight:300;color:#9AF6FF">tec</span></span><span class="sy" data-sym="white" style="width:30px"></span></div></div>
+<div class="ad" style="background:#fff;border:1px solid var(--lineL);color:#070C10"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#0E7FA3">OFERTA</span><h4 style="font:300 32px/1.1 Sora;letter-spacing:-.035em">Diagnóstico de processos <b style="font-weight:600">gratuito</b> em 30 minutos.</h4><div style="display:flex;justify-content:space-between;align-items:center"><span style="background:#070C10;color:#F4F7FA;padding:10px 18px;border-radius:99px;font:600 13px Inter">Agendar agora ›</span><span class="sy" data-sym="light" style="width:30px"></span></div></div>
+</div>
+<div class="g4 mt2 rv">
+<div class="box"><span class="tag">0–3 s</span><p class="sm" style="margin-top:6px">A dor em uma frase: planilha, retrabalho, WhatsApp lotado.</p></div>
+<div class="box"><span class="tag">3–10 s</span><p class="sm" style="margin-top:6px">A tela resolvendo, em gravação real.</p></div>
+<div class="box"><span class="tag">10–20 s</span><p class="sm" style="margin-top:6px">O resultado em tempo ou dinheiro.</p></div>
+<div class="box"><span class="tag">Final</span><p class="sm" style="margin-top:6px">CTA único e as setas acendendo.</p></div></div>
+</div></section>
+
+<section id="documentos" data-t="Documentos"><div class="wrap">
+<div class="rv"><div class="ey">23 · Documentos e apresentações</div><h2>Proposta que já<br><b>parece sistema.</b></h2></div>
+<div class="g2 mt rv">
+<div class="slide" style="background:radial-gradient(500px 300px at 85% 50%,rgba(14,127,163,.3),transparent 70%),#070C10;border:1px solid var(--line)"><div class="lk" style="gap:10px"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:20px">GM<i>tec</i></span></div><div style="position:relative;z-index:2"><span class="mono" style="font-size:11px;letter-spacing:.2em;color:#2EE6FF">PROPOSTA · DEZEMBRO 2026</span><h4 style="font:300 40px/1.05 Sora;letter-spacing:-.04em;margin-top:10px">Sistema de gestão<br><b style="font-weight:600">sob medida</b> <span class="em">· ERP + portal</span></h4></div><span class="sy" data-sym style="position:absolute;right:-80px;top:-30px;width:240px;opacity:.3"></span></div>
+<div class="slide" style="background:#F4F7FA;color:#070C10"><div style="display:flex;justify-content:space-between"><span class="mono" style="font-size:11px;letter-spacing:.2em;color:#0E7FA3">04 · CRONOGRAMA</span><span class="sy" data-sym="light" style="width:26px"></span></div>
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:12px;font:500 12px Inter"><span>Mapear</span><i style="height:12px;border-radius:6px;background:#0A4D63;width:22%"></i></div>
+<div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:12px;font:500 12px Inter"><span>Desenhar</span><i style="height:12px;border-radius:6px;background:#0E7FA3;width:30%;margin-left:18%"></i></div>
+<div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:12px;font:500 12px Inter"><span>Construir</span><i style="height:12px;border-radius:6px;background:#1BBFE3;width:52%;margin-left:40%"></i></div>
+<div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:12px;font:500 12px Inter"><span>No ar</span><i style="height:12px;border-radius:6px;background:#2EE6FF;width:10%;margin-left:90%"></i></div></div>
+<div style="display:flex;justify-content:space-between;font:500 10px 'JetBrains Mono';color:#5A6672"><span>SEMANA 1</span><span>SEMANA 3</span><span>SEMANA 6</span></div></div>
+</div>
+<p class="sm mt2 rv">Conteúdo dos exemplos é ilustrativo.</p>
+<div class="g3 mt2 rv">
+<div class="box"><span class="tag">Propostas</span><p class="sm" style="margin-top:6px">Capa escura, miolo gelo. Escopo em etapas, cronograma em barras e valor em destaque.</p></div>
+<div class="box"><span class="tag">Documentação</span><p class="sm" style="margin-top:6px">Manual do usuário com capturas de tela reais, passo a passo numerado e linguagem simples.</p></div>
+<div class="box"><span class="tag">Relatórios</span><p class="sm" style="margin-top:6px">Primeiro o ganho (horas, erros evitados, vendas), depois o detalhe técnico. Sempre um próximo passo.</p></div></div>
+</div></section>
+
+<section id="papelaria" class="light" data-t="Papelaria"><div class="wrap">
+<div class="rv"><div class="ey">24 · Papelaria</div><h2>No papel, <b>com precisão.</b></h2></div>
+<div class="apps mt rv">
+<div class="app" style="grid-column:span 4;grid-row:span 2;background:#D5DEE5">
+<div class="bc" style="left:8%;top:12%;background:linear-gradient(140deg,#111A21,#070C10);transform:rotate(-8deg);display:flex;align-items:center;justify-content:center"><div class="lk" style="gap:16px"><span class="sy" data-sym style="width:66px"></span><span class="wm" style="font-size:62px;color:#F4F7FA">GM<i>tec</i></span></div></div>
+<div class="bc" style="left:40%;top:40%;background:#F4F7FA;transform:rotate(6deg);padding:28px;color:#070C10"><h6 style="font:600 22px Sora;letter-spacing:-.02em">Gabriel Moraes</h6><p class="mono" style="font-size:10px;letter-spacing:.14em;color:#6E7D89;margin-top:4px">FUNDADOR · GM TEC</p><ul style="list-style:none;position:absolute;left:28px;bottom:24px;font:500 12.5px Inter;line-height:1.7"><li>gmeco.com.br</li><li>(00) 00000-0000</li></ul><span class="sy" data-sym="light" style="position:absolute;right:26px;bottom:22px;width:58px"></span></div><span class="cap2" style="color:#070C10">Cartão 90 × 50 mm · verniz localizado nas setas</span></div>
+<div class="app" style="grid-column:span 2;grid-row:span 2;background:#fff;border:1px solid var(--lineL);padding:28px 28px 52px;display:flex;flex-direction:column;justify-content:space-between;color:#070C10">
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="lk" style="gap:8px"><span class="sy" data-sym="light" style="width:24px"></span><span class="wm dk" style="font-size:18px">GM<i>tec</i></span></div><span class="mono" style="font-size:9px;color:#8696A3">15.12.2026</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><i style="height:5px;border-radius:3px;background:#E4EBF0;width:90%"></i><i style="height:5px;border-radius:3px;background:#E4EBF0"></i><i style="height:5px;border-radius:3px;background:#E4EBF0;width:80%"></i><i style="height:5px;border-radius:3px;background:#E4EBF0"></i><i style="height:5px;border-radius:3px;background:#E4EBF0;width:60%"></i></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #E4EBF0;padding-top:12px"><span class="mono" style="font-size:8.5px;color:#8696A3">GM TEC · GMECO.COM.BR</span><span class="sy" data-sym="light" style="width:44px;opacity:.3"></span></div><span class="cap2" style="color:#070C10">Papel timbrado A4</span></div>
+<div class="app" style="grid-column:span 3;background:#F4F7FA;border:1px solid var(--lineL);padding:26px 26px 46px;display:flex;align-items:center">
+<div style="width:100%;color:#070C10;font-size:14px"><p style="color:#2E3A44">Abraço,</p><div style="display:flex;gap:16px;align-items:center;margin-top:14px;padding-top:14px;border-top:2px solid #2EE6FF"><div style="width:52px;height:52px;border-radius:12px;background:#070C10;display:flex;align-items:center;justify-content:center;flex:none"><span class="sy" data-sym style="width:30px"></span></div><div><b style="font:600 15px Sora">Gabriel Moraes</b><p style="font-size:12.5px;color:#5A6672">Fundador · GM tec<br>gmeco.com.br · Tecnologia que trabalha por você.</p></div></div></div><span class="cap2" style="color:#070C10">Assinatura de e-mail</span></div>
+<div class="app" style="grid-column:span 3;background:#070C10;display:flex;align-items:center;justify-content:center;gap:30px">
+<div style="width:140px;height:190px;border-radius:6px;background:linear-gradient(160deg,#111A21,#070C10);box-shadow:0 30px 50px -20px #000,0 0 0 1px #1B2A34;display:flex;flex-direction:column;justify-content:space-between;padding:16px"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:16px">GM<i>tec</i></span></div>
+<div style="width:140px;height:190px;border-radius:6px;background:#F4F7FA;box-shadow:0 30px 50px -20px #000;position:relative;overflow:hidden"><span class="sy" data-sym="light" style="width:180px;position:absolute;left:-50px;top:30px"></span></div><span class="cap2" style="color:#F4F7FA">Pasta e envelope</span></div>
+</div></div></section>
+
+<section id="equipe" data-t="Equipe"><div class="wrap">
+<div class="rv"><div class="ey">25 · Equipe e brindes</div><h2>A marca <b>no dia a dia.</b></h2></div>
+<div class="g4 mt rv">
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#111A21"><svg viewBox="0 0 200 220" style="width:78%"><path d="M60 20 L30 34 L6 78 L36 92 L44 76 L44 210 L156 210 L156 76 L164 92 L194 78 L170 34 L140 20 Q100 44 60 20Z" fill="#070C10" stroke="#1B2A34" stroke-width="2"/></svg><span class="sy" data-sym style="position:absolute;width:18%;top:38%;left:41%"></span><span class="cap2">Camiseta · silk ciano</span></div>
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#0C141A"><div style="width:76%;aspect-ratio:1.5;border-radius:10px;background:linear-gradient(160deg,#2a3640,#161f26);box-shadow:0 20px 40px -10px #000;display:flex;align-items:center;justify-content:center;position:relative"><div style="width:30%;aspect-ratio:1;border-radius:22%;background:#070C10;display:flex;align-items:center;justify-content:center"><span class="sy" data-sym style="width:62%"></span></div></div><span class="cap2">Adesivo de notebook</span></div>
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#F4F7FA;border:0"><div style="width:64%;aspect-ratio:1.6;border-radius:14px;background:#070C10;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px -14px rgba(7,12,16,.5)"><div class="lk" style="gap:8px"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:22px;color:#F4F7FA">GM<i>tec</i></span></div></div><span class="cap2" style="color:#070C10">Mousepad</span></div>
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#070C10"><div style="width:120px;height:150px;border-radius:12px 12px 40px 40px;background:linear-gradient(90deg,#141c22,#25313a 45%,#10161b);display:flex;align-items:center;justify-content:center"><span class="sy" data-sym style="width:46px"></span></div><span class="cap2">Copo térmico · laser</span></div>
+</div>
+<div class="g2 mt rv">
+<div class="box"><span class="tag">Crachá e cordão</span><p class="sm" style="margin-top:6px">Cordão preto com o símbolo em ciano repetido. Crachá vertical com o nome em Sora 600.</p></div>
+<div class="box"><span class="tag">Ambiente</span><p class="sm" style="margin-top:6px">Parede escura com o símbolo gigante em linha de LED ciano, ou adesivo nas quatro cores.</p></div></div>
+</div></section>
+
+<section id="checklist" class="light" data-t="Checklist"><div class="wrap split" style="align-items:start">
+<div class="rv"><div class="ey">26 · Checklist</div><h2>Antes de <b>publicar.</b></h2><p class="lead">Dez perguntas para toda peça da GM tec. Clique para marcar.</p></div>
+<ul class="chk rv" id="chk">
+<li>A peça mostra uma dor real do cliente?</li><li>Tem uma tela real ou um resultado concreto?</li><li>O ganho está em tempo ou dinheiro?</li><li>O texto está livre de jargão técnico?</li><li>Sora nos títulos, Inter no texto?</li><li>Só preto tec, gelo, petróleo e ciano, sem bronze?</li><li>O ciano aparece só no destaque principal?</li><li>As setas apontam para a direita, na ordem certa?</li><li>Nenhum dado real de cliente está exposto?</li><li>Existe um CTA único e direto?</li></ul>
+</div></section>
+
+<section id="fim" data-t="Fim"><div class="lk" style="flex-direction:column;gap:30px"><span class="sy" data-sym style="width:200px"></span><span class="wm" style="font-size:120px">GM<i>tec</i></span></div>
+<p>Tecnologia que trabalha <b>por você.</b></p><span class="mono" style="font-size:11px;letter-spacing:.24em;color:var(--mut)">MANUAL DE MARCA GM TEC · V4 · DEZEMBRO 2026 · POR GABRIEL MORAES</span></section>
+
+<script>
+const XS=[-42,-12,18,48];let G=0;
+const V4=[['#0A4D63','#0E6683'],['#0E7FA3','#139FC4'],['#1BBFE3','#27D6F7'],['#2EE6FF','#9AF6FF']];
+const MET=[['#F2DDB8','#BC996C','#8C6C44'],['#E8CFA6','#A4825A','#7E6040'],['#DDC195','#8C6C44','#71553A'],['#D3B486','#7A5D3A','#654B33']];
+const LIG=[['#C9A574','#7A5D3A','#4A3722'],['#BF9A68','#6E5233','#43321F'],['#B48F5E','#634A2E','#3D2D1C'],['#A9845A','#5A432A','#362818']];
+const TEC=[['#0A4D63','#0E6683'],['#0E7FA3','#139FC4'],['#1BBFE3','#27D6F7'],['#2EE6FF','#9AF6FF']];
+function paths(mode,id){let defs='',p='';
+  XS.forEach((x,i)=>{let paint,bl='screen';
+    if(mode==='mono'){paint='#070C10';bl='normal'}
+    else if(mode==='white'){paint='#FFFFFF';bl='normal'}
+    else if(mode==='mkt'){const c=MET[i];defs+=`<linearGradient id="${id}${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient>`;paint=`url(#${id}${i})`;bl='multiply'}
+    else if(mode==='light'||mode==='rev'){const c=mode==='rev'?V4[3-i]:V4[i];defs+=`<linearGradient id="${id}${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient>`;paint=`url(#${id}${i})`;bl='multiply'}
+    else{const c=V4[i];
+      defs+=`<linearGradient id="${id}${i}" x1="0" y1="0" x2="1" y2="1" spreadMethod="reflect"><stop offset="0" stop-color="${c[0]}"/><stop offset=".42" stop-color="${c[1]}"/><stop offset=".5" stop-color="${i===3?'#E6FDFF':c[1]}"/><stop offset=".58" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[0]}"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 -1;1 1" dur="4.5s" begin="${-i*0.35}s" repeatCount="indefinite"/></linearGradient>`;paint=`url(#${id}${i})`}
+    p+=`<path d="M${x-30} -62 L${x+22} 0 L${x-30} 62" fill="none" stroke="${paint}" stroke-width="26" stroke-miterlimit="4" style="mix-blend-mode:${bl}"/>`});
+  return {defs,p}}
+function sym(mode){const id='m'+(G++),{defs,p}=paths(mode,id);return `<svg viewBox="-84 -72 172 144" width="100%" height="100%"><defs>${defs}</defs><g style="isolation:isolate">${p}</g></svg>`}
+document.querySelectorAll('[data-sym]').forEach(e=>e.innerHTML=sym(e.dataset.sym));
+{const r=paths('hero','cs');document.getElementById('consSym').innerHTML=`<defs>${r.defs}</defs><g style="isolation:isolate" opacity=".92">${r.p}</g>`;
+ const m=paths('hero','mo');document.getElementById('moSym').innerHTML=`<defs>${m.defs}</defs><g style="isolation:isolate">${m.p}</g>`;const q=paths('hero','pu');document.getElementById('moPulse').innerHTML=`<defs>${q.defs}</defs><g style="isolation:isolate">${q.p}</g>`}
+const pl=document.getElementById('patL');for(let k=0;k<20;k++){const s=document.createElement('span');s.className='sy';s.style.opacity=k===12?1:.18;s.innerHTML=sym('light');pl.appendChild(s)}
+const IC={site:['Site','<rect x="4" y="8" width="40" height="30" rx="3"/><path d="M4 15h40M9 11.5h.01M13 11.5h.01M16 42h16"/>'],erp:['Sistema','<rect x="5" y="5" width="16" height="16" rx="3"/><rect x="27" y="5" width="16" height="10" rx="3"/><rect x="27" y="21" width="16" height="22" rx="3"/><rect x="5" y="27" width="16" height="16" rx="3"/>'],auto:['Automação','<path d="M26 4L10 27h13l-3 17 18-24H25z"/>'],ia:['IA','<rect x="10" y="10" width="28" height="28" rx="6"/><path d="M18 4v6M30 4v6M18 38v6M30 38v6M4 18h6M4 30h6M38 18h6M38 30h6"/><path d="M19 29l5-10 5 10M21 26h6"/>'],int:['Integração','<circle cx="12" cy="12" r="6"/><circle cx="36" cy="36" r="6"/><path d="M18 12h10a8 8 0 0 1 8 8v10M30 36H20a8 8 0 0 1-8-8V18"/>'],mig:['Migração','<rect x="4" y="10" width="14" height="28" rx="3"/><rect x="30" y="10" width="14" height="28" rx="3"/><path d="M20 20h8l-3-3M28 28h-8l3 3"/>'],pan:['Painel','<rect x="4" y="6" width="40" height="36" rx="4"/><path d="M12 32v-6M20 32V18M28 32v-9M36 32V14"/>'],seg:['Segurança','<path d="M24 4l16 6v12c0 10-7 17-16 20C15 39 8 32 8 22V10z"/><path d="M17 23l5 5 9-10"/>']};
+const ico=d=>`<svg viewBox="0 0 48 48" fill="none" stroke="#2EE6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+document.getElementById('icons').innerHTML=Object.values(IC).map(([n,d])=>`<div>${ico(d)}${n}</div>`).join('');
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ico(IC[e.dataset.ic][1]));
+document.getElementById('hl').innerHTML=[['Casos',IC.pan[1]],['Demos',IC.auto[1]],['Dicas',IC.ia[1]],['Clientes',IC.seg[1]]].map(([n,d])=>`<div style="text-align:center;font:400 10px Inter;color:#CBD6DE"><div style="width:52px;height:52px;border-radius:50%;border:1.5px solid #0E6683;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><span style="width:22px;height:22px;display:block">${ico(d)}</span></div>${n}</div>`).join('');
+const FD=[['d','Planilha não <b>escala.</b>'],['l','<b>37 h</b> por mês'],['b','Se repete, <b>automatiza.</b>'],['l','Migração · <b>0 perdas</b>'],['d','<b>ERP</b> em 21 dias'],['l','IA no <b>WhatsApp</b>'],['d','1.. 2.. 3... <b>no ar!</b>'],['l','Caso · <b>distribuidora</b>'],['d','Sempre um passo <b>à frente.</b>']];
+document.getElementById('feedS').innerHTML=FD.map(([t,h])=>{const bg=t==='d'?'linear-gradient(150deg,#111A21,#070C10)':t==='l'?'#F4F7FA':'linear-gradient(140deg,#0A4D63,#0E7FA3 55%,#2EE6FF)';return `<div style="background:${bg};color:${t==='l'?'#070C10':'#F4F7FA'}">${h}</div>`}).join('');
+const li=[...document.querySelectorAll('#sigl li')],st=document.getElementById('stage'),pv=[...st.children];
+li.forEach(l=>l.onclick=()=>{const i=+l.dataset.i;li.forEach(x=>x.classList.toggle('on',x===l));pv.forEach((p,j)=>p.classList.toggle('on',j===i));st.style.background=pv[i].dataset.bg});
+const cp=document.getElementById('copied');document.querySelectorAll('[data-c]').forEach(e=>e.onclick=()=>{try{navigator.clipboard.writeText(e.dataset.c)}catch(_){}cp.textContent='Copiado '+e.dataset.c;cp.classList.add('on');setTimeout(()=>cp.classList.remove('on'),1400)});
+document.querySelectorAll('#chk li').forEach(l=>l.onclick=()=>l.classList.toggle('on'));
+const mf=document.getElementById('mf');mf.innerHTML=mf.innerHTML.replace(/(<b>.*?<\/b>)|([^\s<]+)/g,m=>`<span>${m}</span>`);const ws=[...mf.querySelectorAll(':scope>span')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const secs=[...document.querySelectorAll('[data-t]')],toc=document.getElementById('toc');
+toc.innerHTML=secs.map(s=>`<a href="#${s.id}"><i></i>${s.dataset.t}</a>`).join('');const ta=[...toc.children];
+const pa=[...document.querySelectorAll('#parts a')],prog=document.getElementById('prog'),hb=document.querySelector('#topo .big');
+const P=[1,2,3].map(n=>document.getElementById('p'+n));
+function onS(){const y=scrollY,h=innerHeight,ref=y+h*.4;prog.style.width=(y/Math.max(1,document.body.scrollHeight-h)*100)+'%';
+  let cur=0;secs.forEach((s,i)=>{if(s.offsetTop<=ref)cur=i});ta.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  let part=0;P.forEach((s,i)=>{if(s.offsetTop<=ref)part=i+1});pa.forEach(a=>a.classList.toggle('on',+a.dataset.p===part));
+  hb.style.transform=`translateY(calc(-50% + ${y*.25}px)) rotate(${y*.01}deg)`;
+  const r=mf.getBoundingClientRect(),k=Math.min(1,Math.max(0,(h*.85-r.top)/(r.height+h*.2)));const n=Math.round(k*ws.length);ws.forEach((w,i)=>w.classList.toggle('lit',i<n))}
+addEventListener('scroll',onS,{passive:true});onS();
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});history.replaceState(null,'',a.getAttribute('href'))}}));
+
+// ===== abertura animada: Gabriel Moraes Marketing -> GMmkt =====
+(function(){
+  const box=document.getElementById('intro');if(!box)return;
+  let seen=false;try{seen=sessionStorage.getItem('gmIntroTec')==='1'}catch(_){}
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(seen||reduce){box.remove();return}
+  document.documentElement.classList.add('intro-on');
+  const il=document.getElementById('il'),isy=document.getElementById('isy'),tg=document.getElementById('itg');
+  // monta as palavras letra a letra; k = letras que ficam
+  const W=[['Gabriel',[0],'w1'],[' ',[], ''],['Moraes',[0],'w2'],[' ',[],''],['Tecnologia',[0,1,2],'w3']];
+  const all=[],rm=[];let mm=null;
+  W.forEach(([t,keep,cl])=>{const w=document.createElement('span');w.className=cl;
+    [...t].forEach((c,i)=>{const s=document.createElement('span');s.className='ch';
+      if(cl==='w3'&&i===0){s.classList.add('mm');s.innerHTML='<span class="a">T</span><span class="b">t</span>';mm=s}
+      else s.textContent=c;
+      w.appendChild(s);all.push(s);if(!keep.includes(i))rm.push(s)});
+    il.appendChild(w)});
+  document.getElementById('isym').innerHTML=sym('hero');
+  const arrows=[...document.querySelectorAll('#isym path')];
+  arrows.forEach(p=>{p.style.opacity=0});
+  all.forEach(s=>{s.style.opacity=0});
+  const E='cubic-bezier(.7,0,.2,1)',O='cubic-bezier(.2,.8,.2,1)';
+  const wait=ms=>new Promise(r=>setTimeout(r,ms));
+  let done=false;
+  function finish(){if(done)return;done=true;try{sessionStorage.setItem('gmIntroTec','1')}catch(_){}
+    const a=box.animate([{opacity:1,transform:'none'},{opacity:0,transform:'scale(1.04)'}],{duration:750,easing:'ease',fill:'forwards'});
+    document.documentElement.classList.remove('intro-on');a.onfinish=()=>box.remove()}
+  document.getElementById('iskip').onclick=finish;
+  addEventListener('keydown',e=>{if(e.key==='Escape')finish()},{once:true});
+  async function run(){
+    try{await Promise.race([document.fonts.ready,wait(1800)])}catch(_){}
+    if(done)return;
+    // 1. nome completo entra
+    all.forEach((s,i)=>s.animate([{opacity:0,transform:'translateY(.35em)'},{opacity:1,transform:'none'}],{duration:620,delay:i*32,easing:O,fill:'forwards'}));
+    await wait(all.length*32+950);if(done)return;
+    // 2. abrevia: letras somem e o resto se aproxima
+    const fs=parseFloat(getComputedStyle(il).fontSize);
+    rm.forEach((s,i)=>{const w=s.getBoundingClientRect().width;s.animate([{width:w+'px',opacity:1},{width:'0px',opacity:0}],{duration:820,delay:i*18,easing:E,fill:'forwards'})});
+    if(mm){const a=mm.querySelector('.a'),b=mm.querySelector('.b');const wa=a.getBoundingClientRect().width;b.style.position='static';const wb=b.getBoundingClientRect().width;b.style.position='';
+      mm.animate([{width:wa+'px'},{width:wb+'px'}],{duration:820,easing:E,fill:'forwards'});
+      a.animate([{opacity:1},{opacity:0}],{duration:500,delay:200,fill:'forwards'});b.animate([{opacity:0},{opacity:1}],{duration:500,delay:200,fill:'forwards'})}
+    // 3. símbolo abre espaço e as setas entram uma a uma
+    isy.animate([{width:'0px'},{width:(1.1*fs)+'px'}],{duration:820,delay:120,easing:E,fill:'forwards'});
+    il.animate([{transform:'scale(1)'},{transform:'scale('+(innerWidth<700?1.75:1.28)+')'}],{duration:1400,delay:200,easing:E,fill:'forwards'});
+    await wait(520);if(done)return;
+    arrows.forEach((p,i)=>p.animate([{opacity:0,transform:'translateX(-90px)'},{opacity:1,transform:'none'}],{duration:700,delay:i*120,easing:O,fill:'forwards'}));
+    await wait(1100);if(done)return;
+    // 4. assinatura
+    tg.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:800,easing:O,fill:'forwards'});
+    await wait(1700);finish()}
+  run();
+})();
+</script></body></html>

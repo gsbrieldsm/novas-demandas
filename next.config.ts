@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
       { source: '/privacidade', destination: '/privacidade.html' },
       // Manual de marca GM mkt (apresentação navegável)
       { source: '/apresentacao', destination: '/apresentacao.html' },
+      { source: '/apresentacao-tec', destination: '/apresentacao-tec.html' },
     ]
   },
 }
