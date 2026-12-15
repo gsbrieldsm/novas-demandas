@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Relatório de entrega da migração da Ever4u para a Nuvemshop, por GM tec.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gmeco.com.br/migracao-ever4u">
+<meta property="og:title" content="Ever4u na Nuvemshop · Relatório de entrega">
+<meta property="og:description" content="A Ever4u mudou de casa. E já está vendendo. Tudo o que foi feito e o manual da loja nova.">
+<meta property="og:image" content="https://www.gmeco.com.br/migracao-ever4u/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/apresentacao-assets/favicon.svg" type="image/svg+xml">
+
+<title>Ever4u na Nuvemshop · Relatório de entrega · GM tec</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070C10;--gr:#0C141A;--gr2:#111A21;--paper:#F4F7FA;--paper2:#E4EBF0;--line:rgba(46,230,255,.16);--lineL:rgba(13,17,20,.1);--mut:#8696A3;--mutL:#5A6672;
+--b1:#9AF6FF;--b2:#2EE6FF;--b3:#1BBFE3;--b4:#0E7FA3;--b5:#0A4D63;--bt:#0089A8;
+--metal:linear-gradient(100deg,#0A4D63 0%,#0E7FA3 20%,#1BBFE3 36%,#9AF6FF 44%,#2EE6FF 52%,#0E7FA3 70%,#1BBFE3 86%,#0A4D63 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--ink);color:var(--paper);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.wrap{width:min(1200px,100% - 48px);margin:0 auto}
+svg{display:block;overflow:visible}
+.mono{font-family:'JetBrains Mono',monospace}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;height:60px;display:flex;align-items:center;gap:20px;padding:0 24px;background:rgba(7,12,16,.78);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+nav .lg{display:flex;align-items:center;gap:10px;text-decoration:none}
+nav .x{font:300 14px Sora;color:var(--mut)}
+nav .cl{height:15px;filter:invert(1);opacity:.9}
+nav .parts{display:flex;gap:2px;margin-left:auto}
+nav .parts a{font:500 12.5px Inter;color:var(--mut);padding:8px 13px;border-radius:99px;white-space:nowrap;transition:.25s;text-decoration:none}
+nav .parts a.on,nav .parts a:hover{color:var(--ink);background:var(--b2)}
+@media(max-width:980px){nav .parts{display:none}}
+#prog{position:fixed;top:60px;left:0;height:2px;background:var(--metal);background-size:200% 100%;z-index:51;width:0}
+.wm{font-family:Sora;font-weight:600;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.wm i{font-style:normal;font-weight:300;color:var(--b2)}
+.light .wm i{color:var(--bt)}
+/* type */
+section{position:relative;padding:130px 0;border-bottom:1px solid var(--line)}
+.light{background:var(--paper);color:var(--ink);border-color:var(--lineL)}
+.ey{font:500 12px 'JetBrains Mono';letter-spacing:.24em;text-transform:uppercase;color:var(--b2);display:flex;align-items:center;gap:14px}
+.ey:before{content:'';width:34px;height:1px;background:var(--b3)}
+.light .ey{color:var(--b4)}
+h2{font:300 clamp(40px,5.4vw,76px)/1.02 Sora;letter-spacing:-.045em;margin-top:22px}
+h2 b{font-weight:600}
+.em{font-style:normal;background:var(--metal);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite}
+.light .em{background:linear-gradient(100deg,#06303F,#0E7FA3 40%,#0089A8 55%,#06303F);background-size:260% 100%;-webkit-background-clip:text;background-clip:text}
+@keyframes flow{to{background-position:-260% 0}}
+h3{font:600 22px/1.25 Sora;letter-spacing:-.02em}
+.lead{font-size:clamp(17px,1.3vw,19px);line-height:1.7;color:#CBD6DE;max-width:640px;margin-top:24px}
+.light .lead{color:var(--mutL)}
+.sm{font-size:14.5px;line-height:1.65;color:var(--mut)}.light .sm{color:var(--mutL)}
+.tag{display:inline-block;font:500 11px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b2)}
+.light .tag{color:var(--b4)}
+.mt{margin-top:64px}.mt2{margin-top:28px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.box{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--gr)}
+.light .box{border-color:var(--lineL);background:#fff}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* cover */
+#capa{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden;background:radial-gradient(900px 620px at 76% 48%,rgba(14,127,163,.2),transparent 70%),var(--ink)}
+#capa .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(700px 500px at 75% 50%,#000,transparent 75%);opacity:.5}
+#capa .big{position:absolute;right:-12vw;opacity:.75;top:50%;width:min(56vw,760px);transform:translateY(-50%)}
+#capa .big path{stroke-dasharray:180;stroke-dashoffset:180;animation:draw 1.2s cubic-bezier(.6,0,.2,1) forwards}
+#capa .big path:nth-child(2){animation-delay:.18s}#capa .big path:nth-child(3){animation-delay:.36s}#capa .big path:nth-child(4){animation-delay:.54s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pair{display:flex;align-items:center;gap:22px;position:relative}
+.pair .cl{height:34px;filter:invert(1)}
+.pair .x{font:200 30px Sora;color:var(--b3)}
+.pair .ns{font:600 27px Sora;letter-spacing:-.03em}
+#capa h1{font:200 clamp(44px,5.6vw,84px)/.98 Sora;letter-spacing:-.05em;position:relative;margin-top:40px;max-width:min(58vw,760px)}
+#capa h1 b{font-weight:600}
+#capa .sub{position:relative;font-size:19px;line-height:1.6;color:#CBD6DE;max-width:520px;margin-top:30px}
+#capa .meta{position:relative;display:flex;gap:46px;margin-top:62px;flex-wrap:wrap}
+#capa .meta div{font:500 11px 'JetBrains Mono';letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
+#capa .meta b{display:block;font:400 17px Sora;letter-spacing:-.01em;color:var(--paper);text-transform:none;margin-top:8px}
+.live{display:inline-flex;align-items:center;gap:9px;color:var(--b2)!important}
+.live:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--b2);box-shadow:0 0 0 0 rgba(46,230,255,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(46,230,255,0)}100%{box-shadow:0 0 0 0 rgba(46,230,255,0)}}
+.scroll{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);font:500 10px 'JetBrains Mono';letter-spacing:.3em;color:var(--mut)}
+/* letter */
+#obrigado .letter{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+#obrigado .letter p{font:300 clamp(20px,1.7vw,25px)/1.6 Sora;letter-spacing:-.015em;color:#1d2a33;margin-bottom:24px}
+#obrigado .letter p b{font-weight:600;color:var(--ink)}
+#obrigado .sig{display:flex;align-items:center;gap:16px;margin-top:40px;padding-top:30px;border-top:1px solid var(--lineL)}
+#obrigado .sig .n{font:600 17px Sora}#obrigado .sig .r{font-size:13px;color:var(--mutL);margin-top:3px}
+@media(max-width:900px){#obrigado .letter{grid-template-columns:1fr;gap:30px}}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.nums>div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 28px 30px;position:relative;overflow:hidden}
+.nums>div:after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--metal);background-size:260% 100%;transform:scaleX(0);transform-origin:left;transition:transform 1.2s .2s cubic-bezier(.2,.7,.2,1)}
+.nums>div.in:after{transform:scaleX(1)}
+.nums .n{font:200 clamp(48px,5vw,74px)/1 Sora;letter-spacing:-.05em}
+.nums .n small{font-size:.42em;font-weight:300;color:var(--b3);margin-left:4px;letter-spacing:-.02em}
+.nums .l{font:500 11px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--b2);margin-top:16px}
+.nums .d{font-size:13.5px;line-height:1.55;color:var(--mut);margin-top:8px}
+@media(max-width:900px){.nums{grid-template-columns:1fr 1fr}}
+.virada{margin-top:24px;display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:22px;padding:30px 34px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(90deg,rgba(10,77,99,.25),rgba(46,230,255,.06))}
+.virada .t{font:200 46px/1 Sora;letter-spacing:-.04em}.virada .t span{display:block;font:500 10.5px 'JetBrains Mono';letter-spacing:.16em;color:var(--mut);margin-top:10px;text-transform:uppercase}
+.virada .bar{height:2px;background:var(--metal);background-size:260% 100%;animation:flow 3s linear infinite;border-radius:2px}
+.virada .mid{text-align:center;font:500 12px 'JetBrains Mono';letter-spacing:.14em;color:var(--b2);text-transform:uppercase}
+.virada .mid b{display:block;font:600 30px Sora;letter-spacing:-.03em;color:var(--paper);text-transform:none;margin-bottom:6px}
+@media(max-width:900px){.virada{grid-template-columns:1fr;text-align:center}.virada .bar{display:none}}
+/* timeline */
+.tl{position:relative;margin-top:70px}
+.tl:before{content:'';position:absolute;left:130px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--b5),var(--b2))}
+.tl .it{display:grid;grid-template-columns:130px 1fr;gap:0 46px;padding-bottom:46px;position:relative}
+.tl .dt{font:300 30px/1 Sora;letter-spacing:-.03em;text-align:right;padding-right:28px}
+.tl .dt span{display:block;font:500 10px 'JetBrains Mono';letter-spacing:.18em;color:var(--mut);margin-top:8px;text-transform:uppercase}
+.tl .it:before{content:'';position:absolute;left:124px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--ink);border:2px solid var(--b3)}
+.tl .it.go:before{background:var(--b2);border-color:var(--b2);box-shadow:0 0 18px var(--b2)}
+.tl h3{font-size:21px}
+.tl ul{list-style:none;margin-top:12px;display:grid;gap:7px}
+.tl li{font-size:15px;line-height:1.55;color:#B9C6CF;padding-left:20px;position:relative}
+.tl li:before{content:'›';position:absolute;left:2px;color:var(--b3);font-weight:600}
+@media(max-width:700px){.tl:before{left:8px}.tl .it{grid-template-columns:1fr;padding-left:34px}.tl .it:before{left:2px}.tl .dt{text-align:left;padding:0 0 12px}}
+/* fronts */
+.fr{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:64px}
+.fr .box{display:flex;flex-direction:column;gap:14px;transition:transform .35s,border-color .35s}
+.fr .box:hover{transform:translateY(-4px);border-color:var(--b4)}
+.fr .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--paper2);color:var(--b4)}
+.fr .ic svg{width:22px;height:22px}
+.fr ul{list-style:none;display:grid;gap:8px;margin-top:4px}
+.fr li{font-size:14px;line-height:1.5;color:var(--mutL);padding-left:18px;position:relative}
+.fr li:before{content:'';position:absolute;left:0;top:8px;width:8px;height:2px;background:var(--b3)}
+.fr li b{color:var(--ink);font-weight:600}
+@media(max-width:900px){.fr{grid-template-columns:1fr}}
+/* before after */
+.ba{width:100%;border-collapse:collapse;margin-top:60px}
+.ba th,.ba td{text-align:left;padding:18px 20px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+.ba th{font:500 11px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.ba th:last-child{color:var(--b2)}
+.ba td:first-child{font:600 15px Sora;width:22%}
+.ba td:nth-child(2){color:var(--mut);width:36%}
+.ba td:last-child{color:var(--paper)}
+.ba tr:hover td{background:rgba(46,230,255,.035)}
+/* devices */
+#vitrine{overflow:hidden;background:radial-gradient(900px 500px at 50% 60%,rgba(14,127,163,.18),transparent 70%),var(--ink)}
+.stage{position:relative;margin-top:70px;height:640px}
+.laptop{position:absolute;left:0;top:0;width:78%}
+.laptop .scr{border:10px solid #1a242c;border-bottom-width:14px;border-radius:18px 18px 0 0;overflow:hidden;aspect-ratio:16/10;background:#fff;box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.laptop .scr img{width:100%;display:block}
+.laptop .base{height:16px;margin:0 -6%;background:linear-gradient(#2a3640,#151d23);border-radius:0 0 16px 16px}
+.phone{position:absolute;right:2%;top:60px;width:250px;border:9px solid #1a242c;border-radius:38px;overflow:hidden;aspect-ratio:390/844;background:#fff;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 1px rgba(46,230,255,.25)}
+.phone img{width:100%;display:block}
+.phone.p2{right:calc(2% + 190px);top:150px;width:210px;opacity:.95}
+.callout{position:absolute;font:500 11px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--b2);display:flex;align-items:center;gap:10px}
+.callout:before{content:'';width:9px;height:9px;border-radius:50%;background:var(--b2);box-shadow:0 0 14px var(--b2)}
+@media(max-width:900px){.stage{height:auto}.laptop,.phone{position:relative;width:100%;right:auto;top:auto;margin-bottom:20px}.phone{width:60%;margin:0 auto}.phone.p2,.callout{display:none}}
+/* next */
+.nx{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:60px}
+.nx .it{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;padding:24px 26px;border-radius:18px;background:#fff;border:1px solid var(--lineL)}
+.nx .k{font:500 10px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:99px;white-space:nowrap;margin-top:2px}
+.k.a{background:#0A4D63;color:#9AF6FF}.k.b{background:#DDF6FB;color:#0A4D63}.k.c{background:var(--paper2);color:var(--mutL)}
+.nx h4{font:600 16.5px Sora;letter-spacing:-.01em}
+.nx p{font-size:14px;line-height:1.55;color:var(--mutL);margin-top:6px}
+@media(max-width:900px){.nx{grid-template-columns:1fr}}
+/* manual */
+#manual{padding-bottom:150px}
+.man{display:grid;grid-template-columns:290px 1fr;gap:50px;margin-top:60px;align-items:start}
+.side{position:sticky;top:86px}
+.srch{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--gr)}
+.srch input{flex:1;background:none;border:0;outline:0;color:var(--paper);font:400 14.5px Inter}
+.srch input::placeholder{color:var(--mut)}
+.srch kbd{font:500 10px 'JetBrains Mono';color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:3px 6px}
+.idx{list-style:none;margin-top:18px;display:grid;gap:2px}
+.idx a{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;text-decoration:none;font:500 14px Inter;color:var(--mut);transition:.2s}
+.idx a span{font:500 10.5px 'JetBrains Mono';color:var(--b5);min-width:20px}
+.idx a:hover,.idx a.on{background:var(--gr2);color:var(--paper)}.idx a.on span{color:var(--b2)}
+.ch{scroll-margin-top:80px;border:1px solid var(--line);border-radius:22px;background:var(--gr);margin-bottom:18px;overflow:hidden}
+.ch>header{display:flex;align-items:center;gap:20px;padding:26px 30px;cursor:pointer;user-select:none}
+.ch>header .no{font:200 40px/1 Sora;letter-spacing:-.05em;color:var(--b3);min-width:56px}
+.ch>header h3{flex:1}
+.ch>header .where{font:500 11px 'JetBrains Mono';letter-spacing:.06em;color:var(--mut);margin-top:6px;text-transform:none}
+.ch>header .tg{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.3s;flex:none}
+.ch>header .tg:before{content:'+';font:300 20px/1 Sora;color:var(--b2)}
+.ch.open>header .tg{transform:rotate(45deg);background:var(--b2)}.ch.open>header .tg:before{color:var(--ink)}
+.ch .bd{display:none;padding:0 30px 30px 106px}
+.ch.open .bd{display:block}
+.ch.hide{display:none}
+.steps{list-style:none;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;position:relative;padding-left:44px;font-size:15px;line-height:1.6;color:#CBD6DE}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:8px;background:var(--gr2);border:1px solid var(--line);display:grid;place-items:center;font:500 12px 'JetBrains Mono';color:var(--b2)}
+.steps b,.tip b{color:var(--paper);font-weight:600}
+.path{font:500 12.5px 'JetBrains Mono';color:var(--b1);background:rgba(46,230,255,.08);border:1px solid rgba(46,230,255,.18);padding:2px 8px;border-radius:6px;white-space:nowrap}
+.tip{margin-top:20px;padding:16px 18px;border-left:2px solid var(--b2);background:rgba(46,230,255,.05);border-radius:0 12px 12px 0;font-size:14px;line-height:1.6;color:#B9C6CF}
+.tip.warn{border-color:#FFB020;background:rgba(255,176,32,.06)}
+.sub2{font:500 11px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b3);margin:26px 0 12px}
+@media(max-width:900px){.man{grid-template-columns:1fr}.side{position:relative;top:0}.ch .bd{padding:0 22px 24px}}
+/* acessos */
+.acc{width:100%;border-collapse:collapse;margin-top:50px}
+.acc td,.acc th{padding:16px 18px;border-bottom:1px solid var(--lineL);font-size:14.5px;text-align:left;vertical-align:top}
+.acc th{font:500 11px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--mutL)}
+.acc td:first-child{font:600 15px Sora;color:var(--ink)}
+.acc td{color:var(--mutL)}
+/* end */
+#fim{min-height:90vh;display:flex;align-items:center;text-align:center;overflow:hidden;background:radial-gradient(700px 500px at 50% 55%,rgba(14,127,163,.22),transparent 70%),var(--ink);border:0}
+#fim .sy{width:120px;margin:0 auto}
+#fim h2{font-size:clamp(50px,7vw,108px)}
+#fim .tl2{font:300 20px Sora;color:#CBD6DE;margin-top:26px}
+#fim .wm{font-size:40px;margin-top:70px}
+#fim .ct{margin-top:20px;font:500 12px 'JetBrains Mono';letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
+footer{padding:26px 24px;font:500 11px 'JetBrains Mono';letter-spacing:.14em;color:var(--mut);display:flex;justify-content:space-between;text-transform:uppercase;border-top:1px solid var(--line)}
+@media(max-width:700px){.ba,.ba tbody,.acc,.acc tbody{display:block}.ba th,.acc th{display:none}.ba tr,.acc tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}.acc tr{border-color:var(--lineL)}.ba td,.acc td{display:block;width:auto!important;padding:3px 0;border:0}.ba td:nth-child(2):before{content:'Antes: ';color:var(--mut)}.ba td:last-child:before{content:'Agora: ';color:var(--b2)}}
+
+html.pdf nav,html.pdf #prog,html.pdf .scroll,html.pdf .side{display:none!important}
+html.pdf section:not(.only){display:none!important}html.pdf section.only{display:flex;flex-direction:column;justify-content:center;min-height:0}
+html.pdf section.only>.wrap{width:min(1200px,100% - 96px)}
+html.pdf .man{grid-template-columns:1fr}
+html.pdf .ch .bd{display:block}html.pdf .ch>header .tg{display:none}
+html.pdf *{animation-play-state:paused!important;transition:none!important}
+html.pdf #capa .big path{stroke-dashoffset:0}
+html.pdf footer{display:none}html.pdf body{background:#ff00ff}html.pdf section.only:not(.light){background-color:#070C10}
+html.pdf #capa,html.pdf #fim{min-height:100vh}
+/* print */
+@media print{
+  nav,#prog,.scroll,.srch{display:none!important}
+  .rv{opacity:1!important;transform:none!important}
+  .ch .bd{display:block!important}.ch.hide{display:block!important}
+  .side{display:none}.man{grid-template-columns:1fr}
+  section{padding:70px 0;break-inside:auto}
+  .ch,.box,.nx .it,.tl .it{break-inside:avoid}
+  #capa,#fim{min-height:100vh}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A4D63"/><stop offset="1" stop-color="#0E6683"/></linearGradient>
+  <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E7FA3"/><stop offset="1" stop-color="#139FC4"/></linearGradient>
+  <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1BBFE3"/><stop offset="1" stop-color="#27D6F7"/></linearGradient>
+  <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EE6FF"/><stop offset="1" stop-color="#9AF6FF"/></linearGradient>
+  <symbol id="sy" viewBox="-84 -72 172 144"><g style="isolation:isolate" fill="none" stroke-width="26" stroke-linejoin="miter" stroke-miterlimit="4"><path d="M-72 -62 L-20 0 L-72 62" stroke="url(#g1)" style="mix-blend-mode:screen"/><path d="M-42 -62 L10 0 L-42 62" stroke="url(#g2)" style="mix-blend-mode:screen"/><path d="M-12 -62 L40 0 L-12 62" stroke="url(#g3)" style="mix-blend-mode:screen"/><path d="M18 -62 L70 0 L18 62" stroke="url(#g4)" style="mix-blend-mode:screen"/></g></symbol>
+ </defs>
+</svg>
+
+<nav>
+ <a class="lg" href="#capa"><svg width="26" height="22"><use href="#sy"/></svg><span class="wm" style="font-size:19px">GM<i>tec</i></span><span class="x">×</span><img class="cl" src="/migracao-ever4u/img/ever4u-logo.png" alt="ever4u"></a>
+ <div class="parts">
+  <a href="#obrigado">Obrigado</a><a href="#resumo">Resumo</a><a href="#jornada">Jornada</a><a href="#frentes">Entregas</a><a href="#vitrine">Vitrine</a><a href="#proximos">Próximos passos</a><a href="#manual">Manual</a>
+ </div>
+</nav>
+<div id="prog"></div>
+
+<!-- CAPA -->
+<section id="capa">
+ <div class="grid"></div>
+ <svg class="big" viewBox="-84 -72 172 144"><g style="isolation:isolate" fill="none" stroke-width="26" stroke-linejoin="miter" stroke-miterlimit="4" opacity=".9"><path d="M-72 -62 L-20 0 L-72 62" stroke="url(#g1)" style="mix-blend-mode:screen"/><path d="M-42 -62 L10 0 L-42 62" stroke="url(#g2)" style="mix-blend-mode:screen"/><path d="M-12 -62 L40 0 L-12 62" stroke="url(#g3)" style="mix-blend-mode:screen"/><path d="M18 -62 L70 0 L18 62" stroke="url(#g4)" style="mix-blend-mode:screen"/></g></svg>
+ <div class="wrap">
+  <div class="pair"><span class="wm" style="font-size:30px">GM<i>tec</i></span><span class="x">×</span><img class="cl" src="/migracao-ever4u/img/ever4u-logo.png" alt="ever4u"></div>
+  <h1>A Ever4u<br>mudou de casa.<br><b>E já está <span class="em">vendendo.</span></b></h1>
+  <p class="sub">Relatório de entrega da migração do e-commerce da Uoou para a Nuvemshop: tudo o que foi feito, como ficou e como usar a loja nova no dia a dia.</p>
+  <div class="meta">
+   <div>Cliente<b>Ever4u</b></div>
+   <div>Período<b>03 → 15 dez 2026</b></div>
+   <div>Endereço<b>www.ever4u.com.br</b></div>
+   <div>Status<b class="live">No ar</b></div>
+  </div>
+ </div>
+ <div class="scroll">ROLE ↓</div>
+</section>
+
+<!-- OBRIGADO -->
+<section id="obrigado" class="light">
+ <div class="wrap letter">
+  <div class="rv">
+   <div class="ey">00 · Uma palavra antes</div>
+   <h2>Obrigado pela <b class="em">confiança.</b></h2>
+  </div>
+  <div class="rv">
+   <p>Trocar a plataforma de uma marca que já vende não é só trocar de sistema. É mexer em catálogo, estoque, pagamento, frete, nota fiscal, domínio e e-mail ao mesmo tempo, sem deixar a cliente perceber. <b>Foi exatamente isso que fizemos juntos.</b></p>
+   <p>Em treze dias, a Ever4u saiu da Uoou e entrou na Nuvemshop com a cara que ela merece: o <b>made to move</b> na vitrine, a loja emitindo a própria nota e o domínio virando em três minutos, sem pedido perdido.</p>
+   <p>Obrigado por ter escolhido a GM tec para essa mudança. Este documento é o registro do que foi entregue e, daqui pra frente, o manual da casa nova.</p>
+   <div class="sig">
+    <svg width="44" height="37"><use href="#sy"/></svg>
+    <div><div class="n">Gabriel Moraes</div><div class="r">GM tec · Gabriel Moraes Tecnologia</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- RESUMO -->
+<section id="resumo">
+ <div class="wrap">
+  <div class="rv"><div class="ey">01 · Resumo da entrega</div>
+  <h2>A migração em <b class="em">números.</b></h2>
+  <p class="lead">Do levantamento das planilhas até o domínio no ar, cada frente foi conferida no sistema antes de ser dada como pronta.</p></div>
+  <div class="nums mt">
+   <div class="rv"><div class="n" data-c="13">13<small>dias</small></div><div class="l">Do início ao ar</div><div class="d">03/12 kickoff · 15/12 domínio virado</div></div>
+   <div class="rv"><div class="n" data-c="45">45</div><div class="l">Produtos</div><div class="d">Com fotos, descrição, preço, categoria e tabela de medidas</div></div>
+   <div class="rv"><div class="n" data-c="300">300</div><div class="l">Variações</div><div class="d">Cor × tamanho, cada uma com SKU e estoque próprio</div></div>
+   <div class="rv"><div class="n" data-c="7855">7.855</div><div class="l">Peças em estoque</div><div class="d">Conferidas peça a peça entre Uoou e Nuvemshop</div></div>
+   <div class="rv"><div class="n" data-c="300">300</div><div class="l">Variações com NCM</div><div class="d">Dados fiscais completos para emitir NF-e</div></div>
+   <div class="rv"><div class="n" data-c="11">11</div><div class="l">Categorias no menu</div><div class="d">+ 6 coleções e a página Nossa História</div></div>
+   <div class="rv"><div class="n" data-c="8">8</div><div class="l">Páginas institucionais</div><div class="d">Trocas, frete, privacidade, LGPD, termos e mais</div></div>
+   <div class="rv"><div class="n" data-c="28">28</div><div class="l">Registros de DNS</div><div class="d">Site, e-mail Locaweb, Brevo e Google migrados</div></div>
+  </div>
+  <div class="virada rv">
+   <div class="t">14:52<span>Servidores trocados</span></div>
+   <div class="bar"></div>
+   <div class="mid"><b>3 min</b>até o domínio responder</div>
+   <div class="bar"></div>
+   <div class="t">14:55<span>Loja nova no ar · SSL ok</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- JORNADA -->
+<section id="jornada">
+ <div class="wrap">
+  <div class="rv"><div class="ey">02 · Jornada</div>
+  <h2>Dia a dia, <b class="em">do zero ao ar.</b></h2></div>
+  <div class="tl">
+   <div class="it rv"><div class="dt">03<span>dez · qua</span></div><div><h3>Levantamento e catálogo</h3><ul>
+    <li>Leitura das planilhas do Sisplan (cadastro e peças prontas) e do site da Uoou</li>
+    <li>Plano Essencial contratado e loja criada</li>
+    <li>45 produtos e 300 variações importados; fotos de 44 produtos na mesma ordem da Uoou</li>
+    <li>Identidade da marca aplicada: cores do manual, DM Sans, logo e favicon</li>
+    <li>Menu com 11 categorias e a página Nossa História</li></ul></div></div>
+   <div class="it rv"><div class="dt">04<span>dez · qui</span></div><div><h3>Conteúdo e vitrine</h3><ul>
+    <li>8 páginas institucionais revisadas e publicadas, com menu de Políticas no rodapé</li>
+    <li>Tabela de medidas anexada em 37 produtos</li>
+    <li>Fotos padronizadas em moldura 2:3 nos cards</li>
+    <li>Nuvem Pago ativo com Pix 5% de desconto</li>
+    <li>Google Analytics 4, Tag Manager e Pixel da Meta instalados</li></ul></div></div>
+   <div class="it rv"><div class="dt">07<span>dez · dom</span></div><div><h3>Diagnóstico de domínio e e-mail</h3><ul>
+    <li>Mapeamento de onde estava o DNS e do e-mail na Locaweb (13 caixas)</li>
+    <li>Identificados os registros que faltavam para o e-mail funcionar direito</li></ul></div></div>
+   <div class="it rv"><div class="dt">08<span>dez · seg</span></div><div><h3>Home premium e loja publicada</h3><ul>
+    <li>Home autoral “made to move”: abertura, cápsulas, mais desejados, look, detalhes e loja física</li>
+    <li>Tema publicado e loja aberta para aprovação da equipe</li></ul></div></div>
+   <div class="it rv"><div class="dt">09<span>dez · ter</span></div><div><h3>O mistério do estoque zerado</h3><ul>
+    <li>O estoque da Uoou zerava sozinho a cada 10 minutos</li>
+    <li>Causa encontrada: a integração com o Sisplan puxava o depósito errado. Sincronização desligada</li>
+    <li>263 variações e 7.855 peças relançadas e conferidas na vitrine</li></ul></div></div>
+   <div class="it rv"><div class="dt">11<span>dez · qui</span></div><div><h3>Pronta para vender</h3><ul>
+    <li>Novo WhatsApp (11) 91525-5707 em toda a loja</li>
+    <li>6x sem juros com parcela mínima de R$ 200</li>
+    <li>Loggi ligada junto com a Jadlog no Nuvem Envio</li>
+    <li>Conta bancária Itaú cadastrada no Nuvem Pago</li>
+    <li>Frete grátis retirado da comunicação</li></ul></div></div>
+   <div class="it rv"><div class="dt">12<span>dez · sex</span></div><div><h3>Zona de DNS nova</h3><ul>
+    <li>Exportação do DNS antigo e montagem da zona nova com 28 registros</li>
+    <li>E-mail Locaweb completo, envio da Nuvemshop autorizado no SPF</li></ul></div></div>
+   <div class="it go rv"><div class="dt">15<span>dez · ter</span></div><div><h3>Nota fiscal e virada do domínio</h3><ul>
+    <li>Emissor de NF-e nativo ativo, com certificado A1 e NCM nos 45 produtos</li>
+    <li>DNS da Ever4u em Cloudflare próprio, fora da conta da Uoou</li>
+    <li>Estoque e pedidos conferidos antes da troca: tudo igual, nenhum pedido aberto</li>
+    <li>Servidores trocados às 14:52; às 14:55 www.ever4u.com.br já abria a loja nova com cadeado</li>
+    <li>Pixel da Meta conferido recebendo eventos no domínio novo</li></ul></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- FRENTES -->
+<section id="frentes" class="light">
+ <div class="wrap">
+  <div class="rv"><div class="ey">03 · O que foi entregue</div>
+  <h2>Nove frentes, <b class="em">uma loja.</b></h2>
+  <p class="lead">Tudo o que foi configurado, separado por área. Se um dia alguém perguntar “onde isso foi feito?”, a resposta está aqui.</p></div>
+  <div class="fr">
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7 12 3 4 7v10l8 4 8-4V7Z"/><path d="m4 7 8 4 8-4M12 11v10"/></svg></div><span class="tag">01 · Catálogo</span><h3>Produtos e variações</h3><ul>
+    <li><b>45 produtos, 300 variações</b> a partir da planilha de peças prontas</li>
+    <li>Preço cheio e promocional como estavam na Uoou</li>
+    <li>Fotos na mesma ordem da loja antiga</li>
+    <li>Peso médio por tipo de peça para calcular frete</li>
+    <li>8 produtos marcados como destaque</li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><span class="tag">02 · Design</span><h3>Loja com a cara da marca</h3><ul>
+    <li>Tema com cores, fonte <b>DM Sans</b>, logo e favicon do manual</li>
+    <li><b>Home premium</b> autoral: “made to move”, cápsulas, look e loja física</li>
+    <li>Cards de produto em formato 2:3</li>
+    <li>Barra superior com troca fácil e parcelamento</li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg></div><span class="tag">03 · Conteúdo</span><h3>Páginas e navegação</h3><ul>
+    <li><b>8 páginas</b>: trocas, frete, privacidade, LGPD, termos, aviso legal, transparência, Nossa História</li>
+    <li>Menu com 11 categorias + 6 coleções</li>
+    <li>Tabela de medidas em 37 produtos</li>
+    <li>Rodapé com atendimento e loja física</li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div><span class="tag">04 · Pagamento</span><h3>Nuvem Pago</h3><ul>
+    <li><b>Pix com 5% de desconto</b></li>
+    <li><b>6x sem juros</b>, parcela mínima de R$ 200</li>
+    <li>Conta Itaú no CNPJ da Ever4u cadastrada para saque</li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><span class="tag">05 · Frete</span><h3>Nuvem Envio</h3><ul>
+    <li><b>Jadlog</b> (econômico e rápido) e <b>Loggi</b> ligadas</li>
+    <li>Etiqueta gerada direto no pedido</li>
+    <li>Frete grátis retirado da comunicação, a pedido</li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div><span class="tag">06 · Fiscal</span><h3>NF-e na própria loja</h3><ul>
+    <li>Emissor nativo ativo, <b>certificado A1</b> instalado</li>
+    <li><b>NCM nos 45 produtos</b> (300 variações), vindo do cadastro do Sisplan</li>
+    <li>Origem nacional, produção própria; caixa e sacola como revenda</li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></div><span class="tag">07 · Medição</span><h3>Dados e anúncios</h3><ul>
+    <li><b>Pixel EVER4U</b> da Meta ativo, recebendo eventos no domínio novo</li>
+    <li>Google Analytics 4 e Tag Manager instalados</li>
+    <li>Links de anúncio mapeados para os endereços novos</li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><span class="tag">08 · Domínio</span><h3>DNS, e-mail e cadeado</h3><ul>
+    <li>DNS saiu da conta da Uoou para <b>Cloudflare próprio</b></li>
+    <li>28 registros: site, e-mail Locaweb completo, Brevo e Google</li>
+    <li>Domínio vinculado à Nuvemshop com <b>SSL válido</b></li></ul></div>
+   <div class="box rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><span class="tag">09 · Transição</span><h3>Saída segura da Uoou</h3><ul>
+    <li>Estoque restaurado e falha da integração Sisplan corrigida</li>
+    <li>Estoque e pedidos conferidos antes da virada</li>
+    <li><b>Zero pedidos perdidos</b> na troca</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- ANTES DEPOIS -->
+<section id="antes">
+ <div class="wrap">
+  <div class="rv"><div class="ey">04 · Antes e depois</div>
+  <h2>O que <b class="em">mudou</b> na prática.</h2></div>
+  <table class="ba rv">
+   <tr><th>Área</th><th>Antes · Uoou</th><th>Agora · Nuvemshop</th></tr>
+   <tr><td>Plataforma</td><td>Uoou, com estoque dependente do Sisplan</td><td>Nuvemshop, com o estoque controlado na própria loja</td></tr>
+   <tr><td>Nota fiscal</td><td>Emitida no Sisplan</td><td>Emitida direto no pedido, na Nuvemshop</td></tr>
+   <tr><td>Domínio</td><td>DNS dentro da conta da Uoou</td><td>DNS em Cloudflare próprio, sob controle da Ever4u</td></tr>
+   <tr><td>E-mail</td><td>Registros incompletos da Locaweb</td><td>Configuração completa da Locaweb e envio da loja autorizado</td></tr>
+   <tr><td>Parcelamento</td><td>Parcela mínima de R$ 100</td><td>6x sem juros, parcela mínima de R$ 200</td></tr>
+   <tr><td>Frete</td><td>Integração própria da Uoou</td><td>Nuvem Envio: Jadlog + Loggi, com etiqueta no pedido</td></tr>
+   <tr><td>WhatsApp</td><td>(47) 99761-0794</td><td>(11) 91525-5707</td></tr>
+   <tr><td>Vitrine</td><td>Layout padrão</td><td>Home premium autoral “made to move”</td></tr>
+  </table>
+ </div>
+</section>
+
+<!-- VITRINE -->
+<section id="vitrine">
+ <div class="wrap">
+  <div class="rv"><div class="ey">05 · Vitrine</div>
+  <h2>Como a loja <b class="em">está hoje.</b></h2>
+  <p class="lead">Capturas tiradas de www.ever4u.com.br no dia da virada, no computador e no celular.</p></div>
+  <div class="stage rv">
+   <div class="laptop"><div class="scr"><img src="/migracao-ever4u/img/home-desktop.jpg" alt="Home da Ever4u no computador"></div><div class="base"></div></div>
+   <div class="phone p2"><img src="/migracao-ever4u/img/produto-mobile.jpg" alt="Página de produto no celular"></div>
+   <div class="phone"><img src="/migracao-ever4u/img/home-mobile.jpg" alt="Home da Ever4u no celular"></div>
+   <div class="callout" style="left:2%;bottom:20px">Home premium · desktop</div>
+   <div class="callout" style="right:2%;bottom:20px">Celular · home e produto</div>
+  </div>
+ </div>
+</section>
+
+<!-- PROXIMOS -->
+<section id="proximos" class="light">
+ <div class="wrap">
+  <div class="rv"><div class="ey">06 · Próximos passos</div>
+  <h2>O que ainda <b class="em">fica em aberto.</b></h2>
+  <p class="lead">A loja está no ar e vendendo. Estes pontos não impedem a venda, mas completam a mudança. Deixo registrado para ninguém esquecer.</p></div>
+  <div class="nx">
+   <div class="it rv"><span class="k a">Agora</span><div><h4>Compra teste</h4><p>Um pedido real de ponta a ponta para conferir pagamento, e-mail, nota fiscal, etiqueta, baixa de estoque e o evento de compra no Pixel.</p></div></div>
+   <div class="it rv"><span class="k a">Agora</span><div><h4>Encerrar a Uoou</h4><p>Pedir à Uoou o encerramento da loja e do contrato. Ela já não recebe pedidos pelo domínio.</p></div></div>
+   <div class="it rv"><span class="k b">Antes do Sisplan sair</span><div><h4>Códigos de barras</h4><p>Exportar do Sisplan o código de cada cor e tamanho e preencher as 300 variações, para o leitor de código de barras funcionar.</p></div></div>
+   <div class="it rv"><span class="k b">Em seguida</span><div><h4>Etiquetas das peças</h4><p>Escolher entre um gerador próprio ou um aplicativo de etiquetas. Precisa do modelo da impressora e do tamanho da etiqueta.</p></div></div>
+   <div class="it rv"><span class="k c">Quando der</span><div><h4>12 itens sem preço</h4><p>Peças da planilha com preço a confirmar (Galáxia, Top Cruzado, Camiseta Pima). Entram assim que o preço for definido.</p></div></div>
+   <div class="it rv"><span class="k c">Quando der</span><div><h4>Ajustes finos</h4><p>Foto do Casaco Confy, peso real das peças e verificação do domínio no Meta.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- MANUAL -->
+<section id="manual">
+ <div class="wrap">
+  <div class="rv"><div class="ey">07 · Manual de uso</div>
+  <h2>A casa nova, <b class="em">explicada.</b></h2>
+  <p class="lead">O passo a passo das tarefas do dia a dia no painel da Nuvemshop. Use a busca ou clique em um capítulo para abrir.</p></div>
+  <div class="man">
+   <aside class="side">
+    <label class="srch"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8696A3" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="Buscar: estoque, nota, cupom…"><kbd>/</kbd></label>
+    <ul class="idx" id="idx"></ul>
+   </aside>
+   <div id="chs">
+
+    <article class="ch open" id="m-acesso"><header><span class="no">01</span><div style="flex:1"><h3>Acessar o painel</h3><div class="where">www.ever4u.com.br/admin</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Abra <span class="path">www.ever4u.com.br/admin</span> no navegador e entre com o seu e-mail e senha.</li>
+      <li>No celular, baixe o app <b>Nuvemshop</b> (iOS e Android): dá para ver pedidos, responder clientes e mexer em estoque de qualquer lugar.</li>
+      <li>Cada pessoa da equipe deve ter o próprio acesso: <span class="path">Configurações › Usuários e perfis</span>. Dê só as permissões que a função precisa.</li>
+     </ol>
+     <div class="tip"><b>Dica:</b> nunca compartilhe a mesma senha entre várias pessoas. Usuários separados mostram quem fez cada alteração.</div>
+    </div></article>
+
+    <article class="ch" id="m-pedidos"><header><span class="no">02</span><div style="flex:1"><h3>Pedidos: do pagamento ao envio</h3><div class="where">Vendas › Pedidos</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Abra <span class="path">Pedidos</span>. Os novos aparecem no topo com o status de pagamento.</li>
+      <li>Espere o pagamento ficar <b>Pago</b>. Pix e cartão aprovam sozinhos pelo Nuvem Pago.</li>
+      <li>Entre no pedido, emita a <b>nota fiscal</b> (capítulo 03) e separe as peças.</li>
+      <li>Clique em <b>Imprimir etiqueta</b> do Nuvem Envio, cole na caixa e marque o pedido como <b>Embalado</b>.</li>
+      <li>Quando a transportadora coletar ou você postar, marque como <b>Enviado</b>. A cliente recebe o rastreio por e-mail.</li>
+     </ol>
+     <div class="sub2">Cancelar um pedido</div>
+     <ol class="steps"><li>No pedido, use <b>Cancelar pedido</b>, escolha o motivo e se quer devolver o estoque. O estorno do Nuvem Pago sai automático.</li></ol>
+     <div class="tip warn"><b>Atenção:</b> cancele a nota fiscal antes de cancelar um pedido que já tem NF-e emitida.</div>
+    </div></article>
+
+    <article class="ch" id="m-nf"><header><span class="no">03</span><div style="flex:1"><h3>Emitir nota fiscal (NF-e)</h3><div class="where">Dentro do pedido · Configurações › NF-e</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Abra o pedido pago e clique em <b>Emitir NF-e</b>.</li>
+      <li>Confira os dados da cliente (CPF e endereço completos são obrigatórios) e confirme.</li>
+      <li>A nota é autorizada pela Sefaz em segundos e vai por e-mail para a cliente. O XML e o PDF ficam salvos no pedido.</li>
+      <li>Produto novo precisa de dados fiscais: em <span class="path">Configurações › NF-e › Produtos</span>, preencha <b>NCM</b>, origem <b>0</b> e tipo <b>produção própria</b>.</li>
+     </ol>
+     <div class="tip warn"><b>Atenção:</b> o certificado digital A1 vence uma vez por ano. Quando renovar, envie o arquivo novo em <span class="path">Configurações › NF-e › Dados da empresa</span>, ou as notas param de sair.</div>
+     <div class="tip">Duas peças ficaram com NCM diferente do esperado (Legging Faixa Lago e Corta Vento). Vale a contadora conferir.</div>
+    </div></article>
+
+    <article class="ch" id="m-produtos"><header><span class="no">04</span><div style="flex:1"><h3>Cadastrar e editar produtos</h3><div class="where">Produtos › Lista de produtos</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Clique em <b>Adicionar produto</b>. Preencha nome, descrição, fotos e categoria.</li>
+      <li>Em <b>Variações</b>, crie <b>Cor</b> e <b>Tamanho</b>. A loja gera a grade sozinha; preencha preço, estoque e SKU de cada uma.</li>
+      <li>Use o mesmo padrão de SKU: <span class="path">ARTIGO-COR-TAMANHO</span> (ex. 18013-00001-M).</li>
+      <li>Preencha <b>peso e medidas</b>: sem eles o frete não calcula. A caixa padrão é 29,5 × 23 × 8 cm.</li>
+      <li>Fotos: arraste para ordenar. A primeira é a capa no card. Use fotos verticais 2:3 para ficar igual ao resto da loja.</li>
+      <li>No fim da descrição, mantenha a <b>tabela de medidas</b> (copie de outro produto).</li>
+      <li>Para aparecer em “Mais desejados”, marque o produto como <b>Destaque</b>.</li>
+     </ol>
+     <div class="tip"><b>Ocultar sem apagar:</b> use o olho da lista para tirar um produto da vitrine sem perder histórico de vendas.</div>
+    </div></article>
+
+    <article class="ch" id="m-estoque"><header><span class="no">05</span><div style="flex:1"><h3>Estoque</h3><div class="where">Produtos › Estoque</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Abra <span class="path">Produtos › Estoque</span> para ver todas as variações numa lista só.</li>
+      <li>Busque pelo nome ou SKU, altere a quantidade e salve.</li>
+      <li>Cada venda desconta o estoque sozinha. Cancelamentos podem devolver, se você marcar essa opção.</li>
+      <li>Para entradas grandes (coleção nova), use <span class="path">Produtos › Exportar/Importar</span> com a planilha CSV.</li>
+     </ol>
+     <div class="tip warn"><b>Importante:</b> o estoque agora mora na Nuvemshop. O Sisplan não sincroniza mais nada: toda entrada de peça tem que ser lançada aqui.</div>
+    </div></article>
+
+    <article class="ch" id="m-preco"><header><span class="no">06</span><div style="flex:1"><h3>Preços, promoções e cupons</h3><div class="where">Produtos · Marketing › Promoções / Cupons</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li><b>Promoção de um produto:</b> no produto, preencha <b>Preço promocional</b>. O card mostra o “% OFF” sozinho.</li>
+      <li><b>Promoção em massa:</b> em <span class="path">Marketing › Promoções</span>, crie “Leve X pague Y” ou desconto por categoria.</li>
+      <li><b>Cupom:</b> em <span class="path">Marketing › Cupons</span>, defina código, valor ou %, validade, valor mínimo e limite de usos.</li>
+      <li>O desconto de 5% no Pix soma com a promoção. Leve isso em conta na margem.</li>
+     </ol>
+     <div class="tip"><b>Na home:</b> o bloco “Compre o look” tem os preços escritos à mão. Se mudar o preço do Top Alça Cruzada Riacho ou da Legging Saia Riacho, avise para atualizar.</div>
+    </div></article>
+
+    <article class="ch" id="m-pag"><header><span class="no">07</span><div style="flex:1"><h3>Pagamentos e saques</h3><div class="where">Nuvem Pago</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Em <span class="path">Nuvem Pago</span> você vê vendas, saldo disponível e a agenda de recebimento.</li>
+      <li>Para sacar, use <b>Transferir</b>: o dinheiro cai na conta Itaú cadastrada.</li>
+      <li>Parcelamento atual: <b>6x sem juros</b>, parcela mínima R$ 200. Para mudar, <span class="path">Nuvem Pago › Configurações › Parcelamento</span>.</li>
+      <li>No 6x sem juros a loja paga a taxa do parcelamento. Revise se a margem permitir menos parcelas em promoções.</li>
+     </ol>
+    </div></article>
+
+    <article class="ch" id="m-frete"><header><span class="no">08</span><div style="flex:1"><h3>Frete e envios</h3><div class="where">Configurações › Meios de envio</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Ativos hoje no Nuvem Envio: <b>Jadlog Econômico</b>, <b>Jadlog Rápido</b> e <b>Loggi</b>.</li>
+      <li>Para ligar ou desligar uma transportadora, entre no Nuvem Envio, use a chave e clique em <b>Salvar</b>.</li>
+      <li>Frete grátis não está ativo. Se quiser numa campanha, crie em <span class="path">Marketing › Frete grátis</span>, com valor mínimo e região.</li>
+      <li>Retirada na loja física pode ser criada como “Ponto de retirada” em Meios de envio.</li>
+     </ol>
+    </div></article>
+
+    <article class="ch" id="m-layout"><header><span class="no">09</span><div style="flex:1"><h3>Banners e visual da loja</h3><div class="where">Loja online › Layout › Editar layout atual</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Abra <span class="path">Layout</span> e clique em <b>Editar layout atual</b>.</li>
+      <li>Na lista de seções da esquerda, clique na que quer mudar (barra do topo, carrossel, destaques, rodapé).</li>
+      <li>Para trocar um banner, suba a imagem no tamanho indicado pelo editor e confira no modo celular (ícone no topo).</li>
+      <li>Clique em <b>Salvar e publicar</b>. Antes disso nada muda para a cliente.</li>
+     </ol>
+     <div class="tip warn"><b>Cuidado com os blocos “Código”:</b> as seções Home 1 e Home 2 são feitas sob medida. Mexer no código delas pode quebrar a home. Para trocar fotos ou textos dessas seções, chame a GM tec.</div>
+     <div class="tip"><b>Seções ocultas:</b> o carrossel de Natal e as Categorias em destaque estão escondidos, não apagados. O ícone do olho reativa.</div>
+    </div></article>
+
+    <article class="ch" id="m-paginas"><header><span class="no">10</span><div style="flex:1"><h3>Páginas e menus</h3><div class="where">Loja online › Páginas · Menus</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Em <span class="path">Páginas</span> ficam as 8 páginas: trocas, frete, privacidade, LGPD, termos, aviso legal, transparência e Nossa História.</li>
+      <li>Edite o texto e clique em <b>Salvar</b>.</li>
+      <li>Em <span class="path">Menus</span>, arraste para ordenar e clique em <b>Salvar</b> no fim. Sem salvar, a ordem volta.</li>
+      <li>Categoria nova: crie em <span class="path">Produtos › Categorias</span> e depois inclua no menu principal.</li>
+     </ol>
+    </div></article>
+
+    <article class="ch" id="m-clientes"><header><span class="no">11</span><div style="flex:1"><h3>Clientes, trocas e atendimento</h3><div class="where">Clientes · WhatsApp · SAC</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Em <span class="path">Clientes</span> você vê o histórico de compras de cada pessoa e pode exportar a lista.</li>
+      <li>Atendimento oficial: WhatsApp <b>(11) 91525-5707</b>, no botão flutuante e no rodapé.</li>
+      <li><b>Trocas e devoluções</b> são pelo SAC (sac@ever4u.com.br), seguindo a Política de Trocas publicada: 7 dias para troca.</li>
+      <li>Fluxo sugerido: combine a devolução com a cliente, receba a peça, devolva ao estoque e envie a nova num pedido manual com valor zero.</li>
+     </ol>
+    </div></article>
+
+    <article class="ch" id="m-relat"><header><span class="no">12</span><div style="flex:1"><h3>Relatórios e anúncios</h3><div class="where">Estatísticas · Meta · Google</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li>Em <span class="path">Estatísticas</span>: faturamento, ticket médio, produtos mais vendidos e taxa de conversão.</li>
+      <li>O <b>Pixel EVER4U</b> já envia visitas, produtos vistos, carrinho e compras para a Meta. Nada a instalar.</li>
+      <li>Para anúncios, use sempre links com <span class="path">www.ever4u.com.br</span>, nunca o endereço lojavirtualnuvem.</li>
+      <li>Os códigos ficam em <span class="path">Configurações › Códigos externos</span>. Não apague o Pixel nem o Google Analytics.</li>
+     </ol>
+    </div></article>
+
+    <article class="ch" id="m-nao"><header><span class="no">13</span><div style="flex:1"><h3>Regras de ouro</h3><div class="where">O que nunca fazer</div></div><span class="tg"></span></header><div class="bd">
+     <ol class="steps">
+      <li><b>Não troque os servidores de DNS</b> no Registro.br. Site e e-mail dependem deles.</li>
+      <li><b>Não apague registros no Cloudflare.</b> Cada um sustenta uma parte: site, e-mail, Brevo, Google.</li>
+      <li><b>Não deixe o certificado A1 vencer</b>: sem ele não sai nota.</li>
+      <li><b>Não lance estoque em outro sistema</b> achando que sincroniza. Hoje vale só a Nuvemshop.</li>
+      <li><b>Não guarde o arquivo do certificado e senhas soltos</b> na pasta Downloads. Use um cofre de senhas.</li>
+     </ol>
+    </div></article>
+
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ACESSOS -->
+<section id="acessos" class="light">
+ <div class="wrap">
+  <div class="rv"><div class="ey">08 · Mapa de acessos</div>
+  <h2>Onde mora <b class="em">cada coisa.</b></h2>
+  <p class="lead">Os serviços que sustentam a loja. Senhas não ficam aqui: guarde-as num cofre de senhas da empresa.</p></div>
+  <table class="acc rv">
+   <tr><th>Serviço</th><th>Para quê</th><th>Onde</th></tr>
+   <tr><td>Nuvemshop</td><td>Loja, pedidos, estoque, NF-e, frete, pagamento</td><td>www.ever4u.com.br/admin</td></tr>
+   <tr><td>Nuvem Pago</td><td>Recebimentos e saques (conta Itaú)</td><td>Dentro do painel Nuvemshop</td></tr>
+   <tr><td>Registro.br</td><td>Dono do domínio ever4u.com.br · renova em 27/02/2027</td><td>registro.br · titular 4FIT BRASIL LTDA</td></tr>
+   <tr><td>Cloudflare</td><td>DNS: aponta site e e-mail</td><td>dash.cloudflare.com</td></tr>
+   <tr><td>Locaweb</td><td>Caixas de e-mail @ever4u.com.br</td><td>painel-email.locaweb.com.br</td></tr>
+   <tr><td>Meta Business</td><td>Pixel EVER4U e anúncios</td><td>business.facebook.com</td></tr>
+   <tr><td>Google</td><td>Analytics 4 e Tag Manager</td><td>analytics.google.com · tagmanager.google.com</td></tr>
+  </table>
+ </div>
+</section>
+
+<!-- FIM -->
+<section id="fim">
+ <div class="wrap">
+  <svg class="sy rv" viewBox="-84 -72 172 144"><use href="#sy"/></svg>
+  <h2 class="rv" style="margin-top:44px">Made to move.<br><b class="em">Built to sell.</b></h2>
+  <p class="tl2 rv">Obrigado, Ever4u. Foi um prazer fazer parte dessa mudança.</p>
+  <div class="wm rv">GM<i>tec</i></div>
+  <div class="ct rv">Gabriel Moraes Tecnologia · Tecnologia que trabalha por você · gmeco.com.br</div>
+ </div>
+</section>
+<footer><span>GM tec × Ever4u</span><span>Relatório de entrega · dez 2026</span></footer>
+
+<script>
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);count(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+function count(el){const n=el.querySelector('[data-c]');if(!n||document.documentElement.classList.contains('pdf'))return;const t=+n.dataset.c,sm=n.querySelector('small'),s=sm?sm.outerHTML:'';const t0=performance.now(),d=1400;
+ (function f(now){const p=Math.min(1,(now-t0)/d),v=Math.round(t*(1-Math.pow(1-p,3)));n.innerHTML=v.toLocaleString('pt-BR')+s;if(p<1)requestAnimationFrame(f)})(t0)}
+// progress + nav
+const prog=document.getElementById('prog'),links=[...document.querySelectorAll('nav .parts a')];
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+ let cur='';document.querySelectorAll('section[id]').forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});
+ links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
+// manual
+const chs=[...document.querySelectorAll('.ch')],idx=document.getElementById('idx');
+chs.forEach(c=>{const li=document.createElement('li');li.innerHTML=`<a href="#${c.id}"><span>${c.querySelector('.no').textContent}</span>${c.querySelector('h3').textContent}</a>`;
+ li.querySelector('a').onclick=()=>c.classList.add('open');idx.appendChild(li);
+ c.querySelector('header').onclick=()=>c.classList.toggle('open')});
+const q=document.getElementById('q');
+q.oninput=()=>{const v=q.value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+ chs.forEach((c,i)=>{const ok=!v||c.textContent.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(v);c.classList.toggle('hide',!ok);if(v&&ok)c.classList.add('open');idx.children[i].style.display=ok?'':'none'})};
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=chs.indexOf(e.target);[...idx.querySelectorAll('a')].forEach((a,j)=>a.classList.toggle('on',i===j))}}),{rootMargin:'-40% 0px -55% 0px'});
+chs.forEach(c=>io2.observe(c));
+const P=new URLSearchParams(location.search).get('pdf');
+if(P){document.documentElement.classList.add('pdf');document.getElementById(P).classList.add('only');document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));document.querySelectorAll('.nums>div').forEach(e=>e.classList.add('in'));const R=new URLSearchParams(location.search).get('ch');if(R){const[a,b]=R.split('-').map(Number);document.querySelectorAll('.ch').forEach((c,i)=>{if(i+1<a||i+1>b)c.style.display='none'});if(a>1){const hd=document.querySelector('#manual .rv');hd.querySelector('h2').innerHTML='A casa nova, <b class="em">continuação.</b>';hd.querySelector('.lead').remove()}}
+document.querySelectorAll('[data-c]').forEach(n=>{const s=n.querySelector('small');n.innerHTML=(+n.dataset.c).toLocaleString('pt-BR')+(s?s.outerHTML:'')});}
+</script>
+</body>
+</html>

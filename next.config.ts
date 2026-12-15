@@ -24,6 +24,8 @@ const nextConfig: NextConfig = {
       // Manual de marca GM mkt (apresentação navegável)
       { source: '/apresentacao', destination: '/apresentacao.html' },
       { source: '/apresentacao-tec', destination: '/apresentacao-tec.html' },
+      // Relatório de entrega Ever4u (migração Uoou → Nuvemshop)
+      { source: '/migracao-ever4u', destination: '/migracao-ever4u.html' },
     ]
   },
 }
