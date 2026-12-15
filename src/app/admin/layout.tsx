@@ -2,14 +2,14 @@
 
 import { useEffect, useState } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
-import { Space_Grotesk, JetBrains_Mono } from 'next/font/google'
+import { Sora, JetBrains_Mono } from 'next/font/google'
 import clsx from 'clsx'
 import { AdminSidebar } from '@/components/AdminSidebar'
 import { supabase } from '@/lib/supabase'
 import { podeVerTela, telaInicial } from '@/lib/acesso'
 import { useAcesso } from '@/lib/useAcesso'
 
-const display = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' })
+const display = Sora({ subsets: ['latin'], variable: '--font-display' })
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
 
 // Telas com layout próprio em tela cheia.

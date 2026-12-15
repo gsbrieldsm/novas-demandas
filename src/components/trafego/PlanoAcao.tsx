@@ -26,7 +26,7 @@ export function PlanoLeitura({ plano }: { plano: PlanoItem[] }) {
     <div>
       <div className="flex items-center gap-3">
         <div className="h-2 flex-1 rounded-full bg-slate-100 overflow-hidden">
-          <div className="h-full rounded-full bg-gradient-to-r from-gm-accent to-gm-glow" style={{ width: `${(feitos / plano.length) * 100}%` }} />
+          <div className="h-full rounded-full bg-gradient-to-r from-[#8C6C44] to-[#BC996C]" style={{ width: `${(feitos / plano.length) * 100}%` }} />
         </div>
         <p className="text-xs text-slate-500 tabular-nums whitespace-nowrap">{feitos} de {plano.length} concluídos</p>
       </div>

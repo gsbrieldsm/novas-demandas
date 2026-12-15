@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from 'react'
 import { useParams } from 'next/navigation'
-import Image from 'next/image'
 import { format, addDays } from 'date-fns'
 import { ptBR } from 'date-fns/locale'
 import clsx from 'clsx'
+import { GmtecSymbol } from '@/components/GmtecLogo'
 
 function formatBRL(v: number | null) {
   if (v == null) return '—'
@@ -154,7 +154,7 @@ export default function PublicPropostaPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center" style={{ background: '#080c10' }}>
+      <div className="min-h-screen flex items-center justify-center" style={{ background: '#0D1114' }}>
         <p className="text-white/50 text-sm">Carregando proposta...</p>
       </div>
     )
@@ -162,9 +162,9 @@ export default function PublicPropostaPage() {
 
   if (notFound || !proposta) {
     return (
-      <div className="min-h-screen flex items-center justify-center px-4" style={{ background: '#080c10' }}>
+      <div className="min-h-screen flex items-center justify-center px-4" style={{ background: '#0D1114' }}>
         <div className="text-center max-w-md">
-          <Image src="/logo-symbol.png" alt="GM&Co" width={48} height={48} className="mx-auto mb-4" style={{ filter: 'brightness(0) invert(1)' }} />
+          <div className="mb-4 flex justify-center"><GmtecSymbol size={44} title="GM tec" /></div>
           <h1 className="text-white text-xl font-bold mb-2">Proposta não encontrada</h1>
           <p className="text-white/50 text-sm">O link pode ter expirado ou estar incorreto.</p>
         </div>
@@ -220,7 +220,7 @@ export default function PublicPropostaPage() {
             {/* CAPA */}
             <header
               className="relative px-8 md:px-14 py-12 md:py-16 text-white overflow-hidden"
-              style={{ background: '#080c10' }}
+              style={{ background: '#0D1114' }}
             >
               {/* Desligado no print: Safari renderiza mal gradiente radial semitransparente ao exportar PDF */}
               <div className="absolute inset-0 pointer-events-none print:hidden" style={{ background: 'radial-gradient(ellipse 65% 90% at 85% 0%, rgba(201,169,110,0.18) 0%, transparent 55%), radial-gradient(ellipse 50% 70% at 10% 100%, rgba(107,76,40,0.25) 0%, transparent 50%)' }} />
@@ -228,24 +228,24 @@ export default function PublicPropostaPage() {
 
               <div className="relative">
                 <div className="flex items-center gap-3 mb-12 md:mb-16">
-                  <Image src="/logo-symbol.png" alt="GM&Co" width={32} height={32} style={{ filter: 'brightness(0) invert(1)' }} />
+                  <GmtecSymbol size={28} title="GM tec" />
                   <div>
                     <p className="text-[11px] font-bold tracking-[0.22em] text-white uppercase leading-none">
-                      Gabriel Moraes <span style={{ color: '#c9a96e' }}>&amp;</span> Co
+                      Gabriel Moraes <span style={{ color: '#BC996C' }}>Tecnologia</span>
                     </p>
-                    <p className="text-[9px] tracking-[0.18em] text-white/40 uppercase mt-1">Marketing &amp; Estratégia</p>
+                    <p className="text-[9px] tracking-[0.18em] text-white/40 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
                   </div>
                 </div>
 
                 <div className="inline-block px-3 py-1.5 rounded-full mb-6" style={{ background: 'rgba(201,169,110,0.12)', border: '1px solid rgba(201,169,110,0.3)' }}>
-                  <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#e8c987' }}>
+                  <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#D9BF98' }}>
                     Proposta · {proposta.modalidade === 'mensal' ? 'Recorrente Mensal' : 'Projeto Pontual'}
                   </p>
                 </div>
 
                 <h1 className="text-3xl md:text-4xl font-bold leading-tight mb-2 tracking-tight">{proposta.titulo}</h1>
                 <p className="text-base md:text-lg text-white/60">
-                  para <em style={{ color: '#c9a96e', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
+                  para <em style={{ color: '#BC996C', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
                   {proposta.cliente_empresa ? ` · ${proposta.cliente_empresa}` : ''}
                 </p>
 
@@ -280,9 +280,9 @@ export default function PublicPropostaPage() {
                     {proposta.apresentacao}
                   </div>
                   <div className="flex items-center gap-2 mt-6">
-                    <div className="h-px w-8" style={{ background: '#c9a96e' }} />
-                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#c9a96e' }}>
-                      Gabriel Moraes &amp; Co
+                    <div className="h-px w-8" style={{ background: '#BC996C' }} />
+                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#BC996C' }}>
+                      Gabriel Moraes Tecnologia
                     </p>
                   </div>
                 </section>
@@ -292,7 +292,7 @@ export default function PublicPropostaPage() {
               <section>
                 <SectionHeader number={proposta.apresentacao ? '01' : '01'} label="Escopo da Proposta" />
                 {proposta.escopo ? (
-                  <div className="text-[15px] leading-[1.85] whitespace-pre-wrap" style={{ color: '#2a3340' }}>
+                  <div className="text-[15px] leading-[1.85] whitespace-pre-wrap" style={{ color: '#0D1114' }}>
                     {proposta.escopo}
                   </div>
                 ) : (
@@ -303,11 +303,11 @@ export default function PublicPropostaPage() {
               {/* 02 INVESTIMENTO */}
               <section>
                 <SectionHeader number="02" label="Investimento" />
-                <div className="border-2 rounded-2xl p-6 md:p-8 text-center" style={{ borderColor: '#c9a96e' }}>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#c9a96e' }}>
+                <div className="border-2 rounded-2xl p-6 md:p-8 text-center" style={{ borderColor: '#BC996C' }}>
+                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#BC996C' }}>
                     {proposta.modalidade === 'mensal' ? 'Investimento Mensal' : 'Investimento Total do Projeto'}
                   </p>
-                  <p className="text-4xl md:text-5xl font-bold tracking-tight tabular-nums" style={{ color: '#2a3340' }}>
+                  <p className="text-4xl md:text-5xl font-bold tracking-tight tabular-nums" style={{ color: '#0D1114' }}>
                     {formatBRL(proposta.valor)}
                   </p>
                   {proposta.modalidade === 'mensal' && (
@@ -337,7 +337,7 @@ export default function PublicPropostaPage() {
                   <>
                     <p className="text-sm leading-relaxed mb-8 text-center" style={{ color: '#5a6e84' }}>
                       Esta proposta é válida até{' '}
-                      <strong style={{ color: '#2a3340' }}>
+                      <strong style={{ color: '#0D1114' }}>
                         {proposta.validade
                           ? format(new Date(proposta.validade + 'T12:00:00'), "d 'de' MMMM 'de' yyyy", { locale: ptBR })
                           : format(addDays(new Date(), 15), "d 'de' MMMM 'de' yyyy", { locale: ptBR })}
@@ -350,7 +350,7 @@ export default function PublicPropostaPage() {
                           onClick={() => setShowAceite(true)}
                           className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-white font-bold text-base shadow-lg transition-transform hover:scale-105 print:hidden"
                           style={{
-                            background: 'linear-gradient(135deg, #c9a96e 0%, #8B6840 100%)',
+                            background: 'linear-gradient(135deg, #BC996C 0%, #8C6C44 100%)',
                             boxShadow: '0 8px 24px rgba(201,169,110,0.4)',
                           }}
                         >
@@ -369,7 +369,7 @@ export default function PublicPropostaPage() {
                               autoFocus
                               value={aceiteForm.nome}
                               onChange={e => setAceiteForm(f => ({ ...f, nome: e.target.value }))}
-                              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880] bg-white"
+                              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C] bg-white"
                               placeholder="Como você quer ser identificado"
                             />
                           </div>
@@ -379,7 +379,7 @@ export default function PublicPropostaPage() {
                               type="email"
                               value={aceiteForm.email}
                               onChange={e => setAceiteForm(f => ({ ...f, email: e.target.value }))}
-                              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880] bg-white"
+                              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C] bg-white"
                               placeholder="contato@empresa.com.br"
                             />
                           </div>
@@ -394,7 +394,7 @@ export default function PublicPropostaPage() {
                               onClick={confirmarAceite}
                               disabled={aceitando || !aceiteForm.nome.trim()}
                               className="flex-1 text-sm py-2 rounded-lg text-white disabled:opacity-50 font-bold"
-                              style={{ background: 'linear-gradient(135deg, #c9a96e 0%, #8B6840 100%)' }}
+                              style={{ background: 'linear-gradient(135deg, #BC996C 0%, #8C6C44 100%)' }}
                             >
                               {aceitando ? 'Confirmando...' : 'Confirmar aceite'}
                             </button>
@@ -409,9 +409,9 @@ export default function PublicPropostaPage() {
                 ) : aceita ? (
                   <div className="text-center py-6">
                     <div className="inline-flex items-center justify-center w-16 h-16 rounded-full mb-4" style={{ background: 'rgba(201,169,110,0.15)' }}>
-                      <span className="text-3xl" style={{ color: '#c9a96e' }}>✓</span>
+                      <span className="text-3xl" style={{ color: '#BC996C' }}>✓</span>
                     </div>
-                    <p className="text-base font-semibold" style={{ color: '#2a3340' }}>
+                    <p className="text-base font-semibold" style={{ color: '#0D1114' }}>
                       Proposta aceita
                     </p>
                     {proposta.aceito_por_nome && (
@@ -457,7 +457,7 @@ export default function PublicPropostaPage() {
                           <input
                             value={fiscalForm.cnpj}
                             onChange={e => setFiscalForm(f => ({ ...f, cnpj: formatCNPJ(e.target.value) }))}
-                            className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880] bg-white"
+                            className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C] bg-white"
                             placeholder="00.000.000/0000-00"
                           />
                         </div>
@@ -466,7 +466,7 @@ export default function PublicPropostaPage() {
                           <input
                             value={fiscalForm.razao_social}
                             onChange={e => setFiscalForm(f => ({ ...f, razao_social: e.target.value }))}
-                            className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880] bg-white"
+                            className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C] bg-white"
                             placeholder="Razão social da empresa"
                           />
                         </div>
@@ -475,7 +475,7 @@ export default function PublicPropostaPage() {
                           <input
                             value={fiscalForm.telefone}
                             onChange={e => setFiscalForm(f => ({ ...f, telefone: formatTelefone(e.target.value) }))}
-                            className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880] bg-white"
+                            className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C] bg-white"
                             placeholder="(00) 00000-0000"
                           />
                         </div>
@@ -483,7 +483,7 @@ export default function PublicPropostaPage() {
                           onClick={() => enviarDadosFiscais('preenchido')}
                           disabled={enviandoFiscal || !fiscalForm.cnpj.trim() || !fiscalForm.razao_social.trim()}
                           className="w-full text-sm py-2 rounded-lg text-white disabled:opacity-50 font-bold"
-                          style={{ background: 'linear-gradient(135deg, #c9a96e 0%, #8B6840 100%)' }}
+                          style={{ background: 'linear-gradient(135deg, #BC996C 0%, #8C6C44 100%)' }}
                         >
                           {enviandoFiscal ? 'Enviando...' : 'Enviar dados'}
                         </button>
@@ -507,12 +507,12 @@ export default function PublicPropostaPage() {
               style={{ borderColor: '#eef0f3', background: '#fafbfc' }}
             >
               <div className="flex items-center justify-center gap-2 mb-3">
-                <div className="h-px w-12" style={{ background: '#c9a96e' }} />
-                <Image src="/logo-symbol.png" alt="" width={20} height={20} style={{ filter: 'invert(60%) sepia(28%) saturate(488%) hue-rotate(2deg) brightness(91%) contrast(90%)' }} />
-                <div className="h-px w-12" style={{ background: '#c9a96e' }} />
+                <div className="h-px w-12" style={{ background: '#BC996C' }} />
+                <GmtecSymbol size={16} tone="light" title="GM tec" />
+                <div className="h-px w-12" style={{ background: '#BC996C' }} />
               </div>
-              <p className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#2a3340' }}>
-                Gabriel Moraes <span style={{ color: '#c9a96e' }}>&amp;</span> Co
+              <p className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#0D1114' }}>
+                Gabriel Moraes <span style={{ color: '#BC996C' }}>Tecnologia</span>
               </p>
               <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">
                 gmeco.com.br · Proposta gerada em {format(new Date(proposta.created_at), "d 'de' MMM yyyy", { locale: ptBR })}
@@ -555,11 +555,11 @@ function HeaderStat({ label, value }: { label: string; value: string }) {
 function SectionHeader({ number, label }: { number: string; label: string }) {
   return (
     <div className="flex items-baseline gap-3 mb-6">
-      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#c9a96e' }}>
+      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#BC996C' }}>
         {number}
       </span>
       <div className="h-px flex-1" style={{ background: '#e8ebf0' }} />
-      <h2 className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#2a3340' }}>
+      <h2 className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#0D1114' }}>
         {label}
       </h2>
     </div>

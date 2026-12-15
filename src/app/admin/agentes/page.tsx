@@ -20,7 +20,7 @@ const CARD = 'bg-white rounded-2xl border border-slate-100 shadow-sm'
 const ROTULO = 'text-[10px] md:text-xs font-semibold uppercase tracking-wider text-slate-400'
 
 const COR: Record<AgenteId, { bolha: string; avatar: string; nome: string }> = {
-  trafego: { bolha: 'bg-white border-slate-200', avatar: 'from-gm-accent to-violet-400', nome: 'text-gm-accent' },
+  trafego: { bolha: 'bg-white border-slate-200', avatar: 'from-[#8C6C44] to-[#BC996C]', nome: 'text-gm-accent' },
   social: { bolha: 'bg-cyan-50/70 border-cyan-100', avatar: 'from-gm-glow to-sky-500', nome: 'text-cyan-700' },
 }
 
@@ -370,7 +370,7 @@ function Agentes() {
               <div className="flex items-center gap-2">
                 {(['trafego', 'social'] as AgenteId[]).map((a, i) => (
                   <div key={a} className="flex items-center gap-2">
-                    {i === 1 && <span className={clsx('h-px w-8 bg-gradient-to-r from-gm-accent to-gm-glow', rodando && 'animate-pulse')} />}
+                    {i === 1 && <span className={clsx('h-px w-8 bg-gradient-to-r from-[#8C6C44] to-[#BC996C]', rodando && 'animate-pulse')} />}
                     <div className="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-2.5 py-2">
                       <Avatar agente={a} ativo={falando === a} />
                       <div>

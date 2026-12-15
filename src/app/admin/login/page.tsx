@@ -2,8 +2,8 @@
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
-import Image from 'next/image'
 import { supabase } from '@/lib/supabase'
+import { GmtecSymbol, GmtecWordmark } from '@/components/GmtecLogo'
 
 const CAMPO =
   'w-full rounded-xl border border-gm-line bg-gm-bg/60 px-4 py-3 text-sm text-gm-text placeholder:text-gm-muted/60 transition-shadow focus:outline-none focus:border-gm-accent focus:shadow-[0_0_0_3px_rgb(var(--gm-accent)/0.25)]'
@@ -41,22 +41,14 @@ export default function LoginPage() {
             <span className="absolute inset-0 rounded-full border border-gm-glow/30 border-t-gm-glow animate-[spin_7s_linear_infinite]" />
             <span className="absolute inset-[10px] rounded-full border border-dashed border-gm-accent/60 animate-[spin_16s_linear_infinite_reverse]" />
             <span className="absolute inset-[20px] rounded-full border border-gm-glow/25 border-b-gm-glow animate-[spin_4s_linear_infinite]" />
-            <span className="absolute inset-[30px] flex items-center justify-center rounded-full bg-gradient-to-br from-gm-accent to-gm-glow shadow-[0_0_48px_-4px_rgb(var(--gm-accent)/0.9)]">
-              <Image
-                src="/logo-symbol.png"
-                alt="Gabriel Moraes & Co"
-                width={44}
-                height={44}
-                className="object-contain"
-                style={{ filter: 'brightness(0) invert(1)' }}
-                priority
-              />
+            <span className="absolute inset-[30px] flex items-center justify-center rounded-full bg-gm-surface shadow-[0_0_48px_-6px_rgb(var(--gm-glow)/0.55)]">
+              <GmtecSymbol size={40} title="GM tec" />
             </span>
           </div>
 
           <p className="gm-mono text-[10px] font-semibold uppercase tracking-[0.3em] text-gm-glow/80">Acesso restrito</p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight bg-gradient-to-r from-white via-white to-gm-glow bg-clip-text text-transparent">
-            Gabriel Moraes &amp; Co
+          <h1 className="mt-3 flex justify-center">
+            <GmtecWordmark size={34} />
           </h1>
           <p className="mt-1.5 text-sm text-gm-muted">Identifique-se para iniciar o painel</p>
         </div>
@@ -100,7 +92,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="relative z-10 w-full rounded-xl bg-gradient-to-r from-gm-accent to-gm-glow py-3 text-sm font-semibold text-white shadow-[0_0_28px_-6px_rgb(var(--gm-accent))] transition hover:brightness-110 disabled:opacity-50 disabled:cursor-not-allowed"
+            className="relative z-10 w-full rounded-xl bg-gm-glow py-3 text-sm font-semibold text-gm-bg shadow-[0_0_28px_-8px_rgb(var(--gm-glow))] transition hover:brightness-110 disabled:opacity-50 disabled:cursor-not-allowed"
           >
             {loading ? (
               <span className="inline-flex items-center gap-2">
@@ -114,7 +106,7 @@ export default function LoginPage() {
         </form>
 
         <p className="gm-mono mt-8 text-center text-[10px] uppercase tracking-[0.2em] text-gm-muted/60">
-          GM&amp;Co · Marketing &amp; Estratégia
+          Gabriel Moraes Tecnologia
         </p>
       </div>
     </div>

@@ -49,7 +49,7 @@ function quando(iso: string | null) {
 function Iniciais({ nome, ativo }: { nome: string; ativo: boolean }) {
   const ini = nome.split(/\s+/).filter(Boolean).slice(0, 2).map(p => p[0]?.toUpperCase()).join('')
   return (
-    <span className={clsx('flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl text-sm font-bold text-white bg-gradient-to-br', ativo ? 'from-gm-accent to-gm-glow' : 'from-slate-300 to-slate-400')}>
+    <span className={clsx('flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl text-sm font-bold text-white bg-gradient-to-br', ativo ? 'from-[#8C6C44] to-[#BC996C]' : 'from-slate-300 to-slate-400')}>
       {ini || '?'}
     </span>
   )

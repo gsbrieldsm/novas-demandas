@@ -31,7 +31,7 @@ type NodeData = {
 
 const NODE_COLORS = [
   { id: 'slate',  bg: '#1e293b', text: '#f8fafc', border: '#334155' },
-  { id: 'gold',   bg: '#92400e', text: '#fef3c7', border: '#C5A880' },
+  { id: 'gold',   bg: '#92400e', text: '#fef3c7', border: '#BC996C' },
   { id: 'green',  bg: '#14532d', text: '#dcfce7', border: '#16a34a' },
   { id: 'blue',   bg: '#1e3a5f', text: '#dbeafe', border: '#3b82f6' },
   { id: 'purple', bg: '#3b0764', text: '#f3e8ff', border: '#9333ea' },
@@ -50,7 +50,7 @@ function MindNode({ data, selected }: { data: NodeData; selected: boolean }) {
       style={{
         background: c.bg,
         color: c.text,
-        border: `2px solid ${selected ? '#C5A880' : c.border}`,
+        border: `2px solid ${selected ? '#BC996C' : c.border}`,
         borderRadius: 12,
         padding: '10px 16px',
         minWidth: 120,
@@ -92,7 +92,7 @@ function NodePanel({
         value={node.data.label}
         onChange={e => onChange(node.id, { label: e.target.value })}
         rows={3}
-        className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880] resize-none"
+        className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C] resize-none"
         placeholder="Texto do nó..."
       />
       <div>
@@ -103,7 +103,7 @@ function NodePanel({
               key={c.id}
               title={c.id}
               onClick={() => onChange(node.id, { color: c.id })}
-              style={{ background: c.bg, border: `2px solid ${node.data.color === c.id ? '#C5A880' : c.border}` }}
+              style={{ background: c.bg, border: `2px solid ${node.data.color === c.id ? '#BC996C' : c.border}` }}
               className="w-7 h-7 rounded-full transition-transform hover:scale-110"
             />
           ))}
@@ -205,8 +205,8 @@ export default function EstrategiaEditor() {
           {
             ...connection,
             type: 'smoothstep',
-            markerEnd: { type: MarkerType.ArrowClosed, color: '#C5A880' },
-            style: { stroke: '#C5A880', strokeWidth: 2 },
+            markerEnd: { type: MarkerType.ArrowClosed, color: '#BC996C' },
+            style: { stroke: '#BC996C', strokeWidth: 2 },
             animated: false,
           },
           eds
@@ -258,9 +258,9 @@ export default function EstrategiaEditor() {
   }
 
   return (
-    <div className="h-screen bg-[#0f0e0c] flex flex-col overflow-hidden">
+    <div className="h-screen bg-[#0D1114] flex flex-col overflow-hidden">
       {/* Header */}
-      <div className="flex items-center justify-between px-4 py-3 border-b border-white/10 bg-[#1a1814] flex-shrink-0">
+      <div className="flex items-center justify-between px-4 py-3 border-b border-white/10 bg-[#0D1114] flex-shrink-0">
         <div className="flex items-center gap-3">
           <button
             onClick={() => {
@@ -293,7 +293,7 @@ export default function EstrategiaEditor() {
                 const novo = !visivelPortal
                 setVisivelPortal(novo)
               }}
-              className={`w-9 h-5 rounded-full transition-colors relative ${visivelPortal ? 'bg-[#C5A880]' : 'bg-white/20'}`}
+              className={`w-9 h-5 rounded-full transition-colors relative ${visivelPortal ? 'bg-[#BC996C]' : 'bg-white/20'}`}
             >
               <span className={`absolute top-0.5 w-4 h-4 rounded-full bg-white transition-transform shadow ${visivelPortal ? 'translate-x-4' : 'translate-x-0.5'}`} />
             </div>
@@ -312,7 +312,7 @@ export default function EstrategiaEditor() {
             onClick={() => save()}
             disabled={saving}
             className="text-xs px-4 py-1.5 rounded-lg text-white hover:opacity-90 transition-opacity disabled:opacity-50"
-            style={{ background: '#C5A880' }}
+            style={{ background: '#BC996C' }}
           >
             {saving ? 'Salvando...' : saved ? '✓ Salvo' : 'Salvar'}
           </button>
@@ -320,7 +320,7 @@ export default function EstrategiaEditor() {
       </div>
 
       {/* Descrição */}
-      <div className="px-4 py-2 border-b border-white/5 bg-[#1a1814] flex-shrink-0">
+      <div className="px-4 py-2 border-b border-white/5 bg-[#0D1114] flex-shrink-0">
         <input
           value={descricao}
           onChange={e => setDescricao(e.target.value)}
@@ -345,17 +345,17 @@ export default function EstrategiaEditor() {
           fitViewOptions={{ padding: 0.3 }}
           defaultEdgeOptions={{
             type: 'smoothstep',
-            markerEnd: { type: MarkerType.ArrowClosed, color: '#C5A880' },
-            style: { stroke: '#C5A880', strokeWidth: 2 },
+            markerEnd: { type: MarkerType.ArrowClosed, color: '#BC996C' },
+            style: { stroke: '#BC996C', strokeWidth: 2 },
           }}
-          style={{ background: '#0f0e0c' }}
+          style={{ background: '#0D1114' }}
           connectionMode={ConnectionMode.Loose}
           deleteKeyCode={['Backspace', 'Delete']}
         >
           <Background color="#2a2520" gap={24} size={1} />
-          <Controls style={{ background: '#1a1814', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }} />
+          <Controls style={{ background: '#0D1114', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }} />
           <MiniMap
-            style={{ background: '#1a1814', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
+            style={{ background: '#0D1114', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
             nodeColor={(n) => {
               const c = getColor((n.data as NodeData)?.color ?? 'slate')
               return c.bg
