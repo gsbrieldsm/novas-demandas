@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
       { source: '/captacao', destination: '/captacao.html' },
       // Política de privacidade (exigida pela Meta para o app GM & Co Tráfego)
       { source: '/privacidade', destination: '/privacidade.html' },
+      // Manual de marca GM mkt (apresentação navegável)
+      { source: '/apresentacao', destination: '/apresentacao.html' },
     ]
   },
 }

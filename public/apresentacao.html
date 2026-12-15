@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GM mkt · Manual de Marca</title>
+<meta name="description" content="Manual de marca da GM mkt: essência, identidade visual e aplicações. Marketing que avança.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gmeco.com.br/apresentacao">
+<meta property="og:title" content="GM mkt · Manual de Marca">
+<meta property="og:description" content="Essência, identidade visual e aplicações. Marketing que avança.">
+<meta property="og:image" content="https://www.gmeco.com.br/apresentacao-assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/apresentacao-assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0D1114;--gr:#151A20;--gr2:#1D232B;--paper:#F3EFE8;--paper2:#E9E2D6;--line:rgba(217,191,152,.16);--lineL:rgba(13,17,20,.1);--mut:#9A948B;--mutL:#6B655C;
+--b1:#F2DDB8;--b2:#D9BF98;--b3:#BC996C;--b4:#8C6C44;--b5:#5E482D;--bt:#6E5233;
+--metal:linear-gradient(100deg,#5E482D 0%,#8C6C44 18%,#D9BF98 34%,#FFF1D6 42%,#BC996C 52%,#7E6040 68%,#D3B486 84%,#8C6C44 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:64px}
+body{background:var(--ink);color:var(--paper);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.sora{font-family:Sora,sans-serif}.mono{font-family:'JetBrains Mono',monospace}
+.wrap{width:min(1240px,100% - 48px);margin:0 auto}
+svg{display:block;overflow:visible}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;height:60px;display:flex;align-items:center;gap:22px;padding:0 24px;background:rgba(13,17,20,.78);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+nav .lg{display:flex;align-items:center;gap:10px;flex:none}
+nav .parts{display:flex;gap:4px;margin:0 auto}
+nav .parts a{font:500 13px Inter;color:var(--mut);padding:8px 14px;border-radius:99px;white-space:nowrap;transition:.25s}
+nav .parts a.on,nav .parts a:hover{color:var(--ink);background:var(--b2)}
+nav .v{font:500 11px 'JetBrains Mono';letter-spacing:.18em;color:var(--mut);text-transform:uppercase;white-space:nowrap}
+#prog{position:fixed;top:60px;left:0;height:2px;background:var(--metal);background-size:200% 100%;z-index:51;width:0}
+#toc{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:7px;transition:.3s}
+#toc a{display:flex;align-items:center;gap:10px;font:500 10.5px 'JetBrains Mono';letter-spacing:.12em;color:transparent;text-transform:uppercase;white-space:nowrap}
+#toc a i{width:14px;height:2px;background:#3a3f46;border-radius:2px;transition:.3s;flex:none}
+#toc a.on i{width:26px;background:var(--b3)}
+#toc:hover a{color:var(--mut)}#toc:hover{background:rgba(13,17,20,.92);padding:12px 14px 12px 0;border-radius:0 14px 14px 0}
+#toc:hover a.on{color:var(--b2)}
+@media (max-width:1100px){#toc{display:none}}
+.wm{font-family:Sora;font-weight:600;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.wm i{font-style:normal;font-weight:300;background:var(--metal);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.light .wm i,.wm.dk i{background:linear-gradient(100deg,#4A3722,#7A5D3A 40%,#A4825A 55%,#4A3722);background-size:260% 100%;-webkit-background-clip:text;background-clip:text}
+@keyframes flow{to{background-position:-260% 0}}
+.lk{display:inline-flex;align-items:center}
+.sy{display:block;aspect-ratio:172/144}
+section{position:relative;padding:120px 0;border-bottom:1px solid var(--line)}
+.light{background:var(--paper);color:var(--ink);border-color:var(--lineL)}
+.ey{font:500 12px 'JetBrains Mono';letter-spacing:.24em;text-transform:uppercase;color:var(--b2);display:flex;align-items:center;gap:14px}
+.ey:before{content:'';width:34px;height:1px;background:var(--b3)}
+.light .ey{color:var(--b4)}
+h2{font:300 clamp(40px,5.6vw,78px)/1.02 Sora;letter-spacing:-.045em;margin-top:22px}
+h2 b{font-weight:600}
+h2 em,.em{font-style:normal;background:var(--metal);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.light h2 em,.light .em{background:linear-gradient(100deg,#4A3722,#8C6C44 40%,#A4825A 55%,#4A3722);background-size:260% 100%;-webkit-background-clip:text;background-clip:text}
+h3{font:600 24px/1.2 Sora;letter-spacing:-.02em}
+.lead{font-size:clamp(17px,1.35vw,19px);line-height:1.65;color:#C9C2B7;max-width:600px;margin-top:24px}
+.light .lead{color:var(--mutL)}
+.sm{font-size:14.5px;line-height:1.6;color:var(--mut)}.light .sm{color:var(--mutL)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mt{margin-top:56px}.mt2{margin-top:28px}
+.box{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--gr)}
+.light .box{border-color:var(--lineL);background:#fff}
+.tag{display:inline-block;font:500 11px 'JetBrains Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--b2)}
+.light .tag{color:var(--b4)}
+.num{font:200 64px/1 Sora;letter-spacing:-.05em;color:var(--b3)}
+.part{min-height:92vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(800px 500px at 80% 50%,rgba(188,153,108,.14),transparent 70%),var(--ink)}
+.part .pn{font:200 clamp(140px,22vw,320px)/.8 Sora;letter-spacing:-.06em;background:var(--metal);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite;display:inline-block}
+.part h2{font-size:clamp(54px,8vw,120px)}
+.part>.sy{position:absolute;right:-8vw;top:50%;width:46vw;transform:translateY(-50%);opacity:.16}
+.part ol{list-style:none;columns:2;gap:40px;margin-top:40px;max-width:640px;font:400 15px/2 Inter;color:var(--mut)}
+.part ol span{font:500 12px 'JetBrains Mono';color:var(--b3);margin-right:10px}
+#topo{min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;overflow:hidden;background:radial-gradient(900px 600px at 78% 45%,rgba(188,153,108,.16),transparent 70%),var(--ink)}
+#topo .big{position:absolute;right:-6vw;top:50%;width:min(62vw,860px);transform:translateY(-50%)}
+#topo h1{font:200 clamp(56px,9vw,140px)/.92 Sora;letter-spacing:-.055em;position:relative}
+#topo h1 b{font-weight:600}
+#topo .meta{display:flex;gap:40px;margin-top:60px;font:500 12px 'JetBrains Mono';letter-spacing:.18em;color:var(--mut);text-transform:uppercase;flex-wrap:wrap}
+#topo .meta b{display:block;color:var(--paper);font:400 15px Inter;letter-spacing:0;text-transform:none;margin-top:6px}
+.scroll{position:absolute;left:50%;bottom:26px;font:500 11px 'JetBrains Mono';letter-spacing:.3em;color:var(--mut);transform:translateX(-50%)}
+#manifesto p.mf{font:300 clamp(26px,3vw,40px)/1.35 Sora;letter-spacing:-.025em;max-width:980px;color:#5d5850;margin-top:40px}
+#manifesto p.mf span{transition:color .4s}
+#manifesto p.mf span.lit{color:var(--paper)}
+#manifesto p.mf b{font-weight:600}
+.pmv>div{min-height:340px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.pmv p{font:300 26px/1.3 Sora;letter-spacing:-.02em}
+.val{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.val>div{border-radius:20px;padding:26px 22px;border:1px solid var(--lineL);background:#fff;min-height:330px;display:flex;flex-direction:column;gap:14px}
+.val h3{font-size:21px}
+.val .nb{font:500 12px 'JetBrains Mono';color:var(--b4)}
+.val .do{margin-top:auto;font:500 12.5px/1.5 Inter;color:var(--ink);padding-top:14px;border-top:1px solid var(--lineL)}
+.stmt{font:300 clamp(26px,2.7vw,38px)/1.4 Sora;letter-spacing:-.025em;max-width:1050px;margin-top:40px}
+.stmt u{text-decoration:none;border-bottom:2px solid var(--b4);padding-bottom:2px;font-weight:400}
+.stmt small{display:inline-block;font:500 10px 'JetBrains Mono';letter-spacing:.16em;color:var(--b3);vertical-align:super;margin-right:6px;text-transform:uppercase}
+.vs{display:grid;grid-template-columns:1fr 1fr;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.vs>div{padding:34px}
+.vs li{list-style:none;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;gap:12px}
+.vs li:last-child{border:0}
+.per{border-radius:24px;overflow:hidden;background:var(--gr);border:1px solid var(--line);display:flex;flex-direction:column}
+.per .hd{padding:28px;background:linear-gradient(150deg,#262c34,#151a20);display:flex;gap:18px;align-items:center}
+.per .av{width:62px;height:62px;border-radius:50%;background:var(--metal);background-size:200% 200%;display:flex;align-items:center;justify-content:center;font:600 22px Sora;color:var(--ink);flex:none}
+.per .bd{padding:26px 28px;display:flex;flex-direction:column;gap:16px;font-size:14.5px;line-height:1.55;color:#C9C2B7}
+.per .bd b{display:block;font:500 11px 'JetBrains Mono';letter-spacing:.14em;color:var(--b2);text-transform:uppercase;margin-bottom:4px}
+.per q{font:300 19px/1.4 Sora;color:var(--paper);quotes:none}
+.arc{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+.arc .main{background:linear-gradient(150deg,#1D232B,#0D1114);border-radius:24px;padding:40px;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.arc .main h3{font:300 64px/1 Sora;letter-spacing:-.04em}
+.bar{height:8px;border-radius:9px;background:#262c34;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--metal);background-size:200% 100%}
+.pers li{list-style:none;display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--lineL)}
+.pers li span{padding:18px 4px;font:400 19px Sora;letter-spacing:-.01em}
+.pers li span+span{color:#A29C93;text-decoration:line-through;text-decoration-color:rgba(140,108,68,.5)}
+.slider{margin:22px 0}.slider .lb{display:flex;justify-content:space-between;font:500 12px 'JetBrains Mono';letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.slider .tr{position:relative;height:2px;background:#2b3038;margin-top:14px}
+.slider .tr i{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--b2);transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(217,191,152,.15)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ba>div{border-radius:18px;padding:22px;font-size:15.5px;line-height:1.55}
+.ba .no{background:#1a1d21;color:#8f8a83;border:1px dashed #3a3f46}
+.ba .yes{background:var(--gr2);border:1px solid var(--line)}
+.ba .k{display:block;font:500 11px 'JetBrains Mono';letter-spacing:.14em;margin-bottom:8px;text-transform:uppercase}
+.ba .no .k{color:#7d776f}.ba .yes .k{color:var(--b2)}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.words span{padding:8px 14px;border-radius:99px;font-size:14px;border:1px solid var(--lineL);background:#fff}
+.words.x span{background:transparent;color:#9c968d;text-decoration:line-through}
+.phr{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.phr>div{border-radius:22px;padding:34px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;border:1px solid var(--line);background:var(--gr)}
+.phr h4{font:300 30px/1.15 Sora;letter-spacing:-.03em}.phr h4 b{font-weight:600}
+.rec{display:inline-flex;align-items:center;gap:8px;font:500 12px 'JetBrains Mono';letter-spacing:.14em;color:#ff5a4f}
+.rec:before{content:'';width:9px;height:9px;border-radius:50%;background:#ff3b30;animation:blink 1.1s infinite}
+@keyframes blink{50%{opacity:.2}}
+.pitch>div{border-left:2px solid var(--b3);padding:6px 0 6px 26px}
+.pitch p{font:300 22px/1.45 Sora;letter-spacing:-.015em;margin-top:10px}
+.pil{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pil>div{border-radius:22px;border:1px solid var(--line);background:var(--gr);padding:28px;min-height:380px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.pil .ic{width:54px;height:54px}
+.pil ul{list-style:none;font-size:14px;line-height:1.9;color:#C9C2B7;margin-top:auto}
+.pil ul li:before{content:'› ';color:var(--b3)}
+.pil .ar{position:absolute;right:-30px;top:18px;width:120px;opacity:.12}
+.met{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:56px}
+.met>div{padding:28px 24px 0 0;border-right:1px solid var(--line);margin-right:24px}
+.met>div:last-child{border:0}
+.cons{background:#0b0e11;border-radius:24px;border:1px solid var(--line);aspect-ratio:1.25;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.cons svg.grid{position:absolute;inset:0;width:100%;height:100%}
+.spec li{list-style:none;display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec li b{font:500 13px 'JetBrains Mono';color:var(--b2);text-align:right}
+.prot{background:var(--paper2);border-radius:22px;display:flex;align-items:center;justify-content:center;padding:60px}
+.prot .zone{position:relative;padding:48px;outline:1.5px dashed #B0946C}
+.prot .x{position:absolute;font:600 14px Sora;color:#8C6C44}
+.mins{display:flex;align-items:flex-end;gap:46px;flex-wrap:wrap}
+.mins div{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.wrong{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.wrong>div{border-radius:18px;background:#fff;border:1px solid var(--lineL);aspect-ratio:1.15;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.wrong>div:after{content:'';position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1px),#D9534F calc(50% - 1px),#D9534F calc(50% + 1px),transparent calc(50% + 1px));opacity:.55}
+.wrong p{position:absolute;left:14px;bottom:12px;right:14px;font:500 12px Inter;color:var(--ink);z-index:2}
+.bgs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bgs>div{aspect-ratio:1.3;border-radius:18px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.bgs p{position:absolute;left:14px;bottom:12px;font:500 11px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase}
+.ok{color:#5fa776}.nok{color:#d9534f}
+.sig{display:grid;grid-template-columns:320px 1fr;gap:40px}
+.sig ul{list-style:none;border-top:1px solid var(--line)}
+.sig li{padding:20px 4px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;gap:16px;align-items:baseline;color:var(--mut);transition:.25s}
+.sig li b{font:400 21px Sora;letter-spacing:-.02em}
+.sig li small{display:block;font-size:13px;margin-top:4px}
+.sig li.on{color:var(--paper)}.sig li.on .n{color:var(--b2)}
+.sig .n{font:500 12px 'JetBrains Mono'}
+.stage{border-radius:28px;position:relative;overflow:hidden;transition:background .5s;min-height:540px}
+.stage>div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(.96);transition:.5s}
+.stage>div.on{opacity:1;transform:none}
+.stage .cap{position:absolute;left:24px;bottom:20px;font:500 11px 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase;opacity:.6}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sw>div{height:340px;border-radius:22px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink);background-size:200% 200%;animation:shine 7s ease-in-out infinite alternate;cursor:pointer}
+@keyframes shine{to{background-position:100% 100%}}
+.sw h4{font:600 22px Sora;letter-spacing:-.02em}
+.sw p{font:500 11.5px/1.75 'JetBrains Mono'}
+.base{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.base>div{height:190px;border-radius:20px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);cursor:pointer}
+.base h4{font:600 17px Sora}.base p{font:500 11px/1.7 'JetBrains Mono';opacity:.8}
+.rule{display:flex;height:70px;border-radius:16px;overflow:hidden}
+.ctr{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ctr>div{border-radius:16px;padding:22px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}
+.ctr b{font:600 26px Sora}.ctr p{font:500 11px 'JetBrains Mono';letter-spacing:.08em}
+#copied{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);background:var(--b2);color:var(--ink);padding:10px 18px;border-radius:99px;font:600 13px Inter;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+#copied.on{opacity:1;transform:translate(-50%,0)}
+.ty{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px}
+.ty>div{border-radius:24px;padding:34px;border:1px solid var(--lineL);background:#fff;min-height:400px;display:flex;flex-direction:column}
+.ty .aa{font-size:140px;line-height:1;letter-spacing:-.05em;margin:20px 0}
+.ty h4{font:600 26px Sora}.ty p{font-size:15px;color:var(--mutL);margin-top:8px;line-height:1.5}
+.hier li{list-style:none;display:grid;grid-template-columns:150px 1fr 190px;align-items:baseline;gap:24px;padding:20px 0;border-bottom:1px solid var(--lineL)}
+.hier .k{font:500 11px 'JetBrains Mono';letter-spacing:.14em;color:var(--b4);text-transform:uppercase}
+.hier .s{font:500 11.5px/1.6 'JetBrains Mono';color:var(--mutL)}
+#grafismo{overflow:hidden}
+.giant{position:absolute;left:-14vw;top:100px;width:70vw;opacity:.95}
+.gtxt{position:relative;display:flex;justify-content:flex-end}
+.gtxt>div{max-width:440px;background:rgba(13,17,20,.65);backdrop-filter:blur(8px);padding:30px;border-radius:24px;border:1px solid var(--line)}
+.gr4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative;margin-top:300px}
+.gr4>div{aspect-ratio:1;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.gr4 p{position:absolute;left:16px;bottom:14px;font:500 11px 'JetBrains Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--paper);z-index:3}
+.icons{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}
+.icons>div{aspect-ratio:1;border-radius:18px;background:var(--gr);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font:500 11px Inter;color:var(--mut)}
+.icons svg{width:40px;height:40px}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ph>div{border-radius:22px;overflow:hidden;aspect-ratio:.85;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:22px}
+.ph h4{font:600 19px Sora;position:relative;z-index:2}.ph p{font-size:13.5px;line-height:1.5;color:#d6cfc4;position:relative;z-index:2;margin-top:6px}
+.ph>div:before{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,17,20,.92),transparent 60%);z-index:1}
+.mo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mo>div{border-radius:22px;background:var(--gr);border:1px solid var(--line);overflow:hidden}
+.mo .st{height:240px;display:flex;align-items:center;justify-content:center;position:relative;background:#0b0e11;overflow:hidden}
+.mo .tx{padding:22px}
+.mo .tx p{font-size:14px;color:var(--mut);margin-top:6px;line-height:1.55}
+.mo .tx code{font:500 11.5px 'JetBrains Mono';color:var(--b2);display:block;margin-top:10px}
+@keyframes enter{0%,12%{transform:translateX(-140px);opacity:0}30%,100%{transform:none;opacity:1}}
+.a1 path{animation:enter 3.2s cubic-bezier(.2,.8,.2,1) infinite}
+.a1 path:nth-child(2){animation-delay:.12s}.a1 path:nth-child(3){animation-delay:.24s}.a1 path:nth-child(4){animation-delay:.36s}
+.clap{width:150px}
+@keyframes clap{0%,40%{transform:rotate(-24deg)}48%,100%{transform:rotate(0)}}
+.clap .top{transform-origin:6px 40px;animation:clap 2.4s cubic-bezier(.6,0,.4,1) infinite}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.feed>div{aspect-ratio:4/5;display:flex;align-items:flex-end;font:300 12px/1.15 Sora;letter-spacing:-.02em;padding:9px}
+.feed b{font-weight:600}
+.phone{width:300px;aspect-ratio:9/19.5;border-radius:44px;background:#000;padding:12px;box-shadow:0 50px 90px -30px rgba(0,0,0,.8),0 0 0 1px #2a2f36;flex:none}
+.phone .scr{width:100%;height:100%;border-radius:34px;overflow:hidden;position:relative;background:var(--ink);padding:44px 16px 0}
+.apps{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:250px;gap:16px}
+.app{border-radius:24px;overflow:hidden;position:relative}
+.cap2{position:absolute;left:22px;bottom:18px;font:500 11px 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase;opacity:.55;z-index:3}
+.bc{position:absolute;width:400px;height:228px;border-radius:14px;box-shadow:0 40px 70px -20px rgba(13,17,20,.55)}
+.ad{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:26px}
+.slide{aspect-ratio:16/9;border-radius:16px;overflow:hidden;position:relative;padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.chk li{list-style:none;padding:16px 0 16px 40px;border-bottom:1px solid var(--lineL);position:relative;font-size:16px;cursor:pointer;user-select:none}
+.chk li:before{content:'';position:absolute;left:0;top:15px;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--b4)}
+.chk li.on:before{background:var(--b2);border-color:var(--b2)}
+.chk li.on:after{content:'✓';position:absolute;left:5px;top:15px;color:var(--ink);font:700 14px Inter}
+.chk li.on{color:var(--mutL)}
+#fim{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center;border:0}
+#fim p{font:300 28px Sora;color:#C9C2B7}#fim p b{font-weight:600;color:var(--b2)}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:900px){nav .parts,nav .v{display:none}.split,.g2,.g3,.sig,.ty,.arc,.vs,.ba,.phr,.pmv{grid-template-columns:1fr}.g4,.sw,.pil,.wrong,.bgs,.ctr,.ph,.mo,.gr4,.met,.val,.base{grid-template-columns:1fr 1fr}.icons{grid-template-columns:repeat(4,1fr)}.apps{grid-template-columns:1fr 1fr}.apps>div{grid-column:span 2!important}.hier li{grid-template-columns:1fr}.bc{width:260px;height:150px}#topo .big{opacity:.3;width:110vw;right:-30vw}section{padding:84px 0}.part ol{columns:1}.phone{margin:auto}}
+</style></head><body>
+<nav><a href="#topo" class="lg"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:21px">GM<i>mkt</i></span></a>
+<div class="parts" id="parts"><a href="#p1" data-p="1">I · Essência</a><a href="#p2" data-p="2">II · Identidade visual</a><a href="#p3" data-p="3">III · Aplicações</a></div>
+<span class="v">Manual de marca · v2</span></nav>
+<div id="prog"></div><div id="toc"></div><div id="copied">Copiado</div>
+
+<header id="topo" data-t="Capa"><div class="big sy" data-sym="hero"></div>
+<div class="wrap"><div class="ey">GM mkt · Manual de marca</div>
+<h1 style="margin-top:28px">Marketing<br>que <b>avança.</b></h1>
+<p class="lead" style="max-width:520px">Tudo o que a GM mkt é, como ela pensa, como fala e como aparece. Um guia para quem cria, vende e representa a marca.</p>
+<div class="meta"><span>Marca<b>GM mkt</b></span><span>Grupo<b>Gabriel Moraes</b></span><span>Versão<b>2.0 · Dezembro 2026</b></span><span>Uso<b>Equipe e parceiros</b></span></div></div>
+<div class="scroll">ROLE ↓</div></header>
+
+<!-- ============ PARTE I ============ -->
+<section class="part" id="p1" data-t="Parte I"><span class="sy" data-sym="hero"></span><div class="wrap">
+<div class="pn">01</div><h2 style="margin-top:10px"><b>Essência.</b></h2>
+<p class="lead">Antes da cor e da fonte: por que a marca existe, em que acredita e como soa.</p>
+<ol><li><span>01</span>Manifesto</li><li><span>02</span>Propósito, missão e visão</li><li><span>03</span>Valores</li><li><span>04</span>Posicionamento</li><li><span>05</span>Público</li><li><span>06</span>Arquétipo e personalidade</li><li><span>07</span>Tom de voz</li><li><span>08</span>Frases e discurso</li><li><span>09</span>Pilares e método</li></ol></div></section>
+
+<section id="manifesto" data-t="Manifesto"><div class="wrap">
+<div class="ey">01 · Manifesto</div>
+<p class="mf" id="mf">Curtida não paga boleto. Post bonito que não vende é decoração. A gente acredita em outra coisa: em marketing que aparece no faturamento. Em vídeo com estratégia por trás. Em anúncio medido em venda, não em clique. Em toda semana ter direção. Nada do que a gente faz existe por acaso: cada conteúdo tem um porquê, cada real investido tem um destino e cada número vira uma decisão. Não fazemos ações. Construímos sistemas que fazem a sua marca andar para frente. Sempre para frente. <b>1.. 2.. 3... gravando.</b></p>
+</div></section>
+
+<section id="proposito" class="light" data-t="Propósito"><div class="wrap">
+<div class="rv"><div class="ey">02 · Propósito, missão e visão</div><h2>Por que a gente<br><b>acorda cedo.</b></h2></div>
+<div class="g3 mt pmv rv">
+<div class="box"><span class="tag">Propósito · o porquê</span><p>Fazer o marketing de pequenas e médias empresas <b>aparecer no faturamento</b>, não só no engajamento.</p><span class="sm">É o que justifica cada entrega. Se não aproxima o cliente de vender mais, não entra no plano.</span></div>
+<div class="box"><span class="tag">Missão · o que fazemos</span><p>Unir <b>estratégia, conteúdo, tráfego e audiovisual</b> em um só processo, com ciclos semanais e métricas ligadas ao negócio.</p><span class="sm">Um time só, uma reunião por semana, um painel com os números que importam.</span></div>
+<div class="box" style="background:var(--ink);color:var(--paper);border:0"><span class="tag" style="color:var(--b2)">Visão · aonde vamos</span><p>Ser, até 2030, a referência do Sul do Brasil em <span class="em" style="font-weight:600">marketing com processo</span>: a agência que o empresário indica porque viu o número mudar.</p><span class="sm">Meta: 300 empresas atendidas com resultado medido.</span></div>
+</div></div></section>
+
+<section id="valores" class="light" data-t="Valores" style="padding-top:0"><div class="wrap">
+<div class="rv"><div class="ey">03 · Valores</div><h2>Cinco coisas que<br><b>não negociamos.</b></h2></div>
+<div class="val mt rv">
+<div><span class="nb">01</span><h3>Propósito antes da ação</h3><p class="sm">Nenhuma peça nasce para "não ficar parado". Antes do como, o porquê.</p><p class="do">Na prática: todo briefing começa com "qual é o objetivo de negócio?".</p></div>
+<div><span class="nb">02</span><h3>Número na mesa</h3><p class="sm">Resultado se prova com dado. Mostramos o que deu certo e, principalmente, o que não deu.</p><p class="do">Na prática: relatório com faturamento atribuído, não só alcance.</p></div>
+<div><span class="nb">03</span><h3>Constância</h3><p class="sm">Consistência vira autoridade. Autoridade vira venda. Toda semana, sem exceção.</p><p class="do">Na prática: reunião semanal e calendário fechado com antecedência.</p></div>
+<div><span class="nb">04</span><h3>Cena bem feita</h3><p class="sm">Estética não é enfeite: é o que faz o público parar. Cuidamos da imagem como cuidamos do dado.</p><p class="do">Na prática: roteiro antes da câmera, revisão antes do post.</p></div>
+<div><span class="nb">05</span><h3>Lado a lado</h3><p class="sm">Não somos fornecedor, somos o time de marketing do cliente. Falamos a verdade, mesmo quando incomoda.</p><p class="do">Na prática: acesso direto ao Gabriel e resposta no mesmo dia.</p></div>
+</div></div></section>
+
+<section id="posicionamento" data-t="Posicionamento"><div class="wrap">
+<div class="rv"><div class="ey">04 · Posicionamento</div><h2>Onde a gente <em>se coloca.</em></h2></div>
+<p class="stmt rv"><small>Para</small><u>donos de pequenas e médias empresas</u> que já investem em marketing mas não veem o retorno no caixa, <small>a GM mkt é</small><u>o time de marketing com processo</u> que une estratégia, conteúdo, tráfego e audiovisual em ciclos semanais. <small>Diferente de</small>agências que entregam posts e relatórios de curtidas, <small>nós</small><u>medimos cada ação em faturamento</u> e ajustamos a rota toda semana.</p>
+<div class="vs mt rv">
+<div style="background:#14171b"><span class="tag" style="color:#8f8a83">Agência comum</span><ul class="mt2">
+<li><span class="nok">✕</span>Posts para "não ficar parado"</li><li><span class="nok">✕</span>Vídeo bonito que não converte</li><li><span class="nok">✕</span>Relatório de curtidas e alcance</li><li><span class="nok">✕</span>Um fornecedor para cada coisa</li><li><span class="nok">✕</span>Contato só pelo atendimento</li></ul></div>
+<div style="background:var(--gr2)"><span class="tag">GM mkt</span><ul class="mt2">
+<li><span style="color:var(--b2)">›</span>Cada conteúdo com objetivo de negócio</li><li><span style="color:var(--b2)">›</span>Vídeo roteirizado para a jornada de compra</li><li><span style="color:var(--b2)">›</span>Faturamento atribuído, ROAS e custo por lead</li><li><span style="color:var(--b2)">›</span>Estratégia, conteúdo, tráfego e vídeo no mesmo time</li><li><span style="color:var(--b2)">›</span>Reunião semanal com quem decide</li></ul></div></div>
+<div class="g4 mt rv">
+<div class="box"><span class="num">01</span><h3 class="mt2">Tudo junto</h3><p class="sm" style="margin-top:8px">Estratégia, conteúdo, mídia e vídeo sob o mesmo teto. Nada se perde entre fornecedores.</p></div>
+<div class="box"><span class="num">02</span><h3 class="mt2">Toda semana</h3><p class="sm" style="margin-top:8px">Ciclos curtos: planejar, executar, medir, ajustar. O mercado muda toda semana; o plano também.</p></div>
+<div class="box"><span class="num">03</span><h3 class="mt2">Em faturamento</h3><p class="sm" style="margin-top:8px">Painel próprio com os números do negócio, ao vivo. Sem planilha perdida no e-mail.</p></div>
+<div class="box"><span class="num">04</span><h3 class="mt2">Com IA no processo</h3><p class="sm" style="margin-top:8px">Agentes de IA da GM tec aceleram análise e produção. Mais tempo para pensar, menos para operar.</p></div>
+</div></div></section>
+
+<section id="publico" data-t="Público"><div class="wrap">
+<div class="rv"><div class="ey">05 · Público</div><h2>Para quem <b>a gente fala.</b></h2>
+<p class="lead">Empresas de 5 a 80 pessoas, faturando entre R$ 50 mil e R$ 2 milhões por mês, que já tentaram "fazer marketing" e se frustraram. Quem decide é o dono, a dona ou o sócio comercial.</p></div>
+<div class="g3 mt rv">
+<div class="per"><div class="hd"><div class="av">R</div><div><h3>Rafael, 38</h3><span class="sm">Dono de hamburgueria · 2 unidades</span></div></div>
+<div class="bd"><q>"Meu Instagram tem seguidor, mas o salão continua vazio na terça."</q>
+<div><b>Quer</b>Mais pedidos nos dias fracos e uma marca que pareça maior do que é.</div>
+<div><b>Dor</b>Já trocou de social media três vezes. Ninguém mostrou resultado em venda.</div>
+<div><b>Onde está</b>Instagram, iFood, grupos de WhatsApp de empresários.</div>
+<div><b>A GM mkt entrega</b>Conteúdo de produto com fome de verdade, tráfego local e cupom rastreado.</div></div></div>
+<div class="per"><div class="hd"><div class="av">C</div><div><h3>Camila, 32</h3><span class="sm">Fundadora de marca de moda · e-commerce</span></div></div>
+<div class="bd"><q>"Lanço coleção nova e vendo menos do que na anterior. Não sei o porquê."</q>
+<div><b>Quer</b>Lançamentos que esgotam e um ROAS que ela entenda.</div>
+<div><b>Dor</b>Paga anúncio no escuro. Os criativos parecem iguais aos da concorrência.</div>
+<div><b>Onde está</b>Instagram, TikTok, Pinterest, eventos de moda.</div>
+<div><b>A GM mkt entrega</b>Audiovisual de campanha, funil de lançamento e remarketing de carrinho.</div></div></div>
+<div class="per"><div class="hd"><div class="av">M</div><div><h3>Marcos, 51</h3><span class="sm">Sócio de construtora · alto padrão</span></div></div>
+<div class="bd"><q>"Indicação sempre funcionou. Mas agora preciso de lead todo mês."</q>
+<div><b>Quer</b>Previsibilidade de leads qualificados e uma imagem à altura dos projetos.</div>
+<div><b>Dor</b>Acha marketing digital "coisa de menino". Quer seriedade e número.</div>
+<div><b>Onde está</b>LinkedIn, Google, associações comerciais, WhatsApp.</div>
+<div><b>A GM mkt entrega</b>Vídeo institucional, campanhas de captação e CRM com a GM tec.</div></div></div>
+</div>
+<p class="sm mt2 rv">Personas de referência, inspiradas nos segmentos da carteira atual. Revisar a cada 6 meses com dados reais.</p>
+</div></section>
+
+<section id="arquetipo" class="light" data-t="Arquétipo"><div class="wrap">
+<div class="rv"><div class="ey">06 · Arquétipo e personalidade</div><h2>Criador com<br><b>cabeça de Sábio.</b></h2></div>
+<div class="arc mt rv">
+<div class="main" style="color:var(--paper)"><span class="tag" style="color:var(--b2)">Arquétipo principal</span><div><h3>O Criador</h3><p class="lead" style="color:#C9C2B7">Faz nascer imagem, vídeo e campanha onde antes só havia ideia. Tem olho de diretor: enquadra, roteiriza, corta. A claquete é o seu objeto. "1.. 2.. 3... gravando!"</p></div>
+<div class="slider" style="margin:0"><div class="lb"><span>Criador</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div></div>
+<div style="display:flex;flex-direction:column;gap:18px">
+<div class="box" style="flex:1"><span class="tag">Arquétipo de apoio</span><h3 class="mt2" style="font:300 40px Sora;letter-spacing:-.03em">O Sábio</h3><p class="sm" style="margin-top:10px">Equilibra a criatividade com dado, método e análise. É ele que pergunta: "e isso vendeu?".</p><div class="slider"><div class="lb" style="color:var(--mutL)"><span>Sábio</span><span>30%</span></div><div class="bar" style="background:#E9E2D6"><i style="width:30%"></i></div></div></div>
+<div class="box" style="background:var(--paper2);border:0"><span class="tag">O que evitar</span><p class="sm" style="margin-top:10px">O <b>Bobo da Corte</b> (graça sem propósito, trend pela trend) e o <b>Mago</b> de promessa milagrosa ("vamos viralizar").</p></div>
+</div></div>
+<div class="mt rv"><span class="tag">Personalidade · a GM mkt é, mas não é</span>
+<ul class="pers mt2"><li><span>Confiante</span><span>Arrogante</span></li><li><span>Direta</span><span>Grossa</span></li><li><span>Criativa</span><span>Aleatória</span></li><li><span>Analítica</span><span>Fria</span></li><li><span>Próxima</span><span>Informal demais</span></li><li><span>Premium</span><span>Inacessível</span></li><li><span>Bem-humorada</span><span>Piadista</span></li></ul></div>
+</div></section>
+
+<section id="voz" data-t="Tom de voz"><div class="wrap">
+<div class="split rv" style="align-items:start"><div><div class="ey">07 · Tom de voz</div><h2>Fala como<br>quem <b>entrega.</b></h2>
+<p class="lead">A GM mkt fala como um diretor de cena que também entende de planilha: frases curtas, verbos de ação, números quando existem. Fala com o dono, não com o algoritmo.</p></div>
+<div style="padding-top:40px">
+<div class="slider"><div class="lb"><span>Formal</span><span>Descontraído</span></div><div class="tr"><i style="left:62%"></i></div></div>
+<div class="slider"><div class="lb"><span>Sério</span><span>Bem-humorado</span></div><div class="tr"><i style="left:40%"></i></div></div>
+<div class="slider"><div class="lb"><span>Técnico</span><span>Simples</span></div><div class="tr"><i style="left:72%"></i></div></div>
+<div class="slider"><div class="lb"><span>Contido</span><span>Entusiasmado</span></div><div class="tr"><i style="left:55%"></i></div></div>
+<div class="slider"><div class="lb"><span>Genérico</span><span>Autoral</span></div><div class="tr"><i style="left:88%"></i></div></div>
+</div></div>
+<div class="g4 mt rv">
+<div class="box"><span class="tag">Princípio 01</span><h3 class="mt2">Curto e na cara</h3><p class="sm" style="margin-top:8px">Uma ideia por frase. Se dá para cortar, corta.</p></div>
+<div class="box"><span class="tag">Princípio 02</span><h3 class="mt2">Número vence adjetivo</h3><p class="sm" style="margin-top:8px">"+38% em vendas" diz mais que "resultados incríveis".</p></div>
+<div class="box"><span class="tag">Princípio 03</span><h3 class="mt2">Negócio, não jargão</h3><p class="sm" style="margin-top:8px">Faturamento, cliente, venda. Termo técnico só com tradução.</p></div>
+<div class="box"><span class="tag">Princípio 04</span><h3 class="mt2">Olho no olho</h3><p class="sm" style="margin-top:8px">"Você" e "a gente". Primeira pessoa, sem corporativês.</p></div>
+</div>
+<div class="mt rv"><span class="tag">Antes e depois</span>
+<div class="ba mt2"><div class="no"><span class="k">Evitar</span>"Somos uma agência full service focada em soluções inovadoras de marketing digital para alavancar sua marca."</div><div class="yes"><span class="k">Assim</span>"A gente cuida do seu marketing de ponta a ponta. E mostra, toda semana, quanto ele vendeu."</div></div>
+<div class="ba" style="margin-top:14px"><div class="no"><span class="k">Evitar</span>"Engajamento subiu 200%!!! 🚀🚀"</div><div class="yes"><span class="k">Assim</span>"Os Reels de bastidor tiveram 2,3× mais salvamentos. Próximo passo: virar anúncio."</div></div>
+<div class="ba" style="margin-top:14px"><div class="no"><span class="k">Evitar</span>"Infelizmente a campanha não performou conforme o esperado."</div><div class="yes"><span class="k">Assim</span>"A campanha não bateu a meta. Encontramos o motivo e já trocamos o criativo."</div></div></div>
+</div></section>
+
+<section id="vocab" class="light" data-t="Vocabulário" style="padding:90px 0"><div class="wrap split" style="align-items:start">
+<div class="rv"><span class="tag">Palavras que usamos</span><div class="words"><span>faturamento</span><span>processo</span><span>propósito</span><span>toda semana</span><span>direção</span><span>cena</span><span>roteiro</span><span>resultado</span><span>avançar</span><span>medir</span><span>ajustar</span><span>a gente</span><span>venda</span><span>constância</span></div></div>
+<div class="rv"><span class="tag">Palavras que evitamos</span><div class="words x"><span>alavancar</span><span>full service</span><span>sinergia</span><span>viralizar</span><span>disruptivo</span><span>engajamento (sozinho)</span><span>soluções inovadoras</span><span>"bombar"</span><span>expert</span></div>
+<p class="sm mt2">Emojis: no máximo um por legenda, nunca no lugar de palavra. Exclamação: só em CTA. Caixa alta: nunca em frases inteiras.</p></div>
+</div></section>
+
+<section id="frases" data-t="Frases"><div class="wrap">
+<div class="rv"><div class="ey">08 · Frases e discurso</div><h2>O que a gente<br><b>repete</b> <em>de propósito.</em></h2></div>
+<div class="phr mt rv">
+<div><span class="tag">Assinatura</span><h4>Marketing que <b>avança.</b></h4><p class="sm">Tagline oficial. Fecha vídeos, propostas e o rodapé do site. Conversa com o símbolo de setas.</p></div>
+<div><span class="tag">Provocação</span><h4>Curtida não paga <b>boleto.</b></h4><p class="sm">Abertura de anúncios e palestras. Quebra o padrão e posiciona: aqui se mede venda.</p></div>
+<div><span class="tag">Princípio</span><h4>Nada por acaso. <b>Tudo com propósito.</b></h4><p class="sm">Explica o método. Para apresentações institucionais e o site.</p></div>
+<div><span class="rec">REC</span><h4>1.. 2.. 3... <b>gravando!</b></h4><p class="sm">A frase do Gabriel. Momento de ação: início de captação, CTA de agendar, fim de vídeo. Usar com intenção, nunca como muleta.</p></div>
+<div><span class="tag">Método</span><h4>Processo sem propósito é custo. <b>Propósito sem processo é intenção.</b></h4><p class="sm">Para posts de autoridade e abertura de proposta.</p></div>
+<div><span class="tag">CTA</span><h4>Bora colocar sua marca <b>em cena?</b></h4><p class="sm">Chamada padrão para conversa. Variações: "Adiantar minha conversa", "Falar com o Gabriel".</p></div>
+</div>
+<div class="g3 mt pitch rv">
+<div><span class="tag">Pitch · 10 segundos</span><p>A GM mkt é o time de marketing que mede tudo em faturamento: estratégia, conteúdo, tráfego e vídeo, toda semana.</p></div>
+<div><span class="tag">Pitch · 30 segundos</span><p>A maioria das empresas faz ações soltas e não sabe o que vendeu. A gente une estratégia, conteúdo, tráfego e audiovisual em um processo semanal, com um painel que mostra o resultado no caixa. Mais de 120 empresas já passaram por esse método.</p></div>
+<div><span class="tag">Bio do Instagram</span><p style="font-size:19px">Marketing que avança ›<br>Estratégia · Conteúdo · Tráfego · Audiovisual<br>Curtida não paga boleto.<br>1.. 2.. 3... fale com a gente ↓</p></div>
+</div></div></section>
+
+<section id="pilares" data-t="Pilares"><div class="wrap">
+<div class="rv"><div class="ey">09 · Pilares e método</div><h2>Quatro setas,<br><b>quatro entregas.</b></h2>
+<p class="lead">Cada seta do símbolo é um pilar de serviço. Juntas, apontam para o mesmo lugar: o faturamento do cliente.</p></div>
+<div class="pil mt rv">
+<div><span class="ar sy" data-sym></span><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#D9BF98" stroke-width="2"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="2.5" fill="#D9BF98"/></svg><span class="tag">Seta 1</span><h3>Estratégia</h3><p class="sm">Diagnóstico, posicionamento, persona, funil e metas de faturamento.</p><ul><li>Consultoria comercial</li><li>Plano de marketing</li><li>Reunião semanal</li></ul></div>
+<div><span class="ar sy" data-sym></span><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#D9BF98" stroke-width="2"><rect x="5" y="5" width="16" height="16" rx="3"/><rect x="27" y="5" width="16" height="16" rx="3"/><rect x="5" y="27" width="16" height="16" rx="3"/><rect x="27" y="27" width="16" height="16" rx="3" fill="rgba(217,191,152,.25)"/></svg><span class="tag">Seta 2</span><h3>Conteúdo</h3><p class="sm">Social media com calendário, copy e design alinhados à estratégia.</p><ul><li>Gestão de redes</li><li>Carrosséis e posts</li><li>Copy e legendas</li></ul></div>
+<div><span class="ar sy" data-sym></span><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#D9BF98" stroke-width="2"><path d="M5 40h38"/><path d="M8 32l10-10 8 6 14-16"/><path d="M32 12h8v8"/></svg><span class="tag">Seta 3</span><h3>Tráfego</h3><p class="sm">Mídia paga medida em faturamento: Meta, Google e TikTok.</p><ul><li>Campanhas de venda e lead</li><li>Remarketing</li><li>Painel de ROAS ao vivo</li></ul></div>
+<div><span class="ar sy" data-sym></span><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#D9BF98" stroke-width="2"><rect x="4" y="18" width="40" height="25" rx="3"/><path d="M4 18l4-10 36-4 1 7z"/><path d="M15 7l-3 10M26 5.8l-3 11M37 4.6l-3 11"/></svg><span class="tag">Seta 4</span><h3>Audiovisual</h3><p class="sm">Roteiro, captação e edição orientados à jornada de compra.</p><ul><li>Reels e campanhas</li><li>Vídeo institucional</li><li>Cobertura de eventos</li></ul></div>
+</div>
+<div class="met rv">
+<div><span class="num">01</span><h3 class="mt2">Diagnóstico</h3><p class="sm" style="margin-top:8px">Entender antes de agir. Mercado, concorrência, metas reais.</p></div>
+<div><span class="num">02</span><h3 class="mt2">Estratégia</h3><p class="sm" style="margin-top:8px">Toda semana tem direção. Plano editorial e de mídia por objetivo.</p></div>
+<div><span class="num">03</span><h3 class="mt2">Execução</h3><p class="sm" style="margin-top:8px">Consistência vira autoridade. Captação, design e publicação na cadência.</p></div>
+<div><span class="num">04</span><h3 class="mt2">Análise</h3><p class="sm" style="margin-top:8px">O que é medido, melhora. Revisão semanal e ajuste de rota.</p></div>
+</div></div></section>
+
+<!-- ============ PARTE II ============ -->
+<section class="part" id="p2" data-t="Parte II"><span class="sy" data-sym="hero"></span><div class="wrap">
+<div class="pn">02</div><h2 style="margin-top:10px"><b>Identidade</b> visual.</h2>
+<p class="lead">As regras que mantêm a marca reconhecível em qualquer tela, papel ou parede.</p>
+<ol><li><span>10</span>Logotipo e símbolo</li><li><span>11</span>Construção</li><li><span>12</span>Área de proteção e redução</li><li><span>13</span>Assinaturas</li><li><span>14</span>Fundos e usos incorretos</li><li><span>15</span>Cores</li><li><span>16</span>Tipografia</li><li><span>17</span>Grafismo e ícones</li><li><span>18</span>Fotografia</li><li><span>19</span>Movimento</li></ol></div></section>
+
+<section id="logo" class="light" data-t="Logotipo"><div class="wrap split">
+<div class="rv" style="background:var(--paper2);border-radius:28px;aspect-ratio:1.1;display:flex;align-items:center;justify-content:center"><span class="sy" data-sym="light" style="width:60%"></span></div>
+<div class="rv"><div class="ey">10 · Logotipo e símbolo</div><h2>Quatro setas,<br><b>uma direção.</b></h2>
+<p class="lead">O símbolo "Avanço" é compartilhado por todo o grupo Gabriel Moraes. São quatro setas idênticas, sobrepostas e sempre apontando para a direita: progresso contínuo, passo a passo.</p>
+<p class="lead" style="font-size:16px">Na GM mkt, as setas são de <b>bronze líquido</b>. O brilho percorre uma seta de cada vez, como luz correndo em metal: a marca em movimento, mesmo parada. Do champanhe ao bronze antigo, cada seta é um pilar: estratégia, conteúdo, tráfego e audiovisual.</p>
+<p class="lead" style="font-size:16px"><b>"GM"</b> em Sora Semibold é a assinatura de Gabriel Moraes. <b>"mkt"</b> em Sora Light, em bronze, diz o que a marca faz.</p></div>
+</div></section>
+
+<section id="construcao" data-t="Construção"><div class="wrap">
+<div class="rv"><div class="ey">11 · Construção</div><h2>Desenhado <b>na grade.</b></h2></div>
+<div class="split mt rv" style="align-items:start">
+<div class="cons"><svg class="grid" viewBox="0 0 500 400" preserveAspectRatio="none"><g stroke="rgba(217,191,152,.08)" stroke-width="1"><path d="M0 50H500M0 100H500M0 150H500M0 200H500M0 250H500M0 300H500M0 350H500M50 0V400M100 0V400M150 0V400M200 0V400M250 0V400M300 0V400M350 0V400M400 0V400M450 0V400"/></g></svg>
+<svg viewBox="-100 -92 204 184" style="width:78%;position:relative"><g id="consSym"></g>
+<g fill="none" stroke="#D9BF98" stroke-width=".6" stroke-dasharray="2 2" opacity=".85"><path d="M-90 -62H96M-90 62H96M-90 0H96"/><path d="M-72 -78V78M-42 -78V78M-12 -78V78M18 -78V78M70 -78V78"/></g>
+<g font-family="JetBrains Mono" font-size="5.5" fill="#D9BF98"><text x="-72" y="-82" text-anchor="middle">0</text><text x="-42" y="-82" text-anchor="middle">30</text><text x="-12" y="-82" text-anchor="middle">60</text><text x="18" y="-82" text-anchor="middle">90</text><text x="70" y="-82" text-anchor="middle">142</text><text x="-99" y="-60">−62</text><text x="-99" y="2">0</text><text x="-99" y="64">62</text></g>
+<path d="M-72 84 L-42 84" stroke="#D9BF98" stroke-width=".8"/><text x="-57" y="91" font-family="JetBrains Mono" font-size="5" fill="#D9BF98" text-anchor="middle">passo 30</text></svg></div>
+<ul class="spec">
+<li><span>Seta</span><b>traço 26 · ponta em ângulo reto</b></li>
+<li><span>Passo entre setas</span><b>30 unidades (constante)</b></li>
+<li><span>Altura da seta</span><b>124 + espessura do traço</b></li>
+<li><span>Caixa do símbolo</span><b>172 × 144 (1,19 : 1)</b></li>
+<li><span>Sobreposição</span><b>modo tela no escuro · multiplicar no claro</b></li>
+<li><span>Símbolo × nome</span><b>símbolo ≈ 1,1 × altura do "GM"</b></li>
+<li><span>Espaço símbolo → nome</span><b>0,2 × largura do símbolo</b></li>
+<li><span>"GM"</span><b>Sora 600 · espaçamento −4,5%</b></li>
+<li><span>"mkt"</span><b>Sora 300 · degradê bronze</b></li>
+</ul></div></div></section>
+
+<section id="protecao" class="light" data-t="Proteção"><div class="wrap">
+<div class="rv"><div class="ey">12 · Área de proteção e redução</div><h2>Espaço para <b>respirar.</b></h2>
+<p class="lead">Nada entra na área de proteção: texto, borda ou outro logo. A medida é <b>x = altura do "G"</b> de GM, em todos os lados.</p></div>
+<div class="split mt rv">
+<div class="prot"><div class="zone"><div class="lk" style="gap:18px"><span class="sy" data-sym="light" style="width:86px"></span><span class="wm dk" style="font-size:74px">GM<i>mkt</i></span></div>
+<span class="x" style="left:16px;top:50%;transform:translateY(-50%)">x</span><span class="x" style="right:16px;top:50%;transform:translateY(-50%)">x</span><span class="x" style="top:12px;left:50%">x</span><span class="x" style="bottom:12px;left:50%">x</span></div></div>
+<div><span class="tag">Tamanho mínimo</span>
+<div class="mins mt2">
+<div><div class="lk" style="gap:10px"><span class="sy" data-sym="light" style="width:46px"></span><span class="wm dk" style="font-size:38px">GM<i>mkt</i></span></div><span class="sm mono" style="font-size:11px">Ideal: 160 px · 40 mm</span></div>
+<div><div class="lk" style="gap:6px"><span class="sy" data-sym="light" style="width:24px"></span><span class="wm dk" style="font-size:20px">GM<i>mkt</i></span></div><span class="sm mono" style="font-size:11px">Mínimo: 80 px · 20 mm</span></div>
+<div><span class="sy" data-sym="light" style="width:24px"></span><span class="sm mono" style="font-size:11px">Símbolo: 16 px · 6 mm</span></div></div>
+<p class="sm mt2">Abaixo do mínimo, use só o símbolo. Em favicon, bordado e gravação pequena, use a versão de uma cor.</p></div>
+</div></div></section>
+
+<section id="assinaturas" data-t="Assinaturas"><div class="wrap">
+<div class="rv"><div class="ey">13 · Assinaturas</div><h2>Um nome,<br><b>seis formas</b> de assinar.</h2></div>
+<div class="sig mt rv"><ul id="sigl">
+<li class="on" data-i="0"><span class="n">01</span><div><b>Principal</b><small>Horizontal, sobre o Preto GM</small></div></li>
+<li data-i="1"><span class="n">02</span><div><b>Fundo claro</b><small>Bronze escuro sobre o Papel</small></div></li>
+<li data-i="2"><span class="n">03</span><div><b>Vertical</b><small>Capas, perfis e espaços quadrados</small></div></li>
+<li data-i="3"><span class="n">04</span><div><b>Símbolo</b><small>Avatar, ícone e marca d'água</small></div></li>
+<li data-i="4"><span class="n">05</span><div><b>Uma cor</b><small>Gravação, carimbo, bordado</small></div></li>
+<li data-i="5"><span class="n">06</span><div><b>Com o grupo</b><small>Endosso "por Gabriel Moraes"</small></div></li></ul>
+<div class="stage" id="stage" style="background:var(--gr)">
+<div class="on" data-bg="#151A20"><div class="lk" style="gap:30px"><span class="sy" data-sym style="width:150px"></span><span class="wm" style="font-size:132px">GM<i>mkt</i></span></div><span class="cap">Principal · horizontal</span></div>
+<div data-bg="#F3EFE8" style="color:var(--ink)"><div class="lk" style="gap:30px"><span class="sy" data-sym="light" style="width:150px"></span><span class="wm dk" style="font-size:132px">GM<i>mkt</i></span></div><span class="cap">Fundo claro</span></div>
+<div data-bg="#0D1114" style="flex-direction:column;gap:26px"><span class="sy" data-sym style="width:170px"></span><span class="wm" style="font-size:96px">GM<i>mkt</i></span><span class="cap">Vertical</span></div>
+<div data-bg="#1D232B"><div style="width:240px;height:240px;border-radius:60px;background:#0D1114;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px rgba(217,191,152,.25),0 40px 80px -20px #000"><span class="sy" data-sym style="width:140px"></span></div><span class="cap">Símbolo · ícone</span></div>
+<div data-bg="#BC996C" style="color:#0D1114"><div class="lk" style="gap:30px"><span class="sy" data-sym="mono" style="width:150px"></span><span class="wm" style="font-size:132px;color:#0D1114">GM<span style="font-weight:300">mkt</span></span></div><span class="cap">Uma cor · preto</span></div>
+<div data-bg="#0D1114" style="flex-direction:column;gap:24px"><div class="lk" style="gap:26px"><span class="sy" data-sym style="width:120px"></span><span class="wm" style="font-size:104px">GM<i>mkt</i></span></div><div style="display:flex;align-items:center;gap:14px;font:500 13px 'JetBrains Mono';letter-spacing:.3em;color:#9A948B"><span style="width:40px;height:1px;background:#5E482D"></span>POR GABRIEL MORAES<span style="width:40px;height:1px;background:#5E482D"></span></div><span class="cap">Endosso do grupo</span></div>
+</div></div></div></section>
+
+<section id="fundos" class="light" data-t="Fundos"><div class="wrap">
+<div class="rv"><div class="ey">14 · Fundos e usos incorretos</div><h2>Onde ela <b>brilha.</b><br>E o que <em>não pode.</em></h2></div>
+<div class="bgs mt rv">
+<div style="background:#0D1114"><span class="sy" data-sym style="width:42%"></span><p class="ok">✓ Preto GM</p></div>
+<div style="background:#F3EFE8;border:1px solid var(--lineL)"><span class="sy" data-sym="light" style="width:42%"></span><p class="ok">✓ Papel</p></div>
+<div style="background:linear-gradient(160deg,#3b3026,#0D1114 70%)"><span class="sy" data-sym style="width:42%"></span><p class="ok">✓ Foto escura</p></div>
+<div style="background:#BC996C"><span class="sy" data-sym="mono" style="width:42%"></span><p class="ok" style="color:#0D1114">✓ Bronze · versão preta</p></div>
+</div>
+<div class="wrong mt rv">
+<div><span class="sy" data-sym="light" style="width:44%;transform:scaleX(1.5)"></span><p>Distorcer ou achatar</p></div>
+<div><span class="sy" data-sym="light" style="width:44%;transform:rotate(180deg)"></span><p>Girar ou inverter a direção</p></div>
+<div><span class="sy" data-sym="tec" style="width:44%"></span><p>Usar as cores da GM tec</p></div>
+<div style="background:#C9A574"><span class="sy" data-sym style="width:44%"></span><p>Bronze sobre bronze</p></div>
+<div><span class="sy" data-sym="light" style="width:44%;filter:drop-shadow(6px 8px 4px rgba(0,0,0,.6))"></span><p>Sombra, contorno ou brilho extra</p></div>
+<div><div class="lk" style="gap:10px"><span class="sy" data-sym="light" style="width:50px"></span><span style="font:700 italic 40px Georgia,serif;color:#0D1114">GMmkt</span></div><p>Trocar a fonte</p></div>
+<div><div class="lk" style="gap:10px;flex-direction:row-reverse"><span class="sy" data-sym="light" style="width:50px"></span><span class="wm dk" style="font-size:40px">GM<i>mkt</i></span></div><p>Mudar a ordem dos elementos</p></div>
+<div style="background:linear-gradient(120deg,#e9d6b8,#7d8f9e,#efe2c9)"><span class="sy" data-sym="light" style="width:44%"></span><p>Fundo poluído ou sem contraste</p></div>
+</div></div></section>
+
+<section id="cores" data-t="Cores"><div class="wrap">
+<div class="rv"><div class="ey">15 · Cores</div><h2><b>Bronze</b> <em>líquido.</em></h2>
+<p class="lead">Quatro tons de bronze metálico, do champanhe ao bronze antigo, sempre em degradê do claro para o escuro, como luz batendo em metal. Clique em qualquer cor para copiar o código.</p></div>
+<div class="sw mt rv">
+<div data-c="#F2DDB8" style="background:linear-gradient(135deg,#F2DDB8,#BC996C 50%,#8C6C44)"><h4>Champanhe</h4><p>HEX #F2DDB8 → #8C6C44<br>RGB 242 221 184<br>CMYK 4 12 28 0<br>Pantone 7506 C*<br>Seta 1 · brilhos</p></div>
+<div data-c="#E8CFA6" style="background:linear-gradient(135deg,#E8CFA6,#A4825A 50%,#7E6040)"><h4>Bronze claro</h4><p>HEX #E8CFA6 → #7E6040<br>RGB 232 207 166<br>CMYK 8 17 37 0<br>Pantone 7501 C*<br>Seta 2 · destaques</p></div>
+<div data-c="#BC996C" style="background:linear-gradient(135deg,#DDC195,#8C6C44 50%,#71553A);color:#F3EFE8"><h4>Bronze GM</h4><p>HEX #BC996C · cor-mãe<br>RGB 188 153 108<br>CMYK 25 37 62 6<br>Pantone 7503 C*<br>Seta 3 · títulos</p></div>
+<div data-c="#8C6C44" style="background:linear-gradient(135deg,#D3B486,#7A5D3A 50%,#654B33);color:#F3EFE8"><h4>Bronze antigo</h4><p>HEX #8C6C44 → #654B33<br>RGB 140 108 68<br>CMYK 36 49 79 26<br>Pantone 7504 C*<br>Seta 4 · texto no claro</p></div></div>
+<div class="base mt2 rv">
+<div data-c="#0D1114" style="background:#0D1114"><h4>Preto GM</h4><p>#0D1114 · RGB 13 17 20<br>CMYK 75 65 60 85<br>Fundos</p></div>
+<div data-c="#1D232B" style="background:#1D232B"><h4>Grafite</h4><p>#1D232B · RGB 29 35 43<br>CMYK 78 66 52 60<br>Cartões e camadas</p></div>
+<div data-c="#9A948B" style="background:#9A948B;color:#0D1114"><h4>Cinza quente</h4><p>#9A948B · RGB 154 148 139<br>CMYK 40 36 42 4<br>Texto secundário</p></div>
+<div data-c="#F3EFE8" style="background:#F3EFE8;color:#0D1114"><h4>Papel</h4><p>#F3EFE8 · RGB 243 239 232<br>CMYK 3 4 8 0<br>Fundos claros</p></div>
+<div data-c="#FFFFFF" style="background:#fff;color:#0D1114"><h4>Branco</h4><p>#FFFFFF<br>CMYK 0 0 0 0<br>Respiro</p></div></div>
+<p class="sm mt2 rv">* Pantone aproximado: confirmar em prova de cor com a gráfica. Para efeito metálico real, usar Pantone 10122 C (bronze metálico) ou hot stamping bronze.</p>
+<div class="mt rv"><span class="tag">Proporção</span><div class="rule mt2"><div style="flex:60;background:#0D1114;border:1px solid var(--line)"></div><div style="flex:25;background:#F3EFE8"></div><div style="flex:15;background:var(--metal);background-size:200% 100%;animation:flow 6s linear infinite"></div></div>
+<div style="display:flex;font:500 12px 'JetBrains Mono';color:var(--mut);margin-top:12px;letter-spacing:.1em"><span style="flex:60">60% PRETO GM</span><span style="flex:25">25% PAPEL</span><span style="flex:15">15% BRONZE</span></div>
+<p class="sm mt2">O bronze é joia, não parede: destaca o que importa. O ciano é exclusivo da GM tec e não entra na GM mkt.</p></div>
+<div class="mt rv"><span class="tag">Contraste e acessibilidade</span>
+<div class="ctr mt2">
+<div style="background:#0D1114;border:1px solid var(--line)"><b style="color:#BC996C">Aa</b><p style="color:#BC996C">BRONZE / PRETO · 7,4:1 · AAA</p></div>
+<div style="background:#0D1114;border:1px solid var(--line)"><b style="color:#F3EFE8">Aa</b><p style="color:#F3EFE8">PAPEL / PRETO · 17:1 · AAA</p></div>
+<div style="background:#F3EFE8"><b style="color:#6E5233">Aa</b><p style="color:#6E5233">#6E5233 / PAPEL · 6,6:1 · AA</p></div>
+<div style="background:#F3EFE8"><b style="color:#BC996C">Aa</b><p style="color:#8C6C44">BRONZE / PAPEL · 2,3:1 · SÓ DECORATIVO</p></div>
+</div></div>
+</div></section>
+
+<section id="tipografia" class="light" data-t="Tipografia"><div class="wrap">
+<div class="rv"><div class="ey">16 · Tipografia</div><h2>A mesma voz<br><b>do grupo.</b></h2>
+<p class="lead">Sora para a marca e os títulos, em pesos leves e firmes. Inter para ler. JetBrains Mono para números, datas e etiquetas: os dados que provam o resultado. Todas gratuitas no Google Fonts.</p></div>
+<div class="ty mt rv">
+<div><span class="mono" style="font-size:12px;letter-spacing:.2em;color:#8C6C44">MARCA E TÍTULOS</span><div class="aa sora" style="font-weight:300">A<b style="font-weight:600">a</b></div><h4>Sora</h4><p>Light 300 e Semibold 600. O contraste entre os dois pesos na mesma frase é a assinatura visual do grupo.</p></div>
+<div><span class="mono" style="font-size:12px;letter-spacing:.2em;color:#8C6C44">TEXTO</span><div class="aa" style="font-family:Inter;font-weight:500">Aa</div><h4>Inter</h4><p>Regular 400 e Medium 500. Legendas, propostas, relatórios e interface.</p></div>
+<div style="background:#0D1114;color:#F3EFE8;border:0"><span class="mono" style="font-size:12px;letter-spacing:.2em;color:#D9BF98">DADOS</span><div class="aa mono" style="font-weight:500">Aa</div><h4 style="color:#fff">JetBrains Mono</h4><p style="color:#9A948B">ROAS 6,4× · CPL R$ 4,20 · +38% em vendas</p></div></div>
+<ul class="hier mt rv">
+<li><span class="k">Display</span><span class="sora" style="font-size:60px;font-weight:300;letter-spacing:-.05em;line-height:1">Curtida não paga <b style="font-weight:600">boleto.</b></span><span class="s">Sora 300 + 600<br>64–140 px · −5%</span></li>
+<li><span class="k">Título</span><span class="sora" style="font-size:38px;font-weight:600;letter-spacing:-.035em">Marketing que avança</span><span class="s">Sora 600<br>32–48 px · −3,5%</span></li>
+<li><span class="k">Subtítulo</span><span class="sora" style="font-size:24px;font-weight:400;letter-spacing:-.02em">Estratégia, conteúdo, tráfego e audiovisual</span><span class="s">Sora 400<br>20–28 px · −2%</span></li>
+<li><span class="k">Texto</span><span style="font-size:17px;line-height:1.6;color:#3a3630">Cada conteúdo tem objetivo e intenção. Medimos o que importa para o negócio e ajustamos a rota toda semana.</span><span class="s">Inter 400<br>15–18 px · entrelinha 1,6</span></li>
+<li><span class="k">Etiqueta</span><span class="mono" style="font-size:12px;letter-spacing:.24em;color:#8C6C44">03 · TRÁFEGO PAGO</span><span class="s">JetBrains Mono 500<br>11–13 px · +24% · caixa alta</span></li>
+</ul>
+<p class="sm mt2 rv">Títulos em caixa normal, nunca tudo em maiúsculas. Destaque com peso (300 → 600), não com cor. Alinhamento à esquerda. Fonte de reserva: Helvetica ou Arial.</p>
+</div></section>
+
+<section id="grafismo" data-t="Grafismo"><span class="giant sy" data-sym="hero"></span><div class="wrap">
+<div class="gtxt rv"><div><div class="ey">17 · Grafismo e ícones</div><h2 style="font-size:52px"><b>Setas</b> gigantes.</h2>
+<p class="lead" style="font-size:16px">Ampliado e cortado pela borda, o símbolo vira grafismo: atravessa fotos, divide telas e aponta para o que importa. Sempre para a direita, sempre em frente.</p></div></div>
+<div class="gr4 rv">
+<div style="background:#0D1114"><span class="sy" data-sym style="position:absolute;width:170%;left:-60%;top:6%"></span><p>Corte lateral</p></div>
+<div style="background:linear-gradient(160deg,#4b3b2b,#0D1114)"><span class="sy" data-sym style="position:absolute;width:60%;right:-14%;bottom:-6%"></span><p>Canto sobre foto</p></div>
+<div style="background:#F3EFE8"><div id="patL" style="position:absolute;inset:18px 18px 46px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-content:center"></div><p style="color:#0D1114">Padrão · papelaria</p></div>
+<div style="background:#0D1114"><svg viewBox="0 0 200 200" style="position:absolute;inset:0;width:100%;height:100%"><g fill="none" stroke="#BC996C" stroke-width="1" opacity=".5"><path d="M-20 30 L40 100 L-20 170M20 30 L80 100 L20 170M60 30 L120 100 L60 170M100 30 L160 100 L100 170"/></g><path d="M140 30 L200 100 L140 170" fill="none" stroke="#D9BF98" stroke-width="2"/></svg><p>Linha fina · editorial</p></div>
+</div>
+<div class="mt rv"><span class="tag">Ícones · traço 2 px, pontas arredondadas, bronze claro</span>
+<div class="icons mt2" id="icons"></div></div>
+</div></section>
+
+<section id="fotografia" data-t="Fotografia"><div class="wrap">
+<div class="rv"><div class="ey">18 · Fotografia e direção de arte</div><h2>Luz de <b>cinema,</b><br>verdade de <em>bastidor.</em></h2>
+<p class="lead">Imagens com contraste, sombra e um ponto de luz quente. Pessoas reais trabalhando, produto com textura, bastidor de gravação. Nada de banco de imagem genérico.</p></div>
+<div class="ph mt rv">
+<div style="background:radial-gradient(circle at 70% 30%,#c9a574 0,#5e482d 30%,#0d1114 70%)"><h4>Luz quente lateral</h4><p>Uma fonte principal, sombra presente. Temperatura de 3200 a 4000 K.</p></div>
+<div style="background:linear-gradient(200deg,#2b2620,#0d1114 60%)"><svg viewBox="0 0 100 100" style="position:absolute;left:25%;top:18%;width:50%;opacity:.5"><rect x="10" y="30" width="80" height="50" rx="6" fill="none" stroke="#D9BF98"/><circle cx="50" cy="55" r="15" fill="none" stroke="#D9BF98"/></svg><h4>Bastidor e processo</h4><p>Câmera, roteiro, reunião. Mostrar como o trabalho é feito gera confiança.</p></div>
+<div style="background:radial-gradient(circle at 40% 40%,#8c6c44 0,#3a2c1e 35%,#0d1114 75%)"><h4>Produto em close</h4><p>Textura, vapor, tecido, detalhe. O produto do cliente como herói.</p></div>
+</div>
+<div class="g2 mt rv">
+<div class="box"><span class="tag">Fazer</span><ul class="sm" style="list-style:none;margin-top:12px;line-height:2.1"><li>✓ Contraste alto e pretos profundos</li><li>✓ Tons quentes, puxados para o bronze</li><li>✓ Espaço negativo para texto no enquadramento</li><li>✓ Grão leve, cara de câmera de cinema</li><li>✓ Vertical 9:16 pensado desde a captação</li></ul></div>
+<div class="box"><span class="tag" style="color:#d9534f">Evitar</span><ul class="sm" style="list-style:none;margin-top:12px;line-height:2.1"><li>✕ Banco de imagem com sorriso forçado</li><li>✕ Filtros frios, azulados ou saturados</li><li>✕ Luz chapada de flash</li><li>✕ Fundo branco estourado e sem textura</li><li>✕ Montagens com muitas fotos e elementos</li></ul></div>
+</div></div></section>
+
+<section id="movimento" data-t="Movimento"><div class="wrap">
+<div class="rv"><div class="ey">19 · Movimento</div><h2>A marca <b>se mexe</b><br>sempre para <em>frente.</em></h2>
+<p class="lead">Todo movimento da GM mkt vai da esquerda para a direita, com aceleração suave e pouso firme, como uma câmera fazendo travelling.</p></div>
+<div class="mo mt rv">
+<div><div class="st"><svg viewBox="-84 -72 172 144" class="a1" style="width:46%" id="moSym"></svg></div><div class="tx"><h3>Entrada em sequência</h3><p>As setas entram uma a uma, pela esquerda, com 120 ms de intervalo.</p><code>cubic-bezier(.2,.8,.2,1) · 700 ms</code></div></div>
+<div><div class="st"><span class="sy" data-sym style="width:46%"></span></div><div class="tx"><h3>Brilho líquido</h3><p>Um reflexo percorre cada seta em loop lento. Para vinhetas, telas de espera e fundo de site.</p><code>loop 4,5 s · defasagem 350 ms por seta</code></div></div>
+<div><div class="st"><svg class="clap" viewBox="0 0 120 100"><g class="top"><path d="M6 40 L112 22 L108 6 L2 24Z" fill="#1D232B" stroke="#D9BF98" stroke-width="2"/><path d="M22 21l10 16M46 17l10 16M70 13l10 16M94 9l10 16" stroke="#BC996C" stroke-width="5"/></g><rect x="6" y="42" width="106" height="52" rx="3" fill="#1D232B" stroke="#D9BF98" stroke-width="2"/><text x="16" y="66" font-family="JetBrains Mono" font-size="9" fill="#D9BF98">CENA 01 · TAKE 1</text><text x="16" y="84" font-family="Sora" font-weight="600" font-size="13" fill="#F3EFE8">GM<tspan font-weight="300" fill="#BC996C">mkt</tspan></text></svg></div><div class="tx"><h3>Claquete · "gravando!"</h3><p>Abertura de vídeos e transições de bastidor. Som seco de claquete, e as setas entram no corte.</p><code>1.. 2.. 3... → clap → logo · 1,8 s</code></div></div>
+</div></div></section>
+
+<!-- ============ PARTE III ============ -->
+<section class="part" id="p3" data-t="Parte III"><span class="sy" data-sym="hero"></span><div class="wrap">
+<div class="pn">03</div><h2 style="margin-top:10px"><b>Aplicações.</b></h2>
+<p class="lead">A marca no dia a dia: redes, anúncios, documentos, papelaria e equipe.</p>
+<ol><li><span>20</span>Redes sociais</li><li><span>21</span>Anúncios</li><li><span>22</span>Documentos e apresentações</li><li><span>23</span>Papelaria</li><li><span>24</span>Equipe e brindes</li><li><span>25</span>Checklist</li></ol></div></section>
+
+<section id="redes" data-t="Redes sociais"><div class="wrap">
+<div class="rv"><div class="ey">20 · Redes sociais</div><h2>O feed como<br><b>vitrine</b> <em>do método.</em></h2></div>
+<div class="split mt rv" style="align-items:start;grid-template-columns:auto 1fr;gap:50px">
+<div class="phone"><div class="scr">
+<div style="display:flex;align-items:center;gap:14px"><div style="width:66px;height:66px;border-radius:50%;background:#0D1114;box-shadow:0 0 0 2px #BC996C;display:flex;align-items:center;justify-content:center;flex:none"><span class="sy" data-sym style="width:38px"></span></div>
+<div style="display:flex;gap:14px;font:600 13px Inter;text-align:center"><span>486<br><small style="font-weight:400;color:#9A948B">posts</small></span><span>12,4 mil<br><small style="font-weight:400;color:#9A948B">seguidores</small></span><span>310<br><small style="font-weight:400;color:#9A948B">seguindo</small></span></div></div>
+<p style="font:600 13px Inter;margin-top:12px">GM mkt</p><p style="font:400 12px/1.45 Inter;color:#C9C2B7;margin-top:2px">Marketing que avança ›<br>Estratégia · Conteúdo · Tráfego · Audiovisual<br>Curtida não paga boleto.</p>
+<div style="display:flex;gap:12px;margin:14px 0" id="hl"></div>
+<div class="feed" id="feedS" style="margin:0 -16px"></div></div></div>
+<div><span class="tag">Pilares de conteúdo</span>
+<div class="g2 mt2">
+<div class="box"><h3>Prova · 30%</h3><p class="sm" style="margin-top:6px">Cases com número: antes e depois, ROAS, faturamento. Carrossel e Reels.</p></div>
+<div class="box"><h3>Bastidor · 25%</h3><p class="sm" style="margin-top:6px">Gravações, reuniões, o "1.. 2.. 3... gravando!". Humaniza e mostra o processo.</p></div>
+<div class="box"><h3>Método · 25%</h3><p class="sm" style="margin-top:6px">Ensinar o porquê: funil, criativo, tráfego. Gera autoridade e salvamentos.</p></div>
+<div class="box"><h3>Oferta · 20%</h3><p class="sm" style="margin-top:6px">Chamada direta para diagnóstico, vagas do mês, condições. Sempre com CTA claro.</p></div></div>
+<div class="g2 mt2">
+<div class="box"><span class="tag">Grade do feed</span><p class="sm" style="margin-top:8px">Alternar escuro e claro em xadrez. Um post bronze (frase de impacto) a cada nove. Formato 4:5 (1080 × 1350).</p></div>
+<div class="box"><span class="tag">Legendas</span><p class="sm" style="margin-top:8px">Primeira linha é gancho. Até 5 parágrafos curtos, CTA no fim. Até 5 hashtags, sempre no final.</p></div></div>
+</div></div>
+<div class="g3 mt rv" style="align-items:start">
+<div><span class="tag">Post · frase</span><div class="ad mt2" style="background:linear-gradient(150deg,#1D232B,#0D1114);aspect-ratio:4/5"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#D9BF98">MÉTODO · 01</span><h4 style="font:300 38px/1.05 Sora;letter-spacing:-.04em">Curtida não paga <b style="font-weight:600">boleto.</b><br><span class="em">Venda paga.</span></h4><div class="lk" style="gap:8px"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:22px">GM<i>mkt</i></span></div></div></div>
+<div><span class="tag">Carrossel · case</span><div class="ad mt2" style="background:#F3EFE8;color:#0D1114;aspect-ratio:4/5"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#8C6C44">CASE · MODA · 90 DIAS</span><div><div style="font:200 96px/1 Sora;letter-spacing:-.06em">+38<span style="font-size:48px">%</span></div><p style="font:400 16px Inter;color:#6B655C;margin-top:8px">em vendas atribuídas com remarketing e criativo novo.</p></div><div style="display:flex;justify-content:space-between;align-items:center"><span class="sy" data-sym="light" style="width:30px"></span><span class="mono" style="font-size:11px;color:#8C6C44">ARRASTE ›</span></div></div></div>
+<div><span class="tag">Stories · chamada</span><div class="ad mt2" style="background:radial-gradient(circle at 50% 30%,#3b3026,#0D1114 70%);aspect-ratio:9/16;max-height:560px;margin-left:auto;margin-right:auto;text-align:center;align-items:center"><span class="rec">REC</span><div><span class="sy" data-sym style="width:90px;margin:0 auto 24px"></span><h4 style="font:300 34px/1.1 Sora;letter-spacing:-.03em">1.. 2.. 3...<br><b style="font-weight:600">gravando!</b></h4><p style="font-size:14px;color:#C9C2B7;margin-top:12px">Vagas do mês abertas<br>para diagnóstico.</p></div><div style="background:#D9BF98;color:#0D1114;padding:12px 22px;border-radius:99px;font:600 14px Inter">Quero meu diagnóstico</div></div></div>
+</div></div></section>
+
+<section id="anuncios" class="light" data-t="Anúncios"><div class="wrap">
+<div class="rv"><div class="ey">21 · Anúncios</div><h2>Parar o dedo<br><b>em três segundos.</b></h2>
+<p class="lead">Anúncio da própria GM mkt: gancho provocativo, prova com número, CTA direto. Logo pequeno no canto, nunca no centro.</p></div>
+<div class="g3 mt rv">
+<div class="ad" style="background:#0D1114;color:#F3EFE8"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#D9BF98">GANCHO</span><h4 style="font:300 34px/1.08 Sora;letter-spacing:-.035em">Cansado de pagar agência <b style="font-weight:600">e não ver venda?</b></h4><div style="display:flex;justify-content:space-between;align-items:center"><span style="background:#D9BF98;color:#0D1114;padding:10px 18px;border-radius:99px;font:600 13px Inter">Falar com o Gabriel</span><span class="sy" data-sym style="width:30px"></span></div></div>
+<div class="ad" style="background:linear-gradient(150deg,#F2DDB8,#BC996C 55%,#8C6C44);color:#0D1114"><span class="mono" style="font-size:10px;letter-spacing:.2em">PROVA</span><div><div style="font:200 110px/1 Sora;letter-spacing:-.06em">9,4×</div><p style="font:500 16px Inter;margin-top:6px">de retorno em remarketing para e-commerce de moda.</p></div><div style="display:flex;justify-content:space-between;align-items:center"><span class="wm" style="font-size:22px;color:#0D1114">GM<span style="font-weight:300">mkt</span></span><span class="sy" data-sym="mono" style="width:30px"></span></div></div>
+<div class="ad" style="background:#fff;border:1px solid var(--lineL);color:#0D1114"><span class="mono" style="font-size:10px;letter-spacing:.2em;color:#8C6C44">OFERTA</span><h4 style="font:300 34px/1.08 Sora;letter-spacing:-.035em">Diagnóstico de marketing <b style="font-weight:600">gratuito</b> em 2 minutos.</h4><div style="display:flex;justify-content:space-between;align-items:center"><span style="background:#0D1114;color:#F3EFE8;padding:10px 18px;border-radius:99px;font:600 13px Inter">Começar agora ›</span><span class="sy" data-sym="light" style="width:30px"></span></div></div>
+</div>
+<div class="g4 mt2 rv">
+<div class="box"><span class="tag">0–3 s</span><p class="sm" style="margin-top:6px">Gancho falado ou escrito. Frase curta, provocação ou número.</p></div>
+<div class="box"><span class="tag">3–10 s</span><p class="sm" style="margin-top:6px">O problema do cliente, com as palavras dele.</p></div>
+<div class="box"><span class="tag">10–20 s</span><p class="sm" style="margin-top:6px">Prova: case, painel, número real.</p></div>
+<div class="box"><span class="tag">Final</span><p class="sm" style="margin-top:6px">CTA único e assinatura com as setas entrando.</p></div></div>
+</div></section>
+
+<section id="documentos" data-t="Documentos"><div class="wrap">
+<div class="rv"><div class="ey">22 · Documentos e apresentações</div><h2>Proposta que já<br><b>parece resultado.</b></h2></div>
+<div class="g2 mt rv">
+<div class="slide" style="background:radial-gradient(500px 300px at 85% 50%,rgba(188,153,108,.22),transparent 70%),#0D1114;border:1px solid var(--line)"><div class="lk" style="gap:10px"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:20px">GM<i>mkt</i></span></div><div style="position:relative;z-index:2"><span class="mono" style="font-size:11px;letter-spacing:.2em;color:#D9BF98">PROPOSTA · DEZEMBRO 2026</span><h4 style="font:300 40px/1.05 Sora;letter-spacing:-.04em;margin-top:10px">Plano de marketing<br><b style="font-weight:600">2027</b> <span class="em">· tráfego + conteúdo</span></h4></div><span class="sy" data-sym style="position:absolute;right:-80px;top:-30px;width:240px;opacity:.3"></span></div>
+<div class="slide" style="background:#F3EFE8;color:#0D1114"><div style="display:flex;justify-content:space-between"><span class="mono" style="font-size:11px;letter-spacing:.2em;color:#8C6C44">03 · RESULTADOS DO MÊS</span><span class="sy" data-sym="light" style="width:26px"></span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+<div><div style="font:200 48px/1 Sora;letter-spacing:-.05em">R$ 84k</div><p class="mono" style="font-size:10px;color:#6B655C;margin-top:6px">FATURAMENTO ATRIBUÍDO</p></div>
+<div><div style="font:200 48px/1 Sora;letter-spacing:-.05em">6,4×</div><p class="mono" style="font-size:10px;color:#6B655C;margin-top:6px">ROAS</p></div>
+<div><div style="font:200 48px/1 Sora;letter-spacing:-.05em">R$ 4,20</div><p class="mono" style="font-size:10px;color:#6B655C;margin-top:6px">CUSTO POR LEAD</p></div></div>
+<svg viewBox="0 0 400 60" style="width:100%"><path d="M0 50 C60 46 90 40 140 34 S240 20 290 16 S360 6 400 4 V60 H0Z" fill="rgba(188,153,108,.18)"/><path d="M0 50 C60 46 90 40 140 34 S240 20 290 16 S360 6 400 4" fill="none" stroke="#8C6C44" stroke-width="2.5"/></svg></div>
+</div>
+<p class="sm mt2 rv">Números do relatório são ilustrativos.</p>
+<div class="g3 mt2 rv">
+<div class="box"><span class="tag">Propostas</span><p class="sm" style="margin-top:6px">Capa escura, miolo claro. Inter no texto corrido, Sora nos títulos. Número grande para valores.</p></div>
+<div class="box"><span class="tag">Relatórios</span><p class="sm" style="margin-top:6px">Primeiro o resultado em faturamento, depois o detalhe. Sempre um "próximo passo" no fim.</p></div>
+<div class="box"><span class="tag">Slides</span><p class="sm" style="margin-top:6px">Uma ideia por slide. No máximo 20 palavras. Logo pequeno no canto superior.</p></div></div>
+</div></section>
+
+<section id="papelaria" class="light" data-t="Papelaria"><div class="wrap">
+<div class="rv"><div class="ey">23 · Papelaria</div><h2>No papel, <b>com peso.</b></h2></div>
+<div class="apps mt rv">
+<div class="app" style="grid-column:span 4;grid-row:span 2;background:#DCD3C4">
+<div class="bc" style="left:8%;top:12%;background:linear-gradient(140deg,#1D232B,#0D1114);transform:rotate(-8deg);display:flex;align-items:center;justify-content:center"><div class="lk" style="gap:16px"><span class="sy" data-sym style="width:66px"></span><span class="wm" style="font-size:62px;color:#F3EFE8">GM<i>mkt</i></span></div></div>
+<div class="bc" style="left:40%;top:40%;background:#F3EFE8;transform:rotate(6deg);padding:28px;color:#0D1114"><h6 style="font:600 22px Sora;letter-spacing:-.02em">Gabriel Moraes</h6><p class="mono" style="font-size:10px;letter-spacing:.14em;color:#8C8579;margin-top:4px">FUNDADOR · GM MKT</p><ul style="list-style:none;position:absolute;left:28px;bottom:24px;font:500 12.5px Inter;line-height:1.7"><li>gmeco.com.br</li><li>(00) 00000-0000</li></ul><span class="sy" data-sym="light" style="position:absolute;right:26px;bottom:22px;width:58px"></span></div><span class="cap2" style="color:#0D1114">Cartão 90 × 50 mm · hot stamping bronze</span></div>
+<div class="app" style="grid-column:span 2;grid-row:span 2;background:#fff;border:1px solid var(--lineL);padding:28px 28px 52px;display:flex;flex-direction:column;justify-content:space-between;color:#0D1114">
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="lk" style="gap:8px"><span class="sy" data-sym="light" style="width:24px"></span><span class="wm dk" style="font-size:18px">GM<i>mkt</i></span></div><span class="mono" style="font-size:9px;color:#9A948B">15.12.2026</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><i style="height:5px;border-radius:3px;background:#ECE6DC;width:90%"></i><i style="height:5px;border-radius:3px;background:#ECE6DC"></i><i style="height:5px;border-radius:3px;background:#ECE6DC;width:80%"></i><i style="height:5px;border-radius:3px;background:#ECE6DC"></i><i style="height:5px;border-radius:3px;background:#ECE6DC;width:60%"></i></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #ECE6DC;padding-top:12px"><span class="mono" style="font-size:8.5px;color:#9A948B">GM MKT · GMECO.COM.BR</span><span class="sy" data-sym="light" style="width:44px;opacity:.3"></span></div><span class="cap2" style="color:#0D1114">Papel timbrado A4</span></div>
+<div class="app" style="grid-column:span 3;background:#F3EFE8;border:1px solid var(--lineL);padding:26px 26px 46px;display:flex;align-items:center">
+<div style="width:100%;color:#0D1114;font-size:14px"><p style="color:#3a3630">Abraço,</p><div style="display:flex;gap:16px;align-items:center;margin-top:14px;padding-top:14px;border-top:2px solid #BC996C"><div style="width:52px;height:52px;border-radius:12px;background:#0D1114;display:flex;align-items:center;justify-content:center;flex:none"><span class="sy" data-sym style="width:30px"></span></div><div><b style="font:600 15px Sora">Gabriel Moraes</b><p style="font-size:12.5px;color:#6B655C">Fundador · GM mkt<br>gmeco.com.br · Marketing que avança.</p></div></div></div><span class="cap2" style="color:#0D1114">Assinatura de e-mail</span></div>
+<div class="app" style="grid-column:span 3;background:#0D1114;display:flex;align-items:center;justify-content:center;gap:30px">
+<div style="width:140px;height:190px;border-radius:6px;background:linear-gradient(160deg,#1D232B,#0D1114);box-shadow:0 30px 50px -20px #000,0 0 0 1px #2a2f36;display:flex;flex-direction:column;justify-content:space-between;padding:16px"><span class="sy" data-sym style="width:30px"></span><span class="wm" style="font-size:16px">GM<i>mkt</i></span></div>
+<div style="width:140px;height:190px;border-radius:6px;background:#F3EFE8;box-shadow:0 30px 50px -20px #000;position:relative;overflow:hidden"><span class="sy" data-sym="light" style="width:180px;position:absolute;left:-50px;top:30px"></span></div><span class="cap2" style="color:#F3EFE8">Pasta e envelope</span></div>
+</div></div></section>
+
+<section id="equipe" data-t="Equipe"><div class="wrap">
+<div class="rv"><div class="ey">24 · Equipe e brindes</div><h2>A marca <b>vestida.</b></h2></div>
+<div class="g4 mt rv">
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#1D232B"><svg viewBox="0 0 200 220" style="width:78%"><path d="M60 20 L30 34 L6 78 L36 92 L44 76 L44 210 L156 210 L156 76 L164 92 L194 78 L170 34 L140 20 Q100 44 60 20Z" fill="#0D1114" stroke="#2a2f36" stroke-width="2"/></svg><span class="sy" data-sym style="position:absolute;width:18%;top:38%;left:41%"></span><span class="cap2">Camiseta · bordado bronze</span></div>
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#F3EFE8;border:0"><svg viewBox="0 0 200 220" style="width:70%"><path d="M70 30 Q70 6 100 6 Q130 6 130 30" fill="none" stroke="#C9BFAE" stroke-width="6"/><rect x="30" y="30" width="140" height="180" rx="4" fill="#E6DCCB"/></svg><span class="sy" data-sym="light" style="position:absolute;width:30%;top:48%"></span><span class="cap2" style="color:#0D1114">Ecobag · serigrafia</span></div>
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#1D232B"><svg class="clap" viewBox="0 0 120 100" style="width:72%"><path d="M6 40 L112 22 L108 6 L2 24Z" fill="#0D1114" stroke="#BC996C" stroke-width="2"/><path d="M22 21l10 16M46 17l10 16M70 13l10 16M94 9l10 16" stroke="#BC996C" stroke-width="5"/><rect x="6" y="42" width="106" height="52" rx="3" fill="#0D1114" stroke="#BC996C" stroke-width="2"/><text x="16" y="66" font-family="JetBrains Mono" font-size="8" fill="#D9BF98">CENA __ · TAKE __</text><text x="16" y="84" font-family="Sora" font-weight="600" font-size="13" fill="#F3EFE8">GM<tspan font-weight="300" fill="#BC996C">mkt</tspan></text></svg><span class="cap2">Claquete · brinde-ícone</span></div>
+<div class="box" style="aspect-ratio:.85;display:flex;align-items:center;justify-content:center;position:relative;background:#0D1114"><div style="width:120px;height:150px;border-radius:12px 12px 40px 40px;background:linear-gradient(90deg,#1a1f25,#2a3038 45%,#14181d);display:flex;align-items:center;justify-content:center"><span class="sy" data-sym style="width:46px"></span></div><span class="cap2">Copo térmico · laser</span></div>
+</div>
+<div class="g2 mt rv">
+<div class="box"><span class="tag">Crachá e cordão</span><p class="sm" style="margin-top:6px">Cordão preto com o símbolo bronze repetido. Crachá vertical com o nome em Sora 600.</p></div>
+<div class="box"><span class="tag">Ambiente</span><p class="sm" style="margin-top:6px">Parede escura com o símbolo gigante cortado na borda, em bronze escovado ou adesivo metálico.</p></div></div>
+</div></section>
+
+<section id="checklist" class="light" data-t="Checklist"><div class="wrap split" style="align-items:start">
+<div class="rv"><div class="ey">25 · Checklist</div><h2>Antes de <b>publicar.</b></h2><p class="lead">Dez perguntas para toda peça da GM mkt. Clique para marcar.</p></div>
+<ul class="chk rv" id="chk">
+<li>A peça tem um objetivo de negócio claro?</li><li>O gancho funciona nos primeiros 3 segundos?</li><li>Tem um número ou uma prova concreta?</li><li>O texto está curto e sem jargão?</li><li>Sora nos títulos, Inter no texto?</li><li>Só preto, papel e bronze, sem ciano?</li><li>As setas apontam para a direita?</li><li>O logo respeita a área de proteção?</li><li>Existe um CTA único e direto?</li><li>Eu mostraria isso para o dono da empresa?</li></ul>
+</div></section>
+
+<section id="fim" data-t="Fim"><div class="lk" style="flex-direction:column;gap:30px"><span class="sy" data-sym style="width:200px"></span><span class="wm" style="font-size:120px">GM<i>mkt</i></span></div>
+<p>Marketing que <b>avança.</b></p><span class="mono" style="font-size:11px;letter-spacing:.24em;color:var(--mut)">MANUAL DE MARCA GM MKT · V2 · DEZEMBRO 2026 · POR GABRIEL MORAES</span></section>
+
+<script>
+const XS=[-42,-12,18,48];let G=0;
+const MET=[['#F2DDB8','#BC996C','#8C6C44'],['#E8CFA6','#A4825A','#7E6040'],['#DDC195','#8C6C44','#71553A'],['#D3B486','#7A5D3A','#654B33']];
+const LIG=[['#C9A574','#7A5D3A','#4A3722'],['#BF9A68','#6E5233','#43321F'],['#B48F5E','#634A2E','#3D2D1C'],['#A9845A','#5A432A','#362818']];
+const TEC=[['#0A4D63','#0E6683'],['#0E7FA3','#139FC4'],['#1BBFE3','#27D6F7'],['#2EE6FF','#9AF6FF']];
+function paths(mode,id){let defs='',p='';
+  XS.forEach((x,i)=>{let paint;
+    if(mode==='mono')paint='#0D1114';
+    else if(mode==='tec'){defs+=`<linearGradient id="${id}${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${TEC[i][0]}"/><stop offset="1" stop-color="${TEC[i][1]}"/></linearGradient>`;paint=`url(#${id}${i})`}
+    else{const c=mode==='light'?LIG[i]:MET[i],hi=mode==='light'?'#E9D5B0':'#FFF4DE';
+      defs+=`<linearGradient id="${id}${i}" x1="0" y1="0" x2="1" y2="1" spreadMethod="reflect"><stop offset="0" stop-color="${c[2]}"/><stop offset=".3" stop-color="${c[1]}"/><stop offset=".48" stop-color="${c[0]}"/><stop offset=".52" stop-color="${hi}"/><stop offset=".7" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 -1;1 1" dur="4.5s" begin="${-i*0.35}s" repeatCount="indefinite"/></linearGradient>`;paint=`url(#${id}${i})`}
+    const bl=mode==='light'?'multiply':mode==='mono'?'normal':'screen';
+    p+=`<path d="M${x-30} -62 L${x+22} 0 L${x-30} 62" fill="none" stroke="${paint}" stroke-width="26" stroke-miterlimit="4" style="mix-blend-mode:${bl}"/>`});
+  return {defs,p}}
+function sym(mode){const id='m'+(G++),{defs,p}=paths(mode,id);return `<svg viewBox="-84 -72 172 144" width="100%" height="100%"><defs>${defs}</defs><g style="isolation:isolate">${p}</g></svg>`}
+document.querySelectorAll('[data-sym]').forEach(e=>e.innerHTML=sym(e.dataset.sym));
+{const r=paths('hero','cs');document.getElementById('consSym').innerHTML=`<defs>${r.defs}</defs><g style="isolation:isolate" opacity=".92">${r.p}</g>`;
+ const m=paths('hero','mo');document.getElementById('moSym').innerHTML=`<defs>${m.defs}</defs><g style="isolation:isolate">${m.p}</g>`}
+const pl=document.getElementById('patL');for(let k=0;k<20;k++){const s=document.createElement('span');s.className='sy';s.style.opacity=k===12?1:.18;s.innerHTML=sym('light');pl.appendChild(s)}
+const IC=[['Estratégia','<circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="2" fill="#D9BF98"/>'],['Conteúdo','<rect x="6" y="6" width="15" height="15" rx="3"/><rect x="27" y="6" width="15" height="15" rx="3"/><rect x="6" y="27" width="15" height="15" rx="3"/><rect x="27" y="27" width="15" height="15" rx="3"/>'],['Tráfego','<path d="M5 41h38M8 33l10-10 8 6 14-16M32 13h8v8"/>'],['Vídeo','<rect x="4" y="12" width="28" height="24" rx="3"/><path d="M32 20l12-7v22l-12-7"/>'],['Reunião','<circle cx="16" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M4 40c0-7 5-12 12-12s12 5 12 12M24 34c2-4 5-6 8-6 7 0 12 5 12 12"/>'],['Relatório','<rect x="8" y="4" width="32" height="40" rx="3"/><path d="M15 34V26M24 34V18M33 34V22"/>'],['Venda','<path d="M6 8h6l5 24h22l5-16H15"/><circle cx="20" cy="40" r="3"/><circle cx="36" cy="40" r="3"/>'],['Avançar','<path d="M8 10l14 14-14 14M24 10l14 14-14 14"/>']];
+const ico=d=>`<svg viewBox="0 0 48 48" fill="none" stroke="#D9BF98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+document.getElementById('icons').innerHTML=IC.map(([n,d])=>`<div>${ico(d)}${n}</div>`).join('');
+document.getElementById('hl').innerHTML=[['Cases',IC[2][1]],['Bastidor',IC[3][1]],['Método',IC[0][1]],['Clientes',IC[4][1]]].map(([n,d])=>`<div style="text-align:center;font:400 10px Inter;color:#C9C2B7"><div style="width:52px;height:52px;border-radius:50%;border:1.5px solid #5E482D;display:flex;align-items:center;justify-content:center;margin-bottom:4px"><span style="width:22px;height:22px;display:block">${ico(d)}</span></div>${n}</div>`).join('');
+const FD=[['d','Curtida não paga <b>boleto.</b>'],['l','<b>+38%</b> em vendas'],['b','Nada por <b>acaso.</b>'],['l','Bastidor · <b>cena 04</b>'],['d','<b>9,4×</b> de ROAS'],['l','O funil em <b>4 passos</b>'],['d','1.. 2.. 3... <b>gravando!</b>'],['l','Case · <b>restaurante</b>'],['d','Marketing que <b>avança.</b>']];
+document.getElementById('feedS').innerHTML=FD.map(([t,h])=>{const bg=t==='d'?'linear-gradient(150deg,#1D232B,#0D1114)':t==='l'?'#F3EFE8':'linear-gradient(140deg,#F2DDB8,#BC996C 55%,#8C6C44)';return `<div style="background:${bg};color:${t==='d'?'#F3EFE8':'#0D1114'}">${h}</div>`}).join('');
+const li=[...document.querySelectorAll('#sigl li')],st=document.getElementById('stage'),pv=[...st.children];
+li.forEach(l=>l.onclick=()=>{const i=+l.dataset.i;li.forEach(x=>x.classList.toggle('on',x===l));pv.forEach((p,j)=>p.classList.toggle('on',j===i));st.style.background=pv[i].dataset.bg});
+const cp=document.getElementById('copied');document.querySelectorAll('[data-c]').forEach(e=>e.onclick=()=>{try{navigator.clipboard.writeText(e.dataset.c)}catch(_){}cp.textContent='Copiado '+e.dataset.c;cp.classList.add('on');setTimeout(()=>cp.classList.remove('on'),1400)});
+document.querySelectorAll('#chk li').forEach(l=>l.onclick=()=>l.classList.toggle('on'));
+const mf=document.getElementById('mf');mf.innerHTML=mf.innerHTML.replace(/(<b>.*?<\/b>)|([^\s<]+)/g,m=>`<span>${m}</span>`);const ws=[...mf.querySelectorAll(':scope>span')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const secs=[...document.querySelectorAll('[data-t]')],toc=document.getElementById('toc');
+toc.innerHTML=secs.map(s=>`<a href="#${s.id}"><i></i>${s.dataset.t}</a>`).join('');const ta=[...toc.children];
+const pa=[...document.querySelectorAll('#parts a')],prog=document.getElementById('prog'),hb=document.querySelector('#topo .big');
+const P=[1,2,3].map(n=>document.getElementById('p'+n));
+function onS(){const y=scrollY,h=innerHeight,ref=y+h*.4;prog.style.width=(y/Math.max(1,document.body.scrollHeight-h)*100)+'%';
+  let cur=0;secs.forEach((s,i)=>{if(s.offsetTop<=ref)cur=i});ta.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  let part=0;P.forEach((s,i)=>{if(s.offsetTop<=ref)part=i+1});pa.forEach(a=>a.classList.toggle('on',+a.dataset.p===part));
+  hb.style.transform=`translateY(calc(-50% + ${y*.25}px)) rotate(${y*.01}deg)`;
+  const r=mf.getBoundingClientRect(),k=Math.min(1,Math.max(0,(h*.85-r.top)/(r.height+h*.2)));const n=Math.round(k*ws.length);ws.forEach((w,i)=>w.classList.toggle('lit',i<n))}
+addEventListener('scroll',onS,{passive:true});onS();
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});history.replaceState(null,'',a.getAttribute('href'))}}));
+</script></body></html>
