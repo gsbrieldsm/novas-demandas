@@ -17,7 +17,7 @@ export async function generateMetadata(
     if (!data) {
       return {
         title: 'Proposta',
-        description: 'Proposta de Gabriel Moraes & Co',
+        description: 'Proposta da GM tec',
       }
     }
 
@@ -40,7 +40,7 @@ export async function generateMetadata(
         title: titulo,
         description: subtitulo || 'Marketing estratégico com propósito',
         type: 'article',
-        siteName: 'Gabriel Moraes & Co',
+        siteName: 'GM tec',
         locale: 'pt_BR',
       },
       twitter: {
@@ -52,7 +52,7 @@ export async function generateMetadata(
     }
   } catch {
     return {
-      title: 'Proposta · Gabriel Moraes & Co',
+      title: 'Proposta · GM tec',
       description: 'Marketing estratégico com propósito',
     }
   }

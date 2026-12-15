@@ -2,12 +2,12 @@
 
 import { Suspense, useEffect, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
-import Image from 'next/image'
 import { supabase } from '@/lib/supabase'
 import { format } from 'date-fns'
 import { ptBR } from 'date-fns/locale'
 import { AdminNav } from '@/components/AdminNav'
 import { valorPorExtenso } from '@/lib/extenso'
+import { GmtecSymbol } from '@/components/GmtecLogo'
 
 function formatBRL(v: number) {
   return v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })
@@ -51,20 +51,20 @@ function ReciboContent() {
           <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-400">Dados do recibo</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <Field label="Recebido de (nome / razão social)">
-              <input value={form.nome} onChange={e => setForm(f => ({ ...f, nome: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+              <input value={form.nome} onChange={e => setForm(f => ({ ...f, nome: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
             </Field>
             <Field label="CNPJ / CPF">
-              <input value={form.cnpj} onChange={e => setForm(f => ({ ...f, cnpj: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+              <input value={form.cnpj} onChange={e => setForm(f => ({ ...f, cnpj: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
             </Field>
             <Field label="Valor recebido (R$)">
-              <input value={form.valor} onChange={e => setForm(f => ({ ...f, valor: e.target.value }))} inputMode="decimal" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+              <input value={form.valor} onChange={e => setForm(f => ({ ...f, valor: e.target.value }))} inputMode="decimal" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
             </Field>
             <Field label="Data">
-              <input type="date" value={form.data} onChange={e => setForm(f => ({ ...f, data: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+              <input type="date" value={form.data} onChange={e => setForm(f => ({ ...f, data: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
             </Field>
             <div className="md:col-span-2">
               <Field label="Referente a">
-                <input value={form.referente} onChange={e => setForm(f => ({ ...f, referente: e.target.value }))} placeholder="ex: Mensalidade de junho/2026" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                <input value={form.referente} onChange={e => setForm(f => ({ ...f, referente: e.target.value }))} placeholder="ex: Mensalidade de junho/2026" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
               </Field>
             </div>
           </div>
@@ -72,7 +72,7 @@ function ReciboContent() {
             onClick={() => window.print()}
             disabled={!form.nome.trim() || !valorNum}
             className="text-sm px-4 py-2 rounded-lg text-white disabled:opacity-50 font-medium"
-            style={{ background: '#C5A880' }}
+            style={{ background: '#BC996C' }}
           >
             🖨 Imprimir / Salvar PDF
           </button>
@@ -81,21 +81,21 @@ function ReciboContent() {
         {/* Documento imprimível */}
         <div className="bg-white border border-slate-200 print:border-none rounded-2xl print:rounded-none p-10 md:p-14 print:p-10">
           <div className="flex items-center gap-3 mb-10">
-            <Image src="/logo-symbol.png" alt="GM&Co" width={36} height={36} />
+            <GmtecSymbol size={32} tone="light" title="GM tec" />
             <div>
-              <p className="text-[12px] font-bold tracking-[0.2em] uppercase leading-none" style={{ color: '#2a3340' }}>
-                Gabriel Moraes <span style={{ color: '#c9a96e' }}>&amp;</span> Co
+              <p className="text-[12px] font-bold tracking-[0.2em] uppercase leading-none" style={{ color: '#0D1114' }}>
+                Gabriel Moraes <span style={{ color: '#BC996C' }}>Tecnologia</span>
               </p>
-              <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">Marketing &amp; Estratégia</p>
+              <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
             </div>
           </div>
 
-          <h1 className="text-2xl font-bold text-center mb-1 tracking-tight" style={{ color: '#2a3340' }}>RECIBO</h1>
-          <p className="text-center text-sm font-bold mb-10 tabular-nums" style={{ color: '#c9a96e' }}>
+          <h1 className="text-2xl font-bold text-center mb-1 tracking-tight" style={{ color: '#0D1114' }}>RECIBO</h1>
+          <p className="text-center text-sm font-bold mb-10 tabular-nums" style={{ color: '#BC996C' }}>
             {valorNum ? formatBRL(valorNum) : 'R$ —'}
           </p>
 
-          <p className="text-[15px] leading-[1.9] text-justify" style={{ color: '#2a3340' }}>
+          <p className="text-[15px] leading-[1.9] text-justify" style={{ color: '#0D1114' }}>
             Recebi de <strong>{form.nome.trim() || '_________________________'}</strong>
             {form.cnpj.trim() && <>, CNPJ/CPF nº <strong>{form.cnpj.trim()}</strong></>}, a importância de{' '}
             <strong>{valorNum ? formatBRL(valorNum) : '_________________________'}</strong>
@@ -110,7 +110,7 @@ function ReciboContent() {
           </p>
 
           <div className="mt-16 pt-4 border-t border-slate-300 max-w-xs">
-            <p className="text-sm font-bold" style={{ color: '#2a3340' }}>Gabriel Moraes &amp; Co</p>
+            <p className="text-sm font-bold" style={{ color: '#0D1114' }}>Gabriel Moraes &amp; Co</p>
           </div>
         </div>
       </div>

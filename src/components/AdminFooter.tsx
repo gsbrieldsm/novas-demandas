@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import { GmtecLogo } from '@/components/GmtecLogo'
 
 export function AdminFooter() {
   return (
@@ -11,17 +11,10 @@ export function AdminFooter() {
       }}
     >
       <div className="flex items-center gap-3">
-        <Image
-          src="/logo-full.png"
-          alt="Gabriel Moraes & Co"
-          width={80}
-          height={80}
-          className="object-contain opacity-90"
-          style={{ filter: 'brightness(0) invert(1)' }}
-        />
+        <GmtecLogo size={26} />
       </div>
       <p className="text-xs" style={{ color: 'rgb(var(--gm-muted))' }}>
-        Nada do que fazemos existe por acaso.
+        Tecnologia que trabalha por você.
       </p>
     </footer>
   )

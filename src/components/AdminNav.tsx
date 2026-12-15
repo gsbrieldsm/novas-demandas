@@ -3,12 +3,12 @@
 import Link from 'next/link'
 import { useRouter, usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
-import Image from 'next/image'
 import clsx from 'clsx'
 import { api } from '@/lib/api'
 import { formatMinutos, minutosDesde } from '@/lib/tempo'
 import { NAV_GROUPS, NavIcon, gruposVisiveis, isNavActive } from '@/components/AdminSidebar'
 import { useAcesso } from '@/lib/useAcesso'
+import { GmtecLogo, GmtecSymbol } from '@/components/GmtecLogo'
 
 interface TimerAtivo {
   id: string
@@ -102,17 +102,10 @@ export function AdminNav({ onLogout, extra }: { onLogout: () => void; extra?: Re
         <div className="flex items-center gap-3 min-w-0">
           <Link
             href="/admin"
-            className="md:hidden flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-gm-accent to-gm-glow"
+            className="md:hidden flex h-8 w-8 flex-shrink-0 items-center justify-center"
             aria-label="Gestão"
           >
-            <Image
-              src="/logo-symbol.png"
-              alt=""
-              width={18}
-              height={18}
-              className="object-contain"
-              style={{ filter: 'brightness(0) invert(1)' }}
-            />
+            <GmtecSymbol size={20} />
           </Link>
           {secao && (
             <div className="flex items-center gap-2.5 min-w-0">
@@ -185,7 +178,7 @@ export function AdminNav({ onLogout, extra }: { onLogout: () => void; extra?: Re
           />
           <div className="gm-chrome md:hidden fixed top-0 right-0 bottom-0 w-72 z-50 flex flex-col border-l border-gm-line/60 bg-gm-bg text-gm-text shadow-2xl animate-gm-drawer">
             <div className="h-14 px-5 flex items-center justify-between border-b border-gm-line/60">
-              <span className="text-sm font-semibold tracking-tight">Gabriel Moraes &amp; Co</span>
+              <GmtecLogo size={20} />
               <button
                 onClick={() => setMenuOpen(false)}
                 className="w-9 h-9 rounded-lg text-gm-muted hover:text-gm-text hover:bg-white/10 flex items-center justify-center text-xl"

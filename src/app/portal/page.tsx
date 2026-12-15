@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
-import Image from 'next/image'
 import { format } from 'date-fns'
 import { ptBR } from 'date-fns/locale'
 import clsx from 'clsx'
@@ -20,6 +19,7 @@ import {
   type NodeTypes,
 } from '@xyflow/react'
 import '@xyflow/react/dist/style.css'
+import { GmtecSymbol } from '@/components/GmtecLogo'
 
 interface Estrategia {
   id: string
@@ -34,7 +34,7 @@ interface Estrategia {
 type NodeData = { label: string; color: string }
 const NODE_COLORS: Record<string, { bg: string; text: string; border: string }> = {
   slate:  { bg: '#1e293b', text: '#f8fafc', border: '#334155' },
-  gold:   { bg: '#92400e', text: '#fef3c7', border: '#C5A880' },
+  gold:   { bg: '#92400e', text: '#fef3c7', border: '#BC996C' },
   green:  { bg: '#14532d', text: '#dcfce7', border: '#16a34a' },
   blue:   { bg: '#1e3a5f', text: '#dbeafe', border: '#3b82f6' },
   purple: { bg: '#3b0764', text: '#f3e8ff', border: '#9333ea' },
@@ -259,7 +259,7 @@ export default function PortalPage() {
 
   if (loading || !data) {
     return (
-      <div className="min-h-screen flex items-center justify-center" style={{ background: '#080c10' }}>
+      <div className="min-h-screen flex items-center justify-center" style={{ background: '#0D1114' }}>
         <p className="text-white/50 text-sm">Carregando...</p>
       </div>
     )
@@ -270,7 +270,7 @@ export default function PortalPage() {
       {/* HEADER */}
       <header
         className="px-4 md:px-6 py-4 flex items-center justify-between"
-        style={{ background: 'radial-gradient(ellipse 60% 150% at 95% 50%, #C5A880 0%, #6B4C28 40%, transparent 70%), #100E0B' }}
+        style={{ background: 'radial-gradient(ellipse 60% 150% at 95% 50%, #BC996C 0%, #5E482D 40%, transparent 70%), #0D1114' }}
       >
         <div className="flex items-center gap-3 min-w-0">
           {data.cliente.logo_url && (
@@ -279,10 +279,10 @@ export default function PortalPage() {
               <span className="text-white/30 text-lg">×</span>
             </>
           )}
-          <Image src="/logo-symbol.png" alt="GM&Co" width={28} height={28} style={{ filter: 'brightness(0) invert(1)' }} />
+          <GmtecSymbol size={24} title="GM tec" />
           <div className="min-w-0">
             <p className="text-white text-sm font-bold truncate">{data.cliente.nome}</p>
-            <p className="text-white/40 text-[10px] uppercase tracking-wider">Portal do Cliente · Gabriel Moraes &amp; Co</p>
+            <p className="text-white/40 text-[10px] uppercase tracking-wider">Portal do Cliente · GM tec</p>
           </div>
         </div>
         <button onClick={handleLogout} className="text-white/60 hover:text-white text-xs flex-shrink-0">Sair</button>
@@ -291,7 +291,7 @@ export default function PortalPage() {
       {/* VISÃO GERAL — painel de impacto */}
       <div
         className="px-4 md:px-6 py-6"
-        style={{ background: 'radial-gradient(ellipse 80% 150% at 95% 50%, #C5A880 0%, #6B4C28 40%, #1c1a18 80%), #100E0B' }}
+        style={{ background: 'radial-gradient(ellipse 80% 150% at 95% 50%, #BC996C 0%, #5E482D 40%, #1c1a18 80%), #0D1114' }}
       >
         <div className="max-w-5xl mx-auto w-full">
           <div className="flex items-center justify-between mb-4 flex-wrap gap-2">
@@ -356,19 +356,19 @@ export default function PortalPage() {
           <div className="flex gap-1">
             <button
               onClick={() => setAba('andamento')}
-              className={clsx('px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors', aba === 'andamento' ? 'text-slate-900 border-[#C5A880]' : 'text-slate-400 border-transparent')}
+              className={clsx('px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors', aba === 'andamento' ? 'text-slate-900 border-[#BC996C]' : 'text-slate-400 border-transparent')}
             >
               Andamento dos trabalhos
             </button>
             <button
               onClick={() => setAba('documentos')}
-              className={clsx('px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors', aba === 'documentos' ? 'text-slate-900 border-[#C5A880]' : 'text-slate-400 border-transparent')}
+              className={clsx('px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors', aba === 'documentos' ? 'text-slate-900 border-[#BC996C]' : 'text-slate-400 border-transparent')}
             >
               Documentos {data.documentos.length > 0 && `(${data.documentos.length})`}
             </button>
             <button
               onClick={() => setAba('estrategias')}
-              className={clsx('px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors', aba === 'estrategias' ? 'text-slate-900 border-[#C5A880]' : 'text-slate-400 border-transparent')}
+              className={clsx('px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors', aba === 'estrategias' ? 'text-slate-900 border-[#BC996C]' : 'text-slate-400 border-transparent')}
             >
               Estratégias {estrategias.length > 0 && `(${estrategias.length})`}
             </button>
@@ -376,7 +376,7 @@ export default function PortalPage() {
           <button
             onClick={abrirNovaDemanda}
             className="text-xs font-bold px-3.5 py-2 rounded-lg text-white mb-2 flex-shrink-0"
-            style={{ background: 'linear-gradient(135deg, #c9a96e 0%, #8B6840 100%)' }}
+            style={{ background: 'linear-gradient(135deg, #BC996C 0%, #8C6C44 100%)' }}
           >
             + Nova Demanda
           </button>
@@ -402,7 +402,7 @@ export default function PortalPage() {
                         <button
                           key={t.id}
                           onClick={() => abrirTicket(t)}
-                          className="w-full text-left bg-white rounded-xl p-3 border border-slate-100 shadow-sm hover:border-[#C5A880] hover:shadow-md transition-all"
+                          className="w-full text-left bg-white rounded-xl p-3 border border-slate-100 shadow-sm hover:border-[#BC996C] hover:shadow-md transition-all"
                         >
                           <div className="flex items-center justify-between gap-2">
                             <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-slate-100 text-slate-500">{REQUEST_TYPE_LABELS[t.request_type]}</span>
@@ -430,9 +430,9 @@ export default function PortalPage() {
               <button
                 key={e.id}
                 onClick={() => setEstrategiaSelecionada(e)}
-                className="w-full text-left bg-white rounded-2xl border border-slate-100 shadow-sm hover:border-[#C5A880] hover:shadow-md transition-all p-5 flex items-center gap-4"
+                className="w-full text-left bg-white rounded-2xl border border-slate-100 shadow-sm hover:border-[#BC996C] hover:shadow-md transition-all p-5 flex items-center gap-4"
               >
-                <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl flex-shrink-0" style={{ background: '#0f0e0c' }}>
+                <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl flex-shrink-0" style={{ background: '#0D1114' }}>
                   🧠
                 </div>
                 <div className="min-w-0 flex-1">
@@ -461,7 +461,7 @@ export default function PortalPage() {
                   {doc.blocos.map((bloco, i) => (
                     <section key={bloco.id}>
                       <div className="flex items-baseline gap-3 mb-4">
-                        <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#c9a96e' }}>
+                        <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#BC996C' }}>
                           {String(i + 1).padStart(2, '0')}
                         </span>
                         <div className="h-px flex-1" style={{ background: '#e8ebf0' }} />
@@ -484,7 +484,7 @@ export default function PortalPage() {
       {/* MODAL DE VISUALIZAÇÃO DE ESTRATÉGIA */}
       {estrategiaSelecionada && (
         <div className="fixed inset-0 bg-black/70 z-50 flex flex-col" onClick={() => setEstrategiaSelecionada(null)}>
-          <div className="flex items-center justify-between px-4 py-3 bg-[#1a1814] border-b border-white/10 flex-shrink-0" onClick={e => e.stopPropagation()}>
+          <div className="flex items-center justify-between px-4 py-3 bg-[#0D1114] border-b border-white/10 flex-shrink-0" onClick={e => e.stopPropagation()}>
             <div>
               <p className="text-white font-semibold text-sm">{estrategiaSelecionada.titulo}</p>
               {estrategiaSelecionada.descricao && <p className="text-white/50 text-xs mt-0.5">{estrategiaSelecionada.descricao}</p>}
@@ -503,12 +503,12 @@ export default function PortalPage() {
               elementsSelectable={false}
               panOnScroll
               zoomOnScroll
-              style={{ background: '#0f0e0c' }}
+              style={{ background: '#0D1114' }}
             >
               <Background color="#2a2520" gap={24} size={1} />
-              <Controls showInteractive={false} style={{ background: '#1a1814', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }} />
+              <Controls showInteractive={false} style={{ background: '#0D1114', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }} />
               <MiniMap
-                style={{ background: '#1a1814', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
+                style={{ background: '#0D1114', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 8 }}
                 nodeColor={(n) => {
                   const c = NODE_COLORS[(n.data as NodeData)?.color ?? 'slate']
                   return c?.bg ?? '#1e293b'
@@ -579,7 +579,7 @@ export default function PortalPage() {
                   onChange={e => setNotaDraft(e.target.value)}
                   rows={3}
                   placeholder="Escreva aqui qualquer informação que ajude o Gabriel — referências, ajustes, observações..."
-                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#C5A880] resize-none placeholder:text-slate-400"
+                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#BC996C] resize-none placeholder:text-slate-400"
                 />
                 <div className="flex items-center justify-between mt-2">
                   {ticketSelecionado.nota_cliente_em && (
@@ -591,7 +591,7 @@ export default function PortalPage() {
                     onClick={salvarNota}
                     disabled={salvandoNota}
                     className="text-sm px-4 py-2 rounded-lg text-white font-medium disabled:opacity-50 ml-auto"
-                    style={{ background: '#C5A880' }}
+                    style={{ background: '#BC996C' }}
                   >
                     {salvandoNota ? 'Salvando...' : notaSalva ? '✓ Salvo!' : 'Salvar nota'}
                   </button>
@@ -605,7 +605,7 @@ export default function PortalPage() {
       {/* MODAL NOVA DEMANDA — chat com a IA */}
       {showNovaDemanda && (
         <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
-          <div className="bg-[#100E0B] rounded-2xl shadow-2xl w-full max-w-lg h-[80vh] flex flex-col overflow-hidden">
+          <div className="bg-[#0D1114] rounded-2xl shadow-2xl w-full max-w-lg h-[80vh] flex flex-col overflow-hidden">
             <div className="flex items-center justify-between px-5 py-4 border-b border-white/10 flex-shrink-0">
               <div>
                 <p className="text-white text-sm font-bold">Nova Demanda</p>
@@ -624,8 +624,8 @@ export default function PortalPage() {
                   return (
                     <div key={i} className={clsx('flex', isUser ? 'justify-end' : 'justify-start')}>
                       <div
-                        className={clsx('max-w-[80%] px-4 py-2.5 rounded-2xl text-sm leading-relaxed whitespace-pre-wrap', isUser ? 'text-[#1C1A18] rounded-br-sm' : 'bg-white/10 text-white/90 rounded-bl-sm')}
-                        style={isUser ? { background: '#C5A880' } : {}}
+                        className={clsx('max-w-[80%] px-4 py-2.5 rounded-2xl text-sm leading-relaxed whitespace-pre-wrap', isUser ? 'text-[#0D1114] rounded-br-sm' : 'bg-white/10 text-white/90 rounded-bl-sm')}
+                        style={isUser ? { background: '#BC996C' } : {}}
                       >
                         {conteudo}
                       </div>
@@ -635,7 +635,7 @@ export default function PortalPage() {
               {chatLoading && chatMessages[chatMessages.length - 1]?.content === '' && (
                 <div className="flex justify-start">
                   <div className="bg-white/10 rounded-2xl rounded-bl-sm px-4 py-3 flex gap-1">
-                    {[0, 1, 2].map(i => <span key={i} className="w-1.5 h-1.5 rounded-full bg-[#C5A880] animate-pulse" style={{ animationDelay: `${i * 0.15}s` }} />)}
+                    {[0, 1, 2].map(i => <span key={i} className="w-1.5 h-1.5 rounded-full bg-[#BC996C] animate-pulse" style={{ animationDelay: `${i * 0.15}s` }} />)}
                   </div>
                 </div>
               )}
@@ -663,8 +663,8 @@ export default function PortalPage() {
                 <button
                   onClick={enviarMensagemChat}
                   disabled={chatLoading || !chatInput.trim()}
-                  className="w-10 h-10 rounded-xl flex items-center justify-center text-[#1C1A18] disabled:opacity-30 flex-shrink-0"
-                  style={{ background: '#C5A880' }}
+                  className="w-10 h-10 rounded-xl flex items-center justify-center text-[#0D1114] disabled:opacity-30 flex-shrink-0"
+                  style={{ background: '#BC996C' }}
                 >
                   <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" /></svg>
                 </button>
@@ -672,7 +672,7 @@ export default function PortalPage() {
             )}
             {novoTicketId && (
               <div className="px-4 py-3 border-t border-white/10 flex-shrink-0">
-                <button onClick={fecharNovaDemanda} className="w-full text-sm py-2.5 rounded-xl text-[#1C1A18] font-bold" style={{ background: '#C5A880' }}>
+                <button onClick={fecharNovaDemanda} className="w-full text-sm py-2.5 rounded-xl text-[#0D1114] font-bold" style={{ background: '#BC996C' }}>
                   Fechar
                 </button>
               </div>

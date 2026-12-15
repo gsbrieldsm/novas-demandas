@@ -165,7 +165,7 @@ export function RitmoVerba({ mes, verba }: { mes: DadosTrafego['mes']; verba: nu
         <span className={clsx('rounded-full px-2.5 py-1 text-xs font-semibold', status.cor)}>{status.txt}</span>
       </div>
       <div className="relative mt-4 h-3 rounded-full bg-slate-100">
-        <div className="h-full rounded-full bg-gradient-to-r from-gm-accent to-gm-glow" style={{ width: `${usado}%` }} />
+        <div className="h-full rounded-full bg-gradient-to-r from-[#8C6C44] to-[#BC996C]" style={{ width: `${usado}%` }} />
         <span
           className="absolute -top-1 h-5 w-0.5 rounded bg-slate-900/70"
           style={{ left: `${marcaIdeal}%` }}
@@ -327,7 +327,7 @@ export function Funil({ m }: { m: Metricas }) {
                 <p className="md:order-last text-right text-lg font-bold tabular-nums text-slate-900">{num(e.valor)}</p>
                 <div className="col-span-2 md:col-span-1 h-3 md:h-7 rounded-lg bg-slate-100 overflow-hidden">
                   <div
-                    className="h-full rounded-lg bg-gradient-to-r from-gm-accent to-gm-glow transition-[width] duration-700"
+                    className="h-full rounded-lg bg-gradient-to-r from-[#8C6C44] to-[#BC996C] transition-[width] duration-700"
                     style={{ width: `${largura(e.valor)}%` }}
                   />
                 </div>
@@ -505,7 +505,7 @@ export function PainelTrafego({ dados, metas, interno }: { dados: DadosTrafego; 
             <Funil m={dados.resumo} />
             <GraficoDiario serie={dados.serie} />
           </div>
-          {dados.criativos?.length ? <Criativos criativos={dados.criativos} total={dados.resumo} interno={interno} /> : null}
+          {dados.criativos?.length ? <Criativos criativos={dados.criativos} total={dados.resumo} perfil={dados.perfil} interno={interno} /> : null}
           {dados.horas?.length ? <MapaHoras horas={dados.horas} total={dados.resumo} /> : null}
           {dados.regioes?.length ? <MapaBrasil regioes={dados.regioes} total={dados.resumo} /> : null}
           <MatrizDiaria serie={dados.serie} total={dados.resumo} metas={metas} />

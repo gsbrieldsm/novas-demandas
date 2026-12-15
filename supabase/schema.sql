@@ -382,6 +382,7 @@ end $$;
 -- Migração: metas de tráfego por cliente (CPA, ROAS, custo por conversa, verba mensal)
 alter table public.trafego_contas
   add column if not exists metas jsonb not null default '{}'::jsonb;
+
 -- Migração: agendamento de posts no Instagram (publicados pelo cron /api/instagram/publicar)
 create table if not exists public.instagram_agendamentos (
   id uuid default uuid_generate_v4() primary key,

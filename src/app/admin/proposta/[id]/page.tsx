@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from 'react'
 import { useRouter, useParams } from 'next/navigation'
-import Image from 'next/image'
 import { supabase } from '@/lib/supabase'
 import { api } from '@/lib/api'
 import { format, addDays } from 'date-fns'
@@ -11,6 +10,7 @@ import clsx from 'clsx'
 import { AdminNav } from '@/components/AdminNav'
 import type { Proposta, PropostaStatus, PropostaModalidade } from '@/types'
 import { PROPOSTA_STATUS_LABELS } from '@/types'
+import { GmtecSymbol } from '@/components/GmtecLogo'
 
 function formatBRL(v: number | null) {
   if (v == null) return '—'
@@ -195,7 +195,7 @@ export default function PropostaPage() {
             <button
               onClick={() => window.print()}
               className="text-xs px-3 py-1.5 rounded-lg text-white hover:opacity-90 font-medium"
-              style={{ background: '#C5A880' }}
+              style={{ background: '#BC996C' }}
             >
               🖨 Imprimir / PDF
             </button>
@@ -233,7 +233,7 @@ export default function PropostaPage() {
                 setTimeout(() => setLinkCopiado(false), 2000)
               }}
               className="text-xs px-3 py-2 rounded-lg text-white font-medium whitespace-nowrap"
-              style={{ background: '#C5A880' }}
+              style={{ background: '#BC996C' }}
             >
               {linkCopiado ? '✓ Copiado!' : '📋 Copiar link'}
             </button>
@@ -301,7 +301,7 @@ export default function PropostaPage() {
                       window.open(`/admin/recibo?${params.toString()}`, '_blank')
                     }}
                     className="text-xs px-3 py-2 rounded-lg text-white font-medium mt-1"
-                    style={{ background: '#C5A880' }}
+                    style={{ background: '#BC996C' }}
                   >
                     🧾 Gerar recibo
                   </button>
@@ -322,33 +322,33 @@ export default function PropostaPage() {
               {erro && <div className="bg-red-50 text-red-700 text-xs px-3 py-2 rounded">{erro}</div>}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <Field label="Título da proposta">
-                  <input value={form.titulo} onChange={e => setForm(f => ({ ...f, titulo: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                  <input value={form.titulo} onChange={e => setForm(f => ({ ...f, titulo: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
                 </Field>
                 <Field label="Modalidade">
-                  <select value={form.modalidade} onChange={e => setForm(f => ({ ...f, modalidade: e.target.value as PropostaModalidade }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880] bg-white">
+                  <select value={form.modalidade} onChange={e => setForm(f => ({ ...f, modalidade: e.target.value as PropostaModalidade }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C] bg-white">
                     <option value="mensal">Mensal (recorrente)</option>
                     <option value="pontual">Pontual (projeto único)</option>
                   </select>
                 </Field>
                 <Field label="Cliente">
-                  <input value={form.cliente_nome} onChange={e => setForm(f => ({ ...f, cliente_nome: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                  <input value={form.cliente_nome} onChange={e => setForm(f => ({ ...f, cliente_nome: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
                 </Field>
                 <Field label="Empresa">
-                  <input value={form.cliente_empresa} onChange={e => setForm(f => ({ ...f, cliente_empresa: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                  <input value={form.cliente_empresa} onChange={e => setForm(f => ({ ...f, cliente_empresa: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
                 </Field>
                 <Field label="E-mail">
-                  <input value={form.cliente_email} onChange={e => setForm(f => ({ ...f, cliente_email: e.target.value }))} type="email" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                  <input value={form.cliente_email} onChange={e => setForm(f => ({ ...f, cliente_email: e.target.value }))} type="email" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
                 </Field>
                 <Field label={`Valor (R$ ${form.modalidade === 'mensal' ? '/mês' : 'total'})`}>
-                  <input value={form.valor} onChange={e => setForm(f => ({ ...f, valor: e.target.value }))} inputMode="decimal" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                  <input value={form.valor} onChange={e => setForm(f => ({ ...f, valor: e.target.value }))} inputMode="decimal" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
                 </Field>
                 {form.modalidade === 'pontual' && (
                   <Field label="Prazo de entrega (dias)">
-                    <input value={form.prazo_dias} onChange={e => setForm(f => ({ ...f, prazo_dias: e.target.value }))} type="number" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                    <input value={form.prazo_dias} onChange={e => setForm(f => ({ ...f, prazo_dias: e.target.value }))} type="number" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
                   </Field>
                 )}
                 <Field label="Validade da proposta">
-                  <input value={form.validade} onChange={e => setForm(f => ({ ...f, validade: e.target.value }))} type="date" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#C5A880]" />
+                  <input value={form.validade} onChange={e => setForm(f => ({ ...f, validade: e.target.value }))} type="date" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
                 </Field>
               </div>
               <Field label="Apresentação (00) — vende você antes do escopo">
@@ -356,7 +356,7 @@ export default function PropostaPage() {
                   value={form.apresentacao}
                   onChange={e => setForm(f => ({ ...f, apresentacao: e.target.value }))}
                   rows={5}
-                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#C5A880] resize-none italic"
+                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#BC996C] resize-none italic"
                   placeholder={'Marketing sem propósito é custo, não investimento. Cada ação que entregamos tem um porquê estratégico claro.\n\nSe você chegou aqui, é porque acredita que sua marca pode crescer com intencionalidade. Vamos juntos.'}
                 />
                 <p className="text-[10px] text-slate-400 mt-1">
@@ -369,7 +369,7 @@ export default function PropostaPage() {
                   value={form.escopo}
                   onChange={e => setForm(f => ({ ...f, escopo: e.target.value }))}
                   rows={6}
-                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#C5A880] resize-none"
+                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#BC996C] resize-none"
                   placeholder={'• 2 posts no Instagram por semana\n• 3 diárias gravadas no mês\n• 1 reunião estratégica mensal\n• Consultoria sob demanda'}
                 />
               </Field>
@@ -378,12 +378,12 @@ export default function PropostaPage() {
                   value={form.observacoes}
                   onChange={e => setForm(f => ({ ...f, observacoes: e.target.value }))}
                   rows={3}
-                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#C5A880] resize-none"
+                  className="w-full text-sm border border-slate-200 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#BC996C] resize-none"
                   placeholder="Forma de pagamento, fidelidade, multa, etc."
                 />
               </Field>
               <div className="flex gap-2">
-                <button onClick={salvar} disabled={saving} className="text-sm px-4 py-2 rounded-lg text-white" style={{ background: '#C5A880' }}>
+                <button onClick={salvar} disabled={saving} className="text-sm px-4 py-2 rounded-lg text-white" style={{ background: '#BC996C' }}>
                   {saving ? 'Salvando...' : 'Salvar alterações'}
                 </button>
                 <button onClick={excluir} className="text-xs text-slate-400 hover:text-red-500 ml-auto">Excluir proposta</button>
@@ -402,7 +402,7 @@ export default function PropostaPage() {
             {/* CAPA */}
             <header
               className="relative px-8 md:px-14 py-12 md:py-16 text-white overflow-hidden"
-              style={{ background: '#080c10' }}
+              style={{ background: '#0D1114' }}
             >
               {/* Desligado no print: Safari renderiza mal gradiente radial semitransparente ao exportar PDF */}
               <div
@@ -421,17 +421,17 @@ export default function PropostaPage() {
 
               <div className="relative">
                 <div className="flex items-center gap-3 mb-12 md:mb-16">
-                  <Image src="/logo-symbol.png" alt="GM&Co" width={32} height={32} style={{ filter: 'brightness(0) invert(1)' }} />
+                  <GmtecSymbol size={28} title="GM tec" />
                   <div>
                     <p className="text-[11px] font-bold tracking-[0.22em] text-white uppercase leading-none">
-                      Gabriel Moraes <span style={{ color: '#c9a96e' }}>&amp;</span> Co
+                      Gabriel Moraes <span style={{ color: '#BC996C' }}>Tecnologia</span>
                     </p>
-                    <p className="text-[9px] tracking-[0.18em] text-white/40 uppercase mt-1">Marketing &amp; Estratégia</p>
+                    <p className="text-[9px] tracking-[0.18em] text-white/40 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
                   </div>
                 </div>
 
                 <div className="inline-block px-3 py-1.5 rounded-full mb-6" style={{ background: 'rgba(201,169,110,0.12)', border: '1px solid rgba(201,169,110,0.3)' }}>
-                  <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#e8c987' }}>
+                  <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#D9BF98' }}>
                     Proposta · {proposta.modalidade === 'mensal' ? 'Recorrente Mensal' : 'Projeto Pontual'}
                   </p>
                 </div>
@@ -440,7 +440,7 @@ export default function PropostaPage() {
                   {proposta.titulo}
                 </h1>
                 <p className="text-base md:text-lg text-white/60">
-                  para <em style={{ color: '#c9a96e', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
+                  para <em style={{ color: '#BC996C', fontStyle: 'italic' }}>{proposta.cliente_nome}</em>
                   {proposta.cliente_empresa ? ` · ${proposta.cliente_empresa}` : ''}
                 </p>
 
@@ -479,9 +479,9 @@ export default function PropostaPage() {
                     {proposta.apresentacao}
                   </div>
                   <div className="flex items-center gap-2 mt-6">
-                    <div className="h-px w-8" style={{ background: '#c9a96e' }} />
-                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#c9a96e' }}>
-                      Gabriel Moraes &amp; Co
+                    <div className="h-px w-8" style={{ background: '#BC996C' }} />
+                    <p className="text-[10px] font-bold tracking-[0.22em] uppercase" style={{ color: '#BC996C' }}>
+                      Gabriel Moraes Tecnologia
                     </p>
                   </div>
                 </section>
@@ -491,7 +491,7 @@ export default function PropostaPage() {
               <section>
                 <SectionHeader number="01" label="Escopo da Proposta" />
                 {proposta.escopo ? (
-                  <div className="text-[15px] leading-[1.85] whitespace-pre-wrap" style={{ color: '#2a3340' }}>
+                  <div className="text-[15px] leading-[1.85] whitespace-pre-wrap" style={{ color: '#0D1114' }}>
                     {proposta.escopo}
                   </div>
                 ) : (
@@ -504,12 +504,12 @@ export default function PropostaPage() {
                 <SectionHeader number="02" label="Investimento" />
                 <div
                   className="border-2 rounded-2xl p-6 md:p-8 text-center"
-                  style={{ borderColor: '#c9a96e' }}
+                  style={{ borderColor: '#BC996C' }}
                 >
-                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#c9a96e' }}>
+                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] mb-2" style={{ color: '#BC996C' }}>
                     {proposta.modalidade === 'mensal' ? 'Investimento Mensal' : 'Investimento Total do Projeto'}
                   </p>
-                  <p className="text-4xl md:text-5xl font-bold tracking-tight tabular-nums" style={{ color: '#2a3340' }}>
+                  <p className="text-4xl md:text-5xl font-bold tracking-tight tabular-nums" style={{ color: '#0D1114' }}>
                     {formatBRL(proposta.valor)}
                   </p>
                   {proposta.modalidade === 'mensal' && (
@@ -536,7 +536,7 @@ export default function PropostaPage() {
                 <SectionHeader number={proposta.observacoes ? '04' : '03'} label="Aceite" />
                 <p className="text-sm leading-relaxed mb-6" style={{ color: '#5a6e84' }}>
                   Esta proposta é válida até{' '}
-                  <strong style={{ color: '#2a3340' }}>
+                  <strong style={{ color: '#0D1114' }}>
                     {proposta.validade
                       ? format(new Date(proposta.validade + 'T12:00:00'), "d 'de' MMMM 'de' yyyy", { locale: ptBR })
                       : format(addDays(new Date(), 15), "d 'de' MMMM 'de' yyyy", { locale: ptBR })}
@@ -567,12 +567,12 @@ export default function PropostaPage() {
               style={{ borderColor: '#eef0f3', background: '#fafbfc' }}
             >
               <div className="flex items-center justify-center gap-2 mb-3">
-                <div className="h-px w-12" style={{ background: '#c9a96e' }} />
-                <Image src="/logo-symbol.png" alt="" width={20} height={20} style={{ filter: 'invert(60%) sepia(28%) saturate(488%) hue-rotate(2deg) brightness(91%) contrast(90%)' }} />
-                <div className="h-px w-12" style={{ background: '#c9a96e' }} />
+                <div className="h-px w-12" style={{ background: '#BC996C' }} />
+                <GmtecSymbol size={16} tone="light" title="GM tec" />
+                <div className="h-px w-12" style={{ background: '#BC996C' }} />
               </div>
-              <p className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#2a3340' }}>
-                Gabriel Moraes <span style={{ color: '#c9a96e' }}>&amp;</span> Co
+              <p className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#0D1114' }}>
+                Gabriel Moraes <span style={{ color: '#BC996C' }}>Tecnologia</span>
               </p>
               <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">
                 Proposta gerada em {format(new Date(proposta.created_at), "d 'de' MMM yyyy", { locale: ptBR })}
@@ -646,11 +646,11 @@ function HeaderStat({ label, value }: { label: string; value: string }) {
 function SectionHeader({ number, label }: { number: string; label: string }) {
   return (
     <div className="flex items-baseline gap-3 mb-6">
-      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#c9a96e' }}>
+      <span className="text-[10px] font-bold tracking-[0.22em] uppercase tabular-nums" style={{ color: '#BC996C' }}>
         {number}
       </span>
       <div className="h-px flex-1" style={{ background: '#e8ebf0' }} />
-      <h2 className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#2a3340' }}>
+      <h2 className="text-[11px] font-bold tracking-[0.22em] uppercase" style={{ color: '#0D1114' }}>
         {label}
       </h2>
     </div>

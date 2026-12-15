@@ -1,12 +1,12 @@
 'use client'
 
 import Link from 'next/link'
-import Image from 'next/image'
 import { usePathname, useRouter } from 'next/navigation'
 import clsx from 'clsx'
 import { supabase } from '@/lib/supabase'
 import { moduloDaTela, pode, type Acesso } from '@/lib/acesso'
 import { useAcesso } from '@/lib/useAcesso'
+import { GmtecSymbol, GmtecWordmark } from '@/components/GmtecLogo'
 
 type IconName = 'equipes' | 'social' | 'trafego' | 'agentes' | 'gestao' | 'demandas' | 'agenda' | 'clientes' | 'comercial' | 'financeiro' | 'portal' | 'sair'
 
@@ -192,18 +192,11 @@ export function AdminSidebar() {
       aria-label="Navegação principal"
     >
       <Link href="/admin" className="flex items-center gap-3.5 h-16 pl-[18px] pr-3 flex-shrink-0">
-        <span className="relative flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-gm-accent to-gm-glow shadow-[0_0_24px_-4px_rgb(var(--gm-accent)/0.8)]">
-          <Image
-            src="/logo-symbol.png"
-            alt=""
-            width={22}
-            height={22}
-            className="object-contain"
-            style={{ filter: 'brightness(0) invert(1)' }}
-          />
+        <span className="relative flex h-9 w-9 flex-shrink-0 items-center justify-center">
+          <GmtecSymbol size={24} title="GM tec" />
         </span>
         <span className={clsx(LABEL, 'text-sm font-semibold tracking-tight text-gm-text')}>
-          Gabriel Moraes &amp; Co
+          <GmtecWordmark size={19} />
         </span>
       </Link>
 

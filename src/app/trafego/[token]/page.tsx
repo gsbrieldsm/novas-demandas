@@ -2,14 +2,14 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { useParams } from 'next/navigation'
-import Image from 'next/image'
-import { Space_Grotesk } from 'next/font/google'
+import { Sora } from 'next/font/google'
 import clsx from 'clsx'
 import { PainelTrafego, SkeletonPainel } from '@/components/trafego/PainelTrafego'
 import { PlanoLeitura } from '@/components/trafego/PlanoAcao'
 import { PERIODOS, type DadosTrafego, type Periodo, type PlanoItem } from '@/lib/trafego'
+import { GmtecLogo } from '@/components/GmtecLogo'
 
-const display = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' })
+const display = Sora({ subsets: ['latin'], variable: '--font-display' })
 
 interface Resposta {
   cliente: string
@@ -41,7 +41,7 @@ export default function TrafegoClientePage() {
       <div className={clsx(display.variable, 'min-h-screen flex items-center justify-center p-6')} style={{ background: 'rgb(var(--gm-bg))' }}>
         <div className="text-center max-w-sm">
           <p className="text-white text-xl font-semibold font-[family-name:var(--font-display)]">Link indisponível</p>
-          <p className="mt-2 text-sm text-white/60">Este link foi desativado ou não existe. Fale com a Gabriel Moraes &amp; Co para receber um novo.</p>
+          <p className="mt-2 text-sm text-white/60">Este link foi desativado ou não existe. Fale com a GM tec para receber um novo.</p>
         </div>
       </div>
     )
@@ -56,10 +56,7 @@ export default function TrafegoClientePage() {
         <div className="max-w-6xl mx-auto px-4 md:px-6 pt-5 pb-8 md:pt-6 md:pb-10">
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-gm-accent to-gm-glow shadow-[0_0_24px_-4px_rgb(var(--gm-accent)/0.8)]">
-                <Image src="/logo-symbol.png" alt="" width={22} height={22} className="object-contain" style={{ filter: 'brightness(0) invert(1)' }} />
-              </span>
-              <span className="text-sm font-semibold tracking-tight text-gm-text">Gabriel Moraes &amp; Co</span>
+              <GmtecLogo size={24} />
             </div>
             <span className="flex items-center gap-2 text-xs text-gm-muted">
               <span className="gm-live-dot" /> Meta Ads ao vivo
