@@ -36,7 +36,7 @@ export default function PortalLoginPage() {
       className="min-h-screen flex items-center justify-center p-4"
       style={{
         background:
-          'radial-gradient(ellipse 70% 80% at 92% -10%, #BC996C 0%, #8C6C44 45%, transparent 70%), radial-gradient(ellipse 60% 80% at 8% 110%, #5E482D 0%, #3a2a18 35%, transparent 65%), #0D1114',
+          'radial-gradient(ellipse 70% 80% at 92% -10%, #139FC4 0%, #0E7FA3 45%, transparent 70%), radial-gradient(ellipse 60% 80% at 8% 110%, #0A4D63 0%, #06303F 35%, transparent 65%), #070C10',
       }}
     >
       <div className="w-full max-w-sm">
@@ -57,7 +57,7 @@ export default function PortalLoginPage() {
               type="email"
               value={email}
               onChange={e => setEmail(e.target.value)}
-              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#BC996C]"
+              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#139FC4]"
               placeholder="seu@email.com"
             />
           </div>
@@ -67,7 +67,7 @@ export default function PortalLoginPage() {
               type="password"
               value={senha}
               onChange={e => setSenha(e.target.value)}
-              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#BC996C]"
+              className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-[#139FC4]"
               placeholder="••••••••"
             />
           </div>
@@ -75,7 +75,7 @@ export default function PortalLoginPage() {
             type="submit"
             disabled={loading || !email || !senha}
             className="w-full text-sm py-3 rounded-xl text-white font-bold disabled:opacity-50"
-            style={{ background: 'linear-gradient(135deg, #BC996C 0%, #8C6C44 100%)' }}
+            style={{ background: 'linear-gradient(135deg, #139FC4 0%, #0E7FA3 100%)' }}
           >
             {loading ? 'Entrando...' : 'Entrar'}
           </button>

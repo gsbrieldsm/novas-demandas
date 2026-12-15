@@ -61,7 +61,7 @@ function BarraTaxa({ rotulo, valor, dica }: { rotulo: string; valor: number | nu
         <b className="tabular-nums text-slate-700">{valor == null ? '—' : pct(valor * 100, 0)}</b>
       </div>
       <div className="mt-1 h-1.5 rounded-full bg-slate-100 overflow-hidden">
-        <div className="h-full rounded-full bg-gradient-to-r from-[#8C6C44] to-[#BC996C]" style={{ width: `${Math.min((valor ?? 0) * 100, 100)}%` }} />
+        <div className="h-full rounded-full bg-gradient-to-r from-[#0E7FA3] to-[#139FC4]" style={{ width: `${Math.min((valor ?? 0) * 100, 100)}%` }} />
       </div>
     </div>
   )
@@ -405,7 +405,7 @@ export function MapaBrasil({ regioes, total }: { regioes: Regiao[]; total: Metri
                 </div>
                 <div className="mt-1 flex items-center gap-2">
                   <div className="h-1.5 flex-1 rounded-full bg-slate-100 overflow-hidden">
-                    <div className="h-full rounded-full bg-gradient-to-r from-[#8C6C44] to-[#BC996C]" style={{ width: `${Math.max(parte * 100, 1.5)}%` }} />
+                    <div className="h-full rounded-full bg-gradient-to-r from-[#0E7FA3] to-[#139FC4]" style={{ width: `${Math.max(parte * 100, 1.5)}%` }} />
                   </div>
                   <span className="w-[150px] shrink-0 text-right text-[11px] tabular-nums text-slate-500">
                     {pct(parte * 100, 0)} · {num(r.metricas[res.chave])} {res.plural}{cpr != null && ` · ${brl(cpr)}`}

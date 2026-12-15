@@ -17,34 +17,34 @@ body {
 }
 
 /* Escala slate padrão (portal, chat e documentos impressos).
-   Marca GM tec (brandbook v3): cinzas quentes que terminam no Preto GM #0D1114. */
+   Marca GM tec (brandbook v3): cinzas quentes que terminam no Preto GM #070C10. */
 :root {
-  --slate-50: 250 248 245;
-  --slate-100: 243 239 232;
-  --slate-200: 228 221 209;
-  --slate-300: 209 201 189;
-  --slate-400: 163 156 146;
-  --slate-500: 125 119 111;
-  --slate-600: 92 87 80;
-  --slate-700: 64 61 57;
-  --slate-800: 38 38 38;
-  --slate-900: 13 17 20;
-  --slate-950: 9 11 13;
+  --slate-50: 247 250 252;
+  --slate-100: 244 247 250;
+  --slate-200: 221 229 235;
+  --slate-300: 196 208 217;
+  --slate-400: 134 150 163;
+  --slate-500: 104 120 133;
+  --slate-600: 75 90 102;
+  --slate-700: 49 62 73;
+  --slate-800: 29 39 48;
+  --slate-900: 7 12 16;
+  --slate-950: 4 7 10;
 }
 
 :root {
-  /* Paleta GM tec: Preto GM + bronze (o negócio) + ciano (a tecnologia). */
-  --gm-bg: 9 11 13;
-  --gm-surface: 13 17 20;
-  --gm-raised: 26 31 38;
-  --gm-line: 52 50 46;
-  --gm-text: 243 239 232;
-  --gm-muted: 150 144 134;
-  --gm-accent: 154 119 72;      /* bronze: bordas, foco, destaques */
-  --gm-bronze: 188 153 108;     /* bronze claro sobre fundo escuro */
+  /* Paleta GM tec V4 (elétrico puro): preto tec + petróleo (a base) + ciano (a faísca). */
+  --gm-bg: 4 7 10;
+  --gm-surface: 7 12 16;
+  --gm-raised: 17 26 33;
+  --gm-line: 36 52 62;
+  --gm-text: 234 242 248;
+  --gm-muted: 134 150 163;
+  --gm-accent: 14 127 163;      /* petróleo: bordas, foco, destaques */
+  --gm-bronze: 27 191 227;     /* azul-ciano sobre fundo escuro */
   --gm-glow: 46 230 255;        /* ciano elétrico: só tecnologia e ação */
-  --gm-glow-deep: 0 147 179;    /* ciano profundo: ciano sobre fundo claro */
-  --gm-action-ink: 13 17 20;
+  --gm-glow-deep: 0 137 168;    /* ciano profundo: ciano sobre fundo claro */
+  --gm-action-ink: 7 12 16;
   --gm-hero:
     radial-gradient(ellipse 80% 150% at 95% 50%, rgb(var(--gm-accent) / 0.6) 0%, rgb(var(--gm-glow) / 0.14) 45%, transparent 75%),
     rgb(var(--gm-raised));
@@ -59,12 +59,12 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(188, 153, 108, 0.35);
+  background: rgba(19, 159, 196, 0.35);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(188, 153, 108, 0.7);
+  background: rgba(19, 159, 196, 0.7);
 }
 
 /* ─── Tema do painel ─────────────────────────────────────────────────────────
@@ -75,7 +75,7 @@ body {
   position: relative;
   isolation: isolate;
   min-height: 100vh;
-  background: rgb(243 239 232);
+  background: rgb(244 247 250);
 }
 
 /* Fundo ambiente: duas luzes que derivam devagar + grade sutil. */
@@ -97,8 +97,8 @@ body {
 
 .gm-shell::after {
   background-image:
-    linear-gradient(rgb(13 17 20 / 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(13 17 20 / 0.04) 1px, transparent 1px);
+    linear-gradient(rgb(7 12 16 / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(7 12 16 / 0.04) 1px, transparent 1px);
   background-size: 44px 44px;
   mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 30%, transparent 100%);
 }
@@ -124,17 +124,17 @@ body {
 /* Sidebar, barra superior e menu mobile: sempre escuros. Botões e campos
    que as telas colocam na barra herdam a escala slate invertida. */
 .gm-chrome {
-  --slate-50: 26 31 38;
-  --slate-100: 34 38 44;
-  --slate-200: 52 50 46;
-  --slate-300: 84 80 74;
-  --slate-400: 150 144 134;
-  --slate-500: 170 164 154;
-  --slate-600: 196 190 180;
-  --slate-700: 217 211 201;
-  --slate-800: 232 226 216;
-  --slate-900: 243 239 232;
-  --slate-950: 250 248 245;
+  --slate-50: 17 26 33;
+  --slate-100: 23 34 42;
+  --slate-200: 36 52 62;
+  --slate-300: 58 76 88;
+  --slate-400: 134 150 163;
+  --slate-500: 156 170 181;
+  --slate-600: 186 198 207;
+  --slate-700: 210 219 226;
+  --slate-800: 226 233 238;
+  --slate-900: 234 242 248;
+  --slate-950: 247 250 252;
   color-scheme: dark;
 }
 

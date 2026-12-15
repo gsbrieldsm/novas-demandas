@@ -51,20 +51,20 @@ function ReciboContent() {
           <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-400">Dados do recibo</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <Field label="Recebido de (nome / razão social)">
-              <input value={form.nome} onChange={e => setForm(f => ({ ...f, nome: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
+              <input value={form.nome} onChange={e => setForm(f => ({ ...f, nome: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#139FC4]" />
             </Field>
             <Field label="CNPJ / CPF">
-              <input value={form.cnpj} onChange={e => setForm(f => ({ ...f, cnpj: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
+              <input value={form.cnpj} onChange={e => setForm(f => ({ ...f, cnpj: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#139FC4]" />
             </Field>
             <Field label="Valor recebido (R$)">
-              <input value={form.valor} onChange={e => setForm(f => ({ ...f, valor: e.target.value }))} inputMode="decimal" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
+              <input value={form.valor} onChange={e => setForm(f => ({ ...f, valor: e.target.value }))} inputMode="decimal" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#139FC4]" />
             </Field>
             <Field label="Data">
-              <input type="date" value={form.data} onChange={e => setForm(f => ({ ...f, data: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
+              <input type="date" value={form.data} onChange={e => setForm(f => ({ ...f, data: e.target.value }))} className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#139FC4]" />
             </Field>
             <div className="md:col-span-2">
               <Field label="Referente a">
-                <input value={form.referente} onChange={e => setForm(f => ({ ...f, referente: e.target.value }))} placeholder="ex: Mensalidade de junho/2026" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#BC996C]" />
+                <input value={form.referente} onChange={e => setForm(f => ({ ...f, referente: e.target.value }))} placeholder="ex: Mensalidade de junho/2026" className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#139FC4]" />
               </Field>
             </div>
           </div>
@@ -72,7 +72,7 @@ function ReciboContent() {
             onClick={() => window.print()}
             disabled={!form.nome.trim() || !valorNum}
             className="text-sm px-4 py-2 rounded-lg text-white disabled:opacity-50 font-medium"
-            style={{ background: '#BC996C' }}
+            style={{ background: '#139FC4' }}
           >
             🖨 Imprimir / Salvar PDF
           </button>
@@ -83,19 +83,19 @@ function ReciboContent() {
           <div className="flex items-center gap-3 mb-10">
             <GmtecSymbol size={32} tone="light" title="GM tec" />
             <div>
-              <p className="text-[12px] font-bold tracking-[0.2em] uppercase leading-none" style={{ color: '#0D1114' }}>
-                Gabriel Moraes <span style={{ color: '#BC996C' }}>Tecnologia</span>
+              <p className="text-[12px] font-bold tracking-[0.2em] uppercase leading-none" style={{ color: '#070C10' }}>
+                Gabriel Moraes <span style={{ color: '#139FC4' }}>Tecnologia</span>
               </p>
               <p className="text-[9px] tracking-[0.18em] text-slate-400 uppercase mt-1">Site · ERP · Automação · Vídeo</p>
             </div>
           </div>
 
-          <h1 className="text-2xl font-bold text-center mb-1 tracking-tight" style={{ color: '#0D1114' }}>RECIBO</h1>
-          <p className="text-center text-sm font-bold mb-10 tabular-nums" style={{ color: '#BC996C' }}>
+          <h1 className="text-2xl font-bold text-center mb-1 tracking-tight" style={{ color: '#070C10' }}>RECIBO</h1>
+          <p className="text-center text-sm font-bold mb-10 tabular-nums" style={{ color: '#139FC4' }}>
             {valorNum ? formatBRL(valorNum) : 'R$ —'}
           </p>
 
-          <p className="text-[15px] leading-[1.9] text-justify" style={{ color: '#0D1114' }}>
+          <p className="text-[15px] leading-[1.9] text-justify" style={{ color: '#070C10' }}>
             Recebi de <strong>{form.nome.trim() || '_________________________'}</strong>
             {form.cnpj.trim() && <>, CNPJ/CPF nº <strong>{form.cnpj.trim()}</strong></>}, a importância de{' '}
             <strong>{valorNum ? formatBRL(valorNum) : '_________________________'}</strong>
@@ -110,7 +110,7 @@ function ReciboContent() {
           </p>
 
           <div className="mt-16 pt-4 border-t border-slate-300 max-w-xs">
-            <p className="text-sm font-bold" style={{ color: '#0D1114' }}>Gabriel Moraes &amp; Co</p>
+            <p className="text-sm font-bold" style={{ color: '#070C10' }}>Gabriel Moraes &amp; Co</p>
           </div>
         </div>
       </div>

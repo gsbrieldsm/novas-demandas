@@ -2,7 +2,7 @@ import { useId } from 'react'
 import clsx from 'clsx'
 
 /**
- * Marca GM tec (brandbook v3): quatro setas, três em bronze (o negócio) e a
+ * Marca GM tec (brandbook v4): quatro setas, três em petróleo (a base) e a
  * última em ciano (a tecnologia). No nome, "GM" em Sora Semibold e "tec" em
  * Sora Light, na cor ciano.
  *
@@ -14,14 +14,14 @@ import clsx from 'clsx'
 type Tone = 'dark' | 'light' | 'white' | 'black'
 
 const SETAS = [
-  { x: -42, cor: ['#5E482D', '#7A5D3A'] },
-  { x: -12, cor: ['#8C6C44', '#A4825A'] },
-  { x: 18, cor: ['#BC996C', '#D9BF98'] },
-  { x: 48, cor: ['#2EE6FF', '#12C8F5'] },
+  { x: -42, cor: ['#0A4D63', '#0E6683'] },
+  { x: -12, cor: ['#0E7FA3', '#139FC4'] },
+  { x: 18, cor: ['#1BBFE3', '#27D6F7'] },
+  { x: 48, cor: ['#2EE6FF', '#9AF6FF'] },
 ]
 const PROPORCAO = 172 / 144
 
-const MONO: Partial<Record<Tone, string>> = { white: '#FFFFFF', black: '#0D1114' }
+const MONO: Partial<Record<Tone, string>> = { white: '#FFFFFF', black: '#070C10' }
 
 export function GmtecSymbol({
   size = 24,
@@ -83,8 +83,8 @@ export function GmtecWordmark({
   tone?: Tone
   className?: string
 }) {
-  const gm = MONO[tone] ?? (tone === 'light' ? '#0D1114' : '#FFFFFF')
-  const tec = MONO[tone] ?? (tone === 'light' ? '#0093B3' : '#2EE6FF')
+  const gm = MONO[tone] ?? (tone === 'light' ? '#070C10' : '#FFFFFF')
+  const tec = MONO[tone] ?? (tone === 'light' ? '#0089A8' : '#2EE6FF')
   return (
     <span
       className={clsx('font-gmtec whitespace-nowrap leading-none', className)}

@@ -9,8 +9,8 @@ import { GmtecLogo, GmtecSymbol } from '@/components/GmtecLogo'
 const PROFESSIONAL_NAME = process.env.NEXT_PUBLIC_PROFESSIONAL_NAME || 'Gabriel'
 const COMPANY_NAME = process.env.NEXT_PUBLIC_COMPANY_NAME || PROFESSIONAL_NAME
 
-const GOLD = '#BC996C'
-const GOLD_DARK = '#A88960'
+const GOLD = '#139FC4'
+const GOLD_DARK = '#0E7FA3'
 
 function Avatar({ size = 8, full = false }: { size?: number; full?: boolean }) {
   return full ? <GmtecLogo size={size * 3} /> : <GmtecSymbol size={size * 3.4} title="GM tec" />
@@ -20,7 +20,7 @@ function TypingIndicator() {
   return (
     <div className="flex items-end gap-2 animate-fade-in">
       <div
-        className="w-8 h-8 rounded-full flex items-center justify-center text-[#0D1114] text-xs font-bold flex-shrink-0"
+        className="w-8 h-8 rounded-full flex items-center justify-center text-[#070C10] text-xs font-bold flex-shrink-0"
         style={{ backgroundColor: GOLD }}
       >
         G
@@ -59,7 +59,7 @@ function Message({ msg, name }: { msg: ChatMessage; name: string }) {
     >
       {!isUser && (
         <div
-          className="w-8 h-8 rounded-full flex items-center justify-center text-[#0D1114] text-xs font-bold flex-shrink-0"
+          className="w-8 h-8 rounded-full flex items-center justify-center text-[#070C10] text-xs font-bold flex-shrink-0"
           style={{ backgroundColor: GOLD }}
         >
           {name[0]}
@@ -69,7 +69,7 @@ function Message({ msg, name }: { msg: ChatMessage; name: string }) {
         className={clsx(
           'max-w-[75%] px-4 py-3 rounded-2xl shadow-sm text-sm leading-relaxed whitespace-pre-wrap',
           isUser
-            ? 'text-[#0D1114] rounded-br-sm'
+            ? 'text-[#070C10] rounded-br-sm'
             : 'bg-white/10 backdrop-blur-sm text-white/90 rounded-bl-sm'
         )}
         style={isUser ? { backgroundColor: GOLD } : {}}
@@ -91,7 +91,7 @@ function SuccessModal({
 
   return (
     <div className="fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center justify-center z-50 p-4 animate-fade-in">
-      <div className="bg-[#0D1114] border border-white/10 rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl animate-slide-up">
+      <div className="bg-[#070C10] border border-white/10 rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl animate-slide-up">
         <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style={{ backgroundColor: `${GOLD}20` }}>
           <svg className="w-8 h-8" style={{ color: GOLD }} fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -110,7 +110,7 @@ function SuccessModal({
         <div className="flex flex-col gap-2">
           <button
             onClick={() => router.push(`/acompanhar/${ticketId}`)}
-            className="w-full py-3 rounded-xl font-medium transition-all hover:opacity-90 text-[#0D1114]"
+            className="w-full py-3 rounded-xl font-medium transition-all hover:opacity-90 text-[#070C10]"
             style={{ backgroundColor: GOLD }}
           >
             Acompanhar status
@@ -212,7 +212,7 @@ export default function ChatPage() {
   }
 
   return (
-    <div className="flex flex-col h-screen" style={{ background: 'radial-gradient(ellipse 75% 75% at 92% -10%, #BC996C 0%, #8C6C44 45%, transparent 70%), radial-gradient(ellipse 65% 85% at 115% 70%, #B8946A 0%, #7A5530 45%, transparent 68%), radial-gradient(ellipse 90% 55% at 20% 90%, #3D2A14 0%, transparent 55%), #0D1114' }}>
+    <div className="flex flex-col h-screen" style={{ background: 'radial-gradient(ellipse 75% 75% at 92% -10%, #139FC4 0%, #0E7FA3 45%, transparent 70%), radial-gradient(ellipse 65% 85% at 115% 70%, #B8946A 0%, #7A5530 45%, transparent 68%), radial-gradient(ellipse 90% 55% at 20% 90%, #3D2A14 0%, transparent 55%), #070C10' }}>
       {/* Header */}
       <div className="flex items-center gap-3 px-4 py-4 bg-black/30 backdrop-blur-sm border-b border-white/5">
         <Avatar size={10} />
@@ -240,7 +240,7 @@ export default function ChatPage() {
           </div>
           <button
             onClick={startConversation}
-            className="px-10 py-3.5 rounded-2xl font-semibold transition-all hover:opacity-90 active:scale-95 shadow-lg text-sm text-[#0D1114]"
+            className="px-10 py-3.5 rounded-2xl font-semibold transition-all hover:opacity-90 active:scale-95 shadow-lg text-sm text-[#070C10]"
             style={{ backgroundColor: GOLD }}
           >
             Começar →
@@ -285,7 +285,7 @@ export default function ChatPage() {
             <button
               onClick={handleSend}
               disabled={loading || !input.trim()}
-              className="w-11 h-11 disabled:opacity-30 disabled:cursor-not-allowed text-[#0D1114] rounded-2xl flex items-center justify-center transition-all hover:opacity-90 active:scale-95 flex-shrink-0"
+              className="w-11 h-11 disabled:opacity-30 disabled:cursor-not-allowed text-[#070C10] rounded-2xl flex items-center justify-center transition-all hover:opacity-90 active:scale-95 flex-shrink-0"
               style={{ backgroundColor: GOLD }}
             >
               <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">

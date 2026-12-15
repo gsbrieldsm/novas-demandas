@@ -172,7 +172,7 @@ export function InstagramAoVivo({ clienteId }: { clienteId: string }) {
                 <div key={f.formato} className="grid grid-cols-[84px_1fr_auto] items-center gap-3 text-xs">
                   <span className="text-slate-700">{f.formato} <span className="text-slate-400">({f.posts})</span></span>
                   <div className="h-2.5 rounded-full bg-slate-100 overflow-hidden">
-                    <div className="h-full rounded-full bg-gradient-to-r from-[#8C6C44] to-[#BC996C]" style={{ width: `${(f.interacoesMedias / max) * 100}%` }} />
+                    <div className="h-full rounded-full bg-gradient-to-r from-[#0E7FA3] to-[#139FC4]" style={{ width: `${(f.interacoesMedias / max) * 100}%` }} />
                   </div>
                   <span className="font-semibold tabular-nums text-slate-900">{num(f.interacoesMedias)}</span>
                 </div>

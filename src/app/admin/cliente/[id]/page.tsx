@@ -878,7 +878,7 @@ export default function ClienteDetailPage() {
                     className="w-full flex items-center gap-3 p-3 rounded-xl border border-slate-100 hover:bg-slate-50 transition-colors text-left"
                   >
                     <div className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 text-lg"
-                      style={{ background: '#0D1114' }}>
+                      style={{ background: '#070C10' }}>
                       🧠
                     </div>
                     <div className="min-w-0 flex-1">

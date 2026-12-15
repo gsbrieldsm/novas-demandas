@@ -1210,7 +1210,7 @@ export default function FinanceiroPage() {
         className="md:hidden fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full shadow-xl text-white flex items-center justify-center hover:opacity-90 transition-opacity active:scale-95"
         style={{
           background: 'linear-gradient(135deg, rgb(var(--gm-accent)) 0%, rgb(var(--gm-glow)) 100%)',
-          boxShadow: '0 8px 24px rgba(197,168,128,0.4)',
+          boxShadow: '0 8px 24px rgba(19, 159, 196,0.4)',
         }}
         aria-label="Adicionar despesa"
       >
