@@ -7,7 +7,7 @@ import clsx from 'clsx'
 import { AdminSidebar } from '@/components/AdminSidebar'
 import { supabase } from '@/lib/supabase'
 import { podeVerTela, telaInicial } from '@/lib/acesso'
-import { useAcesso } from '@/lib/useAcesso'
+import { useAcesso, useFalhaAcesso } from '@/lib/useAcesso'
 
 const display = Sora({ subsets: ['latin'], variable: '--font-display' })
 const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
@@ -38,11 +38,41 @@ function SemAcesso({ motivo }: { motivo: string }) {
   )
 }
 
+function NaoCarregou() {
+  const router = useRouter()
+  return (
+    <div className="min-h-screen flex items-center justify-center p-6">
+      <div className="max-w-sm text-center">
+        <p className="text-lg font-semibold font-[family-name:var(--font-display)]">Não foi possível carregar o painel</p>
+        <p className="mt-2 text-sm opacity-70">A conexão com o login demorou demais. Recarregue a página; se continuar, saia e entre de novo.</p>
+        <div className="mt-5 flex justify-center gap-2">
+          <button
+            onClick={() => window.location.reload()}
+            className="rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white"
+          >
+            Recarregar
+          </button>
+          <button
+            onClick={async () => {
+              await supabase.auth.signOut().catch(() => {})
+              router.push('/admin/login')
+            }}
+            className="rounded-xl border border-slate-300 px-4 py-2 text-sm font-semibold"
+          >
+            Sair
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 /** Confere a permissão antes de mostrar a tela; sem permissão, manda para onde o membro pode ir. */
 function Guarda({ children }: { children: React.ReactNode }) {
   const pathname = usePathname()
   const router = useRouter()
   const acesso = useAcesso()
+  const falhou = useFalhaAcesso()
   const liberado = acesso !== undefined && podeVerTela(acesso, pathname)
   const destino = acesso ? telaInicial(acesso) : null
   const [semSessao, setSemSessao] = useState<boolean | null>(null)
@@ -60,6 +90,7 @@ function Guarda({ children }: { children: React.ReactNode }) {
     })
   }, [acesso, router])
 
+  if (acesso === undefined && falhou) return <NaoCarregou />
   if (acesso === undefined || (acesso === null && semSessao !== false)) {
     return <div className="min-h-screen" aria-busy="true" />
   }
