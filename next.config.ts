@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
       { source: '/apresentacao-tec', destination: '/apresentacao-tec.html' },
       // Relatório de entrega Ever4u (migração Uoou → Nuvemshop)
       { source: '/migracao-ever4u', destination: '/migracao-ever4u.html' },
+      { source: '/etiquetas-ever4u', destination: '/etiquetas-ever4u.html' },
     ]
   },
 }
